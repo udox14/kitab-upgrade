@@ -22,14 +22,25 @@
 | 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham) | 1 file (127 hal) | `#8B452A` | Menunggu |
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal) | `#2B6141` | Menunggu |
 | 11 | *Ilmu Ushul Fikih* Jilid 1–2 | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa → dipecah) | `#8A4E16` | Menunggu |
-| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Jilid 1 progres: Bab 0–4 tuntas (23/91 bahasan, 114 tokoh, `TOTAL ISSUES: 0`)** |
+| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Jilid 1 SELESAI 100% (Bab 0–12: 91/91 bahasan, 262 tokoh, 132 SVG, `TOTAL ISSUES: 0`, `dist/` 4,50 MB)** · Jilid 2 (Bab 13–25) menunggu |
 | 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal) | `#1B5E54` | Menunggu |
 
-## Progres *Syarah Jauharah Tauhid* — Jilid 1 (Bab 0–12, 91 bahasan)
-- [x] `buku.json` (Pengantar Kitab + SVG `tangga`) — `TOTAL ISSUES: 0`
-- [x] **Bab 0** (*Pembukaan Kitab*, 5/5 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+## Progres *Syarah Jauharah Tauhid* — Jilid 1 (Bab 0–12, 91/91 bahasan — SELESAI)
+- [x] `buku.json` (Pengantar Kitab + SVG `tangga`) & `tokoh.json` (**262 tokoh**) — `TOTAL ISSUES: 0`
+- [x] **Bab 0** (*Pembukaan Kitab: Khutbah, Basmalah, Hamdalah, dan Shalawat*, 5/5 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 1** (*Nabi Pembawa Tauhid*, 7/7 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 2** (*Sebab Penulisan, Nama, dan Doa Nazhim*, 4/4 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 3** (*Kewajiban Mukallaf dan Hukum Akal*, 3/3 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 4** (*Taklid dan Kewajiban Pertama*, 4/4 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
-- [ ] **Bab 5–12** (68 bahasan tersisa) — sedang dikerjakan paralel.
+- [x] **Bab 5** (*Jalan Akal Menuju Allah: Dalil Barunya Alam*, 5/5 bahasan + `bab.json` + 10 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 6** (*Iman dan Islam*, 7/7 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 7** (*Sifat Nafsiyyah dan Salbiyyah*, 8/8 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 8** (*Sifat Ma'ani dan Ma'nawiyyah*, 12/12 bahasan + `bab.json` + 14 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 9** (*Ta'alluq Sifat-Sifat Ma'ani*, 7/7 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 10** (*Nama-Nama Allah, Nash Mutasyabihat, dan Kalamullah*, 9/9 bahasan + `bab.json` + 10 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 11** (*Yang Mustahil dan yang Jaiz bagi Allah; Perbuatan Hamba*, 10/10 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 12** (*Tidak Ada yang Wajib atas Allah; Qadha' dan Qadar; Ru'yah*, 10/10 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+- [x] **Build final Jilid 1**: `dist/Syarah Jauharah Tauhid - Jilid 1.html` (**4,50 MB**, 1.220 pasangan matan–terjemah 1-ke-1, 484 kutipan ayat terverifikasi, 122 takhrij riwayat, 132 SVG dari 18 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh 91 bahasan)
+
+## Progres *Syarah Jauharah Tauhid* — Jilid 2 (Bab 13–25, 93 bahasan)
+- [ ] **Bab 13–25** (93 bahasan) — siap dikerjakan berikutnya.
