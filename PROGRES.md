@@ -65,3 +65,9 @@
 - [x] **Penyesuaian format sampel (baku untuk seluruh *Syarah Ibnu 'Aqil*)**: tanpa Su'al Muraja'ah; nomor bait di awal bait (rapi di layar HP); terjemah bait berpasangan 1-ke-1 tepat setelah setiap bait; tanpa label "Alfiyah Ibnu Malik / Bahar Rajaz" di kartu bait; urutan bagian tertib: **Bait Alfiyah → Matan & Terjemah → Susunan Kalimat Prosa (`sp`, default terlipat) → Kosakata Penting (`mf`, default terlipat, `mfBeforeRk: true`) → Ringkasan Inti (`rk`) → Penjelasan (`ex`) → Peta Kaidah (`pp`) → Bedah I'rab `.irab-card` & Syawahid `.sy-dl` ber-*Konteks Syair* (`ah`) → Pelajaran & Perumpamaan umum (`is`) → Miskonsepsi (`nt`) → Catatan Kaki (`kr`, `krBottom: true`)**.
 - [x] **Build sampel HTML**: `dist/Syarah Ibnu Aqil - Jilid 1.html` (0,82 MB) serta kerangka Jilid 2–4 tanpa galat — siap ditinjau sebelum lanjut Bab 2 dst.
 - [ ] **Bab 2–12** Jilid 1 (88 bahasan) & Jilid 2–4 (306 bahasan) — menunggu persetujuan sampel.
+
+## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 20/123 bahasan)
+- [x] **Bab 28** (*Huruf Jar*, Bait 364–384, 9/9 bahasan + `bab.json` + 10 SVG: `pohon`, `radial`, `venn`, `spektrum`, `jembatan`, `lingkaran`, `cermin`, `timbangan`, `perisai`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 29** (*Idhafah*, Bait 385–419, 11/11 bahasan + `bab.json` + 12 SVG: `sungai`, `jembatan`, `cermin`, `perisai`, `timbangan`, `peta`, `pohon`, `venn`, `spektrum`, `tangga`, `siklus`, `matriks`) — `TOTAL ISSUES: 0`
+- [ ] **Bab 30–54** Jilid 3 (103 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
+- **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (1,51 MB).
