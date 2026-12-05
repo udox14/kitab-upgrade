@@ -73,11 +73,16 @@
 - [ ] **Bab 16–27** Jilid 2 (64 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
 - **Build sementara Jilid 2**: `dist/Syarah Ibnu Aqil - Jilid 2.html` (1,21 MB).
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 20/123 bahasan)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 35/123 bahasan)
 - [x] **Bab 28** (*Huruf Jar*, Bait 364–384, 9/9 bahasan + `bab.json` + 10 SVG: `pohon`, `radial`, `venn`, `spektrum`, `jembatan`, `lingkaran`, `cermin`, `timbangan`, `perisai`, `tangga`) — `TOTAL ISSUES: 0`
 - [x] **Bab 29** (*Idhafah*, Bait 385–419, 11/11 bahasan + `bab.json` + 12 SVG: `sungai`, `jembatan`, `cermin`, `perisai`, `timbangan`, `peta`, `pohon`, `venn`, `spektrum`, `tangga`, `siklus`, `matriks`) — `TOTAL ISSUES: 0`
-- [ ] **Bab 30–54** Jilid 3 (103 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
-- **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (1,51 MB).
+- [x] **Bab 30** (*Mudhaf kepada Ya' Mutakallim*, Bait 420–423, 2/2 bahasan + `bab.json` + 3 SVG: `pohon`, `cermin`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 31** (*Amal Mashdar*, Bait 424–427, 2/2 bahasan + `bab.json` + 3 SVG: `sungai`, `radial`, `timbangan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 32** (*Amal Isim Fa'il dan Isim Maf'ul*, Bait 428–439, 5/5 bahasan + `bab.json` + 6 SVG: `peta`, `perisai`, `cermin`, `spektrum`, `venn`, `jembatan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 33** (*Bentuk-bentuk Mashdar*, Bait 440–456, 3/3 bahasan + `bab.json` + 4 SVG: `radial`, `pohon`, `matriks`, `timbangan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 34** (*Bentuk Isim Fa'il, Isim Maf'ul, dan Sifat Musyabbahah*, Bait 457–466, 3/3 bahasan + `bab.json` + 4 SVG: `tangga`, `lingkaran`, `jembatan`, `spektrum`) — `TOTAL ISSUES: 0`
+- [ ] **Bab 35–54** Jilid 3 (88 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
+- **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (2,37 MB).
 
 ## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 18/105 bahasan — Gelombang 1 Tuntas)
 - [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
