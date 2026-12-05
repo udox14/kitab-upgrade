@@ -154,8 +154,9 @@
 
 ## Progres *Khulashah Nuril Yaqin* — Jilid 1–3 (27 Bab, 159 Bahasan)
 - Rencana & keputusan: `kitab/khulashah-nuril-yaqin/RENCANA.md` (wajib dibaca sebelum menulis bahasan Khulashah).
-- [x] **Tahap 1 — Kerangka**: `meta.json` (tema hijau `#2B6141`/`#82C99D`, label disiplin sirah, 3 jilid: Bab 0–8 · 9–20 · 21–26), `data.json` (6 Bagian · 27 Bab · 159 bahasan: 141 dars + 2 muqaddimah + 16 khulashah/ringkasan; `mt` utuh dari `awal/`, `orig_ex_len` total ±1,94 juta huruf), `buku.json` (pengantar gabungan sampul J1–J2 + pengantar J3, SVG `timeline` tiga jilid; `TOTAL ISSUES: 0`), `tokoh.json` (11 tokoh awal), alat `sumber.py` & `kerangka.py`.
-- [ ] **Tahap 2 — Sampel Bab 0–1** (6 bahasan) + build perdana Jilid 1 → ditinjau.
+- [x] **Tahap 1 — Kerangka**: `meta.json` (tema hijau `#2B6141`/`#82C99D`, label disiplin sirah, 3 jilid: Bab 0–8 · 9–20 · 21–26), `data.json` (6 Bagian · 27 Bab · 159 bahasan: 141 dars + 2 muqaddimah + 16 khulashah/ringkasan; `mt` utuh dari `awal/`, `orig_ex_len` total ±1,94 juta huruf), `buku.json` (pengantar gabungan sampul J1–J2 + pengantar J3, SVG `timeline` tiga jilid; `TOTAL ISSUES: 0`), `tokoh.json` (tokoh awal), alat `sumber.py` & `kerangka.py`.
+- [x] **Tahap 2 — Sampel Bab 0–1** (6 bahasan): Bab 0 Muqaddimah (00-001) dan Bab 1 Nasab, Kelahiran, dan Masa Kecil (01-001…01-005) + `bab.json` keduanya; `cek_mutu.py khulashah-nuril-yaqin 0 --lengkap` dan `1 --lengkap` → `TOTAL ISSUES: 0`; semua bahasan di atas panjang awal (mis. 01-003: 47.240 vs 46.027); bentuk SVG Bab 1 tanpa pengulangan (timeline · cermin · piramida · pohon · timbangan · peta · kartu · spektrum · sungai · lingkaran · tangga · siklus); `tokoh.json` 68 tokoh; build Jilid 1 = 0,56 MB. **Menunggu tinjauan pengguna** sebelum lanjut Bab 2.
+- [ ] **Tahap 3 — Bab 2–8** (sisa Jilid 1, termasuk Khulashah 1–2 tanpa mengulang isi dars).
 
 ## Progres *Al-Jauhar al-Maknun (Syarah Ḥilyat al-Lubb al-Maṣūn)* — 22 Bab, 120 Bahasan
 - [x] **Tahap 1 — Kerangka & Infrastruktur CSS**:
