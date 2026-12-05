@@ -176,5 +176,7 @@
   - 7 halaman khusus `awal/` diserap ke `buku.json` (`pengantar`, bagian `penutup`) dan `bab.json` (`peta-muqaddimah`, 4 halaman `rangkuman-*`, penutup Bab 21).
 - [x] **Bab 0** (*Khutbah Kitab: Mukadimah, Pujian, Shalawat, dan Latar Nazham*, Mukadimah Syarah & Bait 1–24, 8/8 bahasan + `bab.json` + 9 SVG unik: `pohon`, `tangga`, `radial`, `sungai`, `perisai`, `lingkaran`, `timbangan`, `timeline`, `simpul`) — `TOTAL ISSUES: 0`
 - [x] **Bab 1** (*Muqaddimah: Fashahah, Balaghah, dan Tiga Ilmunya*, Bait 25–31, 5/5 bahasan + `bab.json` menyerap `peta-muqaddimah` & `rangkuman-muqaddimah` + 6 SVG unik: `peta`, `perisai`, `matriks`, `tangga`, `venn`, `cermin`) — `TOTAL ISSUES: 0`
-- [x] **Build sampel revisi final (Bab 0–1)**: `dist/Jauhar al-Maknun.html` (**1,29 MB**, 13/120 bahasan tuntas, 147 pasangan syarah–terjemah 1-ke-1, 67 kutipan ayat rasm Utsmani berterjemah lengkap, 14 takhrij riwayat, 51 soal latihan interaktif `.qa`, 16 SVG dari 13 ragam bentuk unik, `TOTAL ISSUES: 0`).
-- [ ] **Bab 2–21** (Fann I Ilmu Ma'ani, Fann II Ilmu Bayan, Fann III Ilmu Badi', dan Khatimah — 107 bahasan tersisa) — siap tancap gas di sesi berikutnya.
+- [x] **Bab 2** (*Pengantar Ilmu Ma'ani dan Isnad Khabari*, Bait 32–55, 8/8 bahasan + `bab.json` + 9 SVG unik: `pohon`, `radial`, `timbangan`, `cermin`, `tangga`, `jembatan`, `perisai`, `matriks`, `peta`) — `TOTAL ISSUES: 0`
+- [x] **Bab 3** (*Bab 2 · Musnad Ilaih*, Bait 56–89, 14/14 bahasan + `bab.json` + 15 SVG unik: `sungai`, `perisai`, `pohon`, `tangga`, `radial`, `jembatan`, `spektrum`, `lingkaran`, `simpul`, `peta`, `timbangan`, `venn`, `piramida`, `cermin`, `siklus`) — `TOTAL ISSUES: 0`
+- [x] **Bab 4** (*Keluar dari Tuntutan Lahiriah / Khilaf Muqtadha azh-Zhahir*, Bait 90–95, 3/3 bahasan + `bab.json` + 4 SVG unik: `simpul`, `cermin`, `siklus`, `timeline`) — `TOTAL ISSUES: 0`
+- [ ] **Bab 5–21** (Fann I lanjutan, Fann II Ilmu Bayan, Fann III Ilmu Badi', dan Khatimah — 82 bahasan tersisa).
