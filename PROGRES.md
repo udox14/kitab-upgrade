@@ -157,6 +157,13 @@
 - [x] **Bab 80** (*Takmilah V: Mudhari', Amr, Tashrif Dhamir, Taukid Fi'il & Penutup*, prosa sharaf, 4/4 bahasan + `bab.json` + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Build final Jilid 4**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**6,03 MB**, 26/26 bab, **105/105 bahasan**, 912 pasangan matan–terjemah 1-ke-1, 722 kutipan ayat rasm Utsmani terverifikasi, 47 bedah syahid syair ber-*Konteks Syair*, 16 takhrij riwayat, 176 SVG dari 18 ragam bentuk unik, `TOTAL ISSUES: 0` lintas seluruh Bab 55–80)
 
+## Audit SVG *Syarah Ibnu 'Aqil* Jilid 1–4 (Des 2026)
+- [x] **559 SVG** dirender nyata (Chromium + font Figtree/Scheherazade New) lewat alat baru `shared/cek_svg_render.py`; awalnya **166 SVG** bermasalah (teks bertabrakan terutama harakat Arab vs judul Latin, teks tumpah keluar elips/kotak/poligon, garis/panah menembus label).
+- [x] **72 SVG** diperbaiki otomatis (jarak baris disusun ulang, font Arab dikecilkan sedikit, wadah diperbesar) dan ditinjau visual sebelum/sesudah.
+- [x] **~40 SVG** dirapikan/dibuat ulang manual, antara lain: piramida (02-014, 11-003, 66-010), tangga (08-009, 38/bab, 39-005, 45/bab), perisai (29-003, 40-005, 44-002, 51-001, 62-002, 39-006, 42-007), jembatan (36-004, 42-008, 47-001), cermin (38-004, 45-002, 48-002, 25-003, 25-008), sungai (08-011), timbangan (20-001, 44-004, 48-004).
+- [x] Sisa 27 temuan render = toleransi kecil (1–3 px di tepi elips) / positif palsu, sudah ditinjau mata.
+- [x] `cek_mutu.py syarah-ibnu-aqil --semua --lengkap` → `TOTAL ISSUES: 0`; build ulang Jilid 1–4.
+
 ## Progres *Al-Jauhar al-Maknun (Syarah Ḥilyat al-Lubb al-Maṣūn)* — 22 Bab, 120 Bahasan
 - [x] **Tahap 1 — Kerangka & Infrastruktur CSS**:
   - Sumber syarah resmi OpenITI: `1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1` (*Ḥilyat al-Lubb al-Maṣūn bi-Syarḥ al-Jauhar al-Maknūn* karya Syaikhul Azhar Imam Ahmad ad-Damanhuri, w. 1192 H; 128 hlm., 131.575 huruf Arab utuh).

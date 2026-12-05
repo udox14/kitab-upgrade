@@ -84,6 +84,7 @@ Bentuk SVG wajib mengikuti **makna** bahasannya — jangan flowchart kotak-panah
 - Wajib `data-bentuk` dari 23 katalog: `pohon`, `sungai`, `timeline`, `peta`, `spektrum`, `timbangan`, `perisai`, `cermin`, `kosmos`, `lingkaran`, `radial`, `venn`, `tangga`, `piramida`, `gunung`, `jembatan`, `siklus`, `gelombang`, `naskah`, `simpul`, `matriks`, `kartu`, `alur`.
 - Dalam satu bab: bentuk sama **tidak boleh berturut-turut**; `alur` ≤ 20%; satu bentuk ≤ 35% (bila ≥ 6 visual).
 - Hanya kelas resmi `sv-*` (`sv-box`, `sv-acc`, `sv-q`, `sv-gold`, `sv-bad`, `sv-t`, `sv-s`, `sv-n`, `sv-ar`, `sv-cn`, `sv-ln`, `sv-acc-t`, `sv-q-t`, `sv-gold-t`, `sv-bad-t`). Panah: `<polygon fill="var(--ink-3)">`. **Dilarang keras `#hex`.** Tanpa teks keluar bentuk atau saling tumpuk.
+- Disarankan setelah satu bab/jilid selesai: `python3 shared/cek_svg_render.py <slug> <outdir>` (render nyata, cek tabrakan harakat & teks tumpah per piksel), lalu tinjau PNG yang ditandai. Beri jarak baris ≥ 30 px antara judul Latin dan baris Arab `sv-ar` 22 px.
 
 ## 6. Gaya Bahasa & Ketelitian Ilmiah
 
