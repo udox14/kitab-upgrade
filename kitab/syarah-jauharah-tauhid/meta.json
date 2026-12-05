@@ -3,6 +3,7 @@
   "disiplin": "akidah",
   "defaultJn": "akidah",
   "maxArChunk": 450,
+  "outFile": "Syarah Jauharah Tauhid.html",
   "brandAr": "تُحْفَةُ الْمُرِيدِ عَلَى جَوْهَرَةِ التَّوْحِيدِ",
   "brandLat": "Syarah Jauharah Tauhid",
   "brandSub": "al-Laqqani & al-Bajuri · matan, syarah, terjemah, penjelasan",
@@ -47,19 +48,5 @@
     "bayan": "Pengantar & Kaidah",
     "dalil": "Dalil Akidah",
     "adab": "Adab & Tasawuf"
-  },
-  "jilid": [
-    {
-      "nama": "Jilid 1",
-      "file": "Syarah Jauharah Tauhid - Jilid 1.html",
-      "dari": 0,
-      "sampai": 12
-    },
-    {
-      "nama": "Jilid 2",
-      "file": "Syarah Jauharah Tauhid - Jilid 2.html",
-      "dari": 13,
-      "sampai": 25
-    }
-  ]
+  }
 }
