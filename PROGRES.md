@@ -185,4 +185,9 @@
 - [x] **Bab 8** (*Bab 6 · Insya' (Kalimat Tuntutan)*, Bait 122–132, 4/4 bahasan + `bab.json` + 5 SVG unik: `radial`, `pohon`, `spektrum`, `matriks`, `jembatan`) — `TOTAL ISSUES: 0`
 - [x] **Bab 9** (*Bab 7 · Fashl dan Washl*, Bait 133–139, 3/3 bahasan + `bab.json` + 4 SVG unik: `simpul`, `venn`, `perisai`, `jembatan`) — `TOTAL ISSUES: 0`
 - [x] **Bab 10** (*Bab 8 · Ijaz, Ithnab, dan Musawah*, Bait 140–147, 5/5 bahasan + `bab.json` menyerap penuh `rangkuman-maani` + 6 SVG unik: `peta`, `timbangan`, `piramida`, `tangga`, `radial`, `cermin`) — `TOTAL ISSUES: 0` (**Fann I Ilmu Ma'ani TUNTAS 100%, 61/120 bahasan**)
-- [ ] **Bab 11–21** (Fann II Ilmu Bayan, Fann III Ilmu Badi', dan Khatimah — 59 bahasan tersisa).
+- [x] **Bab 11** (*Dasar Ilmu Bayan dan Dalalah*, Bait 148–152, 2/2 bahasan + `bab.json` + 3 SVG unik: `pohon`, `radial`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 12** (*Tasybih (Perumpamaan)*, Bait 153–173, 10/10 bahasan + `bab.json` + 11 SVG unik: `peta`, `jembatan`, `matriks`, `venn`, `cermin`, `simpul`, `radial`, `pohon`, `timbangan`, `spektrum`, `piramida`) — `TOTAL ISSUES: 0`
+- [x] **Bab 13** (*Hakikat dan Majaz Mursal*, Bait 174–181, 4/4 bahasan + `bab.json` + 5 SVG unik: `sungai`, `cermin`, `jembatan`, `lingkaran`, `radial`) — `TOTAL ISSUES: 0`
+- [x] **Bab 14** (*Isti'arah dan Majaz Murakkab*, Bait 182–205, 9/9 bahasan + `bab.json` + 10 SVG unik: `kosmos`, `jembatan`, `timbangan`, `matriks`, `pohon`, `spektrum`, `perisai`, `cermin`, `tangga`, `simpul`) — `TOTAL ISSUES: 0`
+- [x] **Bab 15** (*Kinayah dan Martabat Majaz*, Bait 206–211, 2/2 bahasan + `bab.json` menyerap penuh `rangkuman-bayan` + 3 SVG unik: `lingkaran`, `pohon`, `piramida`) — `TOTAL ISSUES: 0` (**Fann II Ilmu Bayan TUNTAS 100%, 88/120 bahasan**)
+- [ ] **Bab 16–21** (Fann III Ilmu Badi' dan Khatimah — 32 bahasan tersisa).
