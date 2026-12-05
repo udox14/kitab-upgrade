@@ -58,5 +58,515 @@
     "ar": "أَرِسْطُو",
     "w": "384–322 SM",
     "ket": "<p>Filsuf Yunani murid Plato dan penyusun kerangka logika serta sepuluh kategori (<em>al-maqulat al-'asyr</em>) seperti substansi, kuantitas, kualitas (<em>kaif</em>), dan perbuatan (<em>fi'l</em>). Istilah-istilah kategorinya kerap muncul dalam perdebatan ilmu kalam muta'akhkhirin, meski al-Bajuri menegaskan tidak semua rincian teknisnya perlu dibawa ke dalam definisi syar'i.</p>"
+  },
+  "Abu Bakr at-Tunisi": {
+    "ar": "أَبُو بَكْرٍ التُّونِسِيُّ",
+    "w": "ulama klasik (abad ke-5/6 H)",
+    "ket": "<p>Ulama besar dari kawasan Tunisia yang pendapat dan nukilannya kerap dirujuk para pensyarah basmalah seperti al-Bajuri dan ash-Shabban, khususnya nukilannya tentang kesepakatan ulama seluruh agama samawi bahwa Allah membuka semua kitab suci-Nya dengan basmalah.</p>"
+  },
+  "al-Bukhari": {
+    "ar": "مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ",
+    "w": "194–256 H / 810–870 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Isma'il al-Bukhari, imam besar ahli hadits asal Bukhara dan penyusun kitab <em>al-Jami' ash-Shahih</em> (<em>Shahih al-Bukhari</em>), kitab hadits paling shahih setelah Al-Qur'an yang memuat riwayat permulaan wahyu Surah al-'Alaq dari Ummul Mukminin 'Aisyah.</p>"
+  },
+  "'Aisyah": {
+    "ar": "عَائِشَةُ بِنْتُ أَبِي بَكْرٍ",
+    "w": "w. 58 H / 678 M",
+    "ket": "<p>Ummul Mukminin 'Aisyah binti Abi Bakr ash-Shiddiq radhiyallahu 'anha, istri Nabi Muhammad ﷺ yang amat luas ilmu fikih dan haditsnya. Beliau meriwayatkan lebih dari dua ribu hadits, termasuk kisah permulaan turunnya wahyu pertama di Gua Hira.</p>"
+  },
+  "asy-Syathibi": {
+    "ar": "الْقَاسِمُ بْنُ فِيرُّه الشَّاطِبِيُّ",
+    "w": "538–590 H / 1144–1194 M",
+    "ket": "<p>Abul Qasim al-Qasim bin Firruh bin Khalaf asy-Syathibi al-Andalusi, imam besar ilmu qira'at yang menetap dan mengajar di Mesir. Pengarang nazham masyhur <em>Hirzul Amani wa Wajhut Tahani</em> (<em>asy-Syathibiyyah</em>) dalam qira'at sab'ah yang membuka bait pertamanya dengan lafaz basmalah di dalam syair.</p>"
+  },
+  "Abu Dawud": {
+    "ar": "سُلَيْمَانُ بْنُ الْأَشْعَثِ أَبُو دَاوُدَ",
+    "w": "202–275 H / 817–889 M",
+    "ket": "<p>Abu Dawud Sulaiman bin al-Asy'ats as-Sijistani, salah seorang imam besar ahli hadits dan murid Imam Ahmad bin Hanbal. Penyusun kitab <em>Sunan Abi Dawud</em> yang menjadi salah satu dari enam kitab pokok hadits (<em>al-Kutub as-Sittah</em>).</p>"
+  },
+  "Ibnu Majah": {
+    "ar": "مُحَمَّدُ بْنُ يَزِيدَ ابْنُ مَاجَهْ",
+    "w": "209–273 H / 824–887 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Yazid al-Qazwini, dikenal dengan Ibnu Majah, pakar hadits asal Qazwin dan penyusun kitab <em>Sunan Ibni Majah</em> yang menjadi salah satu dari enam kitab induk hadits (<em>al-Kutub as-Sittah</em>).</p>"
+  },
+  "Muslim": {
+    "ar": "مُسْلِمُ بْنُ الْحَجَّاجِ النَّيْسَابُورِيُّ",
+    "w": "204–261 H / 820–875 M",
+    "ket": "<p>Abul Husain Muslim bin al-Hajjaj al-Qusyairi an-Naisaburi, imam besar ahli hadits asal Naisabur dan murid Imam al-Bukhari. Penyusun <em>Shahih Muslim</em> yang menghimpun hadits-hadits shahih tentang syarat terkabulnya doa, keutamaan shalawat, dan salam batu di Makkah kepada Nabi ﷺ.</p>"
+  },
+  "al-Hakim an-Naisaburi": {
+    "ar": "الْحَاكِمُ النَّيْسَابُورِيُّ",
+    "w": "321–405 H / 933–1014 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin 'Abdillah al-Hakim an-Naisaburi, ahli hadits dan kritikus sanad terkemuka abad ke-4 H. Penyusun <em>al-Mustadrak 'alash Shahihain</em> dan <em>Ma'rifatu 'Ulumil Hadits</em>.</p>"
+  },
+  "Ibnu Taimiyah": {
+    "ar": "أَحْمَدُ بْنُ تَيْمِيَّةَ الْحَرَّانِيُّ",
+    "w": "661–728 H / 1263–1328 M",
+    "ket": "<p>Taqiyuddin Abu al-'Abbas Ahmad bin 'Abdul Halim bin Taimiyah al-Harrani, ulama besar bermazhab Hanbali asal Harran yang banyak berkarya di Damaskus. Dalam pembahasan sifat-sifat Allah, beliau menempuh pendekatan menetapkan lafaz sifat secara hakiki tanpa menyerupakan dan menolak takwil yang ditempuh kalangan Asy'ariyyah.</p>"
+  },
+  "'Ali al-Halabi": {
+    "ar": "نُورُ الدِّينِ عَلِيٌّ الْحَلَبِيُّ",
+    "w": "975–1044 H / 1567–1635 M",
+    "ket": "<p>Nuruddin 'Ali bin Burhanuddin Ibrahim al-Halabi al-Qahiri asy-Syafi'i, ulama sirah dan fikih asal Mesir yang hidup sezaman dengan Imam Ibrahim al-Laqqani. Pengarang kitab sirah masyhur <em>Insanul 'Uyun fi Siratil Aminil Ma'mun</em> yang lebih dikenal dengan <em>as-Sirah al-Halabiyyah</em>.</p>"
+  },
+  "Zakariyya al-Anshari": {
+    "ar": "زَكَرِيَّا الْأَنْصَارِيُّ",
+    "w": "823–926 H / 1420–1520 M",
+    "ket": "<p>Syaikhul Islam Abu Yahya Zakariyya bin Muhammad al-Anshari asy-Syafi'i, qadhi dan ulama besar al-Azhar yang amat produktif menulis di bidang fikih, tasawuf, mantiq, tafsir, dan ilmu 'arudh. Salah satu karyanya adalah <em>Fathu Rabbil Bariyyah</em>, syarah atas nazham <em>al-Khazrajiyyah</em> yang dirujuk al-Bajuri dalam bahasan <em>tadhmin</em>.</p>"
+  },
+  "Hisyam bin 'Abdul Malik": {
+    "ar": "هِشَامُ بْنُ عَبْدِ الْمَلِكِ",
+    "w": "72–125 H / 691–743 M",
+    "ket": "<p>Khalifah kesepuluh Dinasti Umayyah yang memerintah selama dua puluh tahun (105–125 H). Pada masa pemerintahannya, kebiasaan mencantumkan shalawat dan salam atas Nabi ﷺ di bagian pembuka surat resmi dan kitab mulai dibiasakan dan kemudian menjadi tradisi para ulama.</p>"
+  },
+  "Abu Hurairah": {
+    "ar": "أَبُو هُرَيْرَةَ الدَّوْسِيُّ",
+    "w": "w. 59 H / 678 M",
+    "ket": "<p>'Abdurrahman bin Shakhr ad-Dausi radhiyallahu 'anhu, sahabat mulia yang paling banyak meriwayatkan hadits dari Rasulullah ﷺ karena selalu mendampingi beliau dan mendapat doa keberkahan hafalan. Di antara riwayatnya adalah hadits keutamaan satu shalawat dibalas sepuluh kali oleh Allah.</p>"
+  },
+  "Anas bin Malik": {
+    "ar": "أَنَسُ بْنُ مَالِكٍ الْأَنْصَارِيُّ",
+    "w": "w. 93 H / 712 M",
+    "ket": "<p>Abu Hamzah Anas bin Malik al-Anshari radhiyallahu 'anhu, sahabat dari kalangan Anshar yang melayani Rasulullah ﷺ selama sepuluh tahun di Madinah. Salah seorang periwayat hadits terbanyak yang menukil sabda Nabi ﷺ bahwa beliau adalah orang yang paling takut dan bertakwa kepada Allah.</p>"
+  },
+  "Jabir bin Samurah": {
+    "ar": "جَابِرُ بْنُ سَمُرَةَ السُّوَائِيُّ",
+    "w": "w. 74 H / 693 M",
+    "ket": "<p>Abu 'Abdillah Jabir bin Samurah as-Suwa'i radhiyallahu 'anhu, sahabat Nabi ﷺ yang kemudian menetap di Kufah. Beliau meriwayatkan hadits shahih dalam <em>Shahih Muslim</em> tentang sebuah batu di Makkah yang mengucapkan salam kepada Nabi ﷺ sebelum kenabian.</p>"
+  },
+  "Abu Umamah al-Bahili": {
+    "ar": "أَبُو أُمَامَةَ الْبَاهِلِيُّ",
+    "w": "w. 86 H / 705 M",
+    "ket": "<p>Shuday bin 'Ajlan al-Bahili radhiyallahu 'anhu, sahabat mulia yang banyak meriwayatkan hadits tentang adab, doa, dan keutamaan Al-Qur'an, termasuk riwayat bahwa nama Allah yang paling agung (<em>ism al-a'zham</em>) terdapat dalam Surah al-Baqarah, Ali 'Imran, dan Thaha.</p>"
+  },
+  "Ahmad bin Hanbal": {
+    "ar": "أَحْمَدُ بْنُ حَنْبَلٍ",
+    "w": "164–241 H / 780–855 M",
+    "ket": "<p>Abu 'Abdillah Ahmad bin Muhammad bin Hanbal asy-Syaibani, imam besar ahli hadits dan fikih dari Baghdad, pendiri mazhab Hanbali, serta penyusun kitab hadits raksasa <em>al-Musnad</em>. Beliau dikenal teguh membela akidah Ahlussunnah pada masa ujian <em>mihnah</em>.</p>"
+  },
+  "Ibnu Mas'ud": {
+    "ar": "عَبْدُ اللّٰهِ بْنُ مَسْعُودٍ",
+    "w": "w. 32 H / 653 M",
+    "ket": "<p>Abu 'Abdirrahman 'Abdullah bin Mas'ud al-Hudzali radhiyallahu 'anhu, salah seorang sahabat generasi awal yang amat dekat dengan Nabi ﷺ, pakar Al-Qur'an, dan guru besar fikih di Kufah yang meriwayatkan doa memohon kebaikan akhlak sebagaimana kebaikan rupa.</p>"
+  },
+  "Sa'duddin at-Taftazani": {
+    "ar": "سَعْدُ الدِّينِ التَّفْتَازَانِيُّ",
+    "w": "722–793 H / 1322–1390 M",
+    "ket": "<p>Mas'ud bin 'Umar bin 'Abdillah at-Taftazani, ulama besar asal Taftazan (Khurasan) yang menguasai ilmu kalam, ushul fikih, balaghah, dan mantiq. Pengarang <em>Syarh al-'Aqa'id an-Nasafiyyah</em> dan <em>Syarh al-Maqashid</em> yang sering dirujuk al-Bajuri, termasuk pendapatnya bahwa makna nabi dan rasul itu sama.</p>"
+  },
+  "'Ali bin 'Utsman al-Ushi": {
+    "ar": "عَلِيُّ بْنُ عُثْمَانَ الْأُوشِيُّ",
+    "w": "w. 575 H / 1179 M",
+    "ket": "<p>Sirajuddin 'Ali bin 'Utsman al-Ushi al-Farghani al-Hanafi, ulama akidah Maturidiyyah asal wilayah Farghana (Asia Tengah). Pengarang nazham akidah masyhur <em>Bad'ul Amali</em> (<em>Yaqulul-'Abdu</em>) yang baitnya dikutip al-Bajuri tentang syarat laki-laki dan merdeka bagi para nabi.</p>"
+  },
+  "Nafi' al-Madani": {
+    "ar": "نَافِعُ بْنُ عَبْدِ الرَّحْمٰنِ الْمَدَنِيُّ",
+    "w": "70–169 H / 689–785 M",
+    "ket": "<p>Abu Ruwaim Nafi' bin 'Abdirrahman bin Abi Nu'aim al-Laitsi al-Madani, salah satu dari tujuh imam qira'ah mutawatirah (<em>qurra' sab'ah</em>) dari Madinah, guru Imam Qalun dan Imam Warsy. Dalam qira'ahnya, lafaz <em>an-nabi'</em> dibaca dengan hamzah sesuai asal katanya <em>an-naba'</em> (berita).</p>"
+  },
+  "Ibnu Katsir": {
+    "ar": "إِسْمَاعِيلُ بْنُ كَثِيرٍ الدِّمَشْقِيُّ",
+    "w": "701–774 H / 1301–1373 M",
+    "ket": "<p>'Imaduddin Abul Fida' Isma'il bin 'Umar bin Katsir al-Qurasyi ad-Dimasyqi, mufasir, ahli hadits, dan sejarawan besar bermazhab Syafi'i. Pengarang <em>Tafsir al-Qur'an al-'Azhim</em> dan <em>al-Bidayah wan-Nihayah</em> yang banyak memberi penilaian kritis atas riwayat Isra'iliyyat serta menegaskan mutawatirnya hadits turunnya Nabi 'Isa.</p>"
+  },
+  "al-Qurthubi": {
+    "ar": "مُحَمَّدُ بْنُ أَحْمَدَ الْقُرْطُبِيُّ",
+    "w": "w. 671 H / 1273 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Ahmad al-Anshari al-Qurthubi, mufasir dan fakih besar bermazhab Maliki asal Kordoba, Andalusia, yang wafat di Mesir. Pengarang tafsir terkenal <em>al-Jami' li Ahkamil Qur'an</em> yang kerap mengulas persoalan hukum, kisah para nabi, dan perbedaan pendapat ulama secara luas.</p>"
+  },
+  "Ibnu al-'Arabi al-Maliki": {
+    "ar": "أَبُو بَكْرٍ ابْنُ الْعَرَبِيِّ الْمَالِكِيُّ",
+    "w": "468–543 H / 1076–1148 M",
+    "ket": "<p>Qadhi Abu Bakr Muhammad bin 'Abdillah bin al-'Arabi al-Ma'afiri al-Isybili, fakih, mufasir, dan ahli hadits besar bermazhab Maliki asal Sevilla, Andalusia. Pengarang <em>Ahkamul Qur'an</em> dan <em>'Aridhatul Ahwadzi</em>, terkenal sangat tegas menjaga kehormatan para nabi dari riwayat Isra'iliyyat yang lemah.</p>"
+  },
+  "Ibnu Hazm": {
+    "ar": "عَلِيُّ بْنُ حَزْمٍ الْأَنْدَلُسِيُّ",
+    "w": "384–456 H / 994–1064 M",
+    "ket": "<p>Abu Muhammad 'Ali bin Ahmad bin Sa'id bin Hazm azh-Zhahiri asal Kordoba, Andalusia, ulama fikih, perbandingan agama, dan ilmu kalam yang tajam penanya. Dalam kitabnya <em>al-Fishal fil-Milal wal-Ahwa' wan-Nihal</em>, ia termasuk ulama yang berpendapat adanya kenabian bagi beberapa perempuan mulia seperti Maryam dan ibu Musa.</p>"
+  },
+  "Abu Musa al-Asy'ari": {
+    "ar": "أَبُو مُوسَى الْأَشْعَرِيُّ",
+    "w": "w. 44 H / 665 M",
+    "ket": "<p>'Abdullah bin Qais al-Asy'ari radhiyallahu 'anhu, sahabat mulia asal Yaman yang terkenal merdu bacaan Al-Qur'annya, pernah menjadi hakim dan gubernur di Bashrah dan Kufah. Dari jalur beliaulah diriwayatkan hadits shahih tentang kesempurnaan Asiyah dan Maryam binti 'Imran.</p>"
+  },
+  "Abu Dzar al-Ghifari": {
+    "ar": "أَبُو ذَرٍّ الْغِفَارِيُّ",
+    "w": "w. 32 H / 652 M",
+    "ket": "<p>Jundub bin Junadah al-Ghifari radhiyallahu 'anhu, sahabat senior yang termasuk generasi awal masuk Islam dan terkenal kezuhudan serta ketegasannya menyampaikan kebenaran. Melalui jalur riwayat panjangnya muncul keterangan angka 124.000 nabi dan 313 rasul yang diperselisihkan kesahihan sanadnya oleh para ahli hadits.</p>"
+  },
+  "Ibnu Hibban": {
+    "ar": "مُحَمَّدُ بْنُ حِبَّانَ الْبُسْتِيُّ",
+    "w": "270–354 H / 884–965 M",
+    "ket": "<p>Abu Hatim Muhammad bin Hibban al-Busti, ahli hadits, sejarawan, dan pakar jarh wa ta'dil bermazhab Syafi'i asal Sijistan. Pengarang <em>Shahih Ibni Hibban</em> dan <em>ats-Tsiqat</em>; beliau menshahihkan hadits Abu Dzar tentang jumlah para nabi, meski banyak ahli hadits lain menilainya lemah.</p>"
+  },
+  "Syamsuddin ar-Ramli": {
+    "ar": "شَمْسُ الدِّينِ الرَّمْلِيُّ",
+    "w": "919–1004 H / 1513–1596 M",
+    "ket": "<p>Syamsuddin Muhammad bin Syihabuddin Ahmad ar-Ramli al-Mishri, dijuluki <em>asy-Syafi'i ash-Shaghir</em> (Imam Syafi'i kecil), salah satu rujukan utama fatwa dalam mazhab Syafi'i generasi muta'akhkhirin di Mesir. Karyanya <em>Nihayatul Muhtaj ila Syarhil Minhaj</em> dikutip al-Bajuri tentang pengutusan Nabi ﷺ kepada malaikat sebagai pemuliaan (<em>tasyrif</em>).</p>"
+  },
+  "Ibnu Hajar al-Haitami": {
+    "ar": "ابْنُ حَجَرٍ الْهَيْتَمِيُّ",
+    "w": "909–974 H / 1504–1567 M",
+    "ket": "<p>Syihabuddin Ahmad bin Muhammad bin 'Ali bin Hajar al-Haitami al-Makki, mufti dan tokoh utama mazhab Syafi'i yang bermukim di Makkah. Melalui kitab monumentalnya <em>Tuhfatul Muhtaj bi Syarhil Minhaj</em>, beliau menguatkan pendapat bahwa pengutusan Nabi Muhammad ﷺ mencakup malaikat pula.</p>"
+  },
+  "Taqiyyuddin as-Subki": {
+    "ar": "تَقِيُّ الدِّينِ السُّبْكِيُّ",
+    "w": "683–756 H / 1284–1355 M",
+    "ket": "<p>Abul Hasan 'Ali bin 'Abdil Kafi as-Subki, hakim agung Damaskus, mujtahid, dan tokoh besar mazhab Syafi'i serta akidah Asy'ariyyah. Ia termasuk muhaqqiq yang menguatkan bahwa risalah Nabi Muhammad ﷺ meliputi seluruh makhluk termasuk malaikat, berdasarkan keumuman firman Allah <em>lil-'alamina nadzira</em>.</p>"
+  },
+  "Ibnu 'Abdil Barr": {
+    "ar": "ابْنُ عَبْدِ الْبَرِّ النَّمَرِيُّ",
+    "w": "368–463 H / 978–1071 M",
+    "ket": "<p>Abu 'Umar Yusuf bin 'Abdillah bin 'Abdil Barr al-Qurthubi, hafizh hadits, sejarawan, dan fakih besar mazhab Maliki asal Andalusia, dijuluki <em>Hafizhul Maghrib</em>. Pengarang <em>at-Tamhid</em> dan <em>al-Isti'ab</em>; beliau termasuk ulama yang membedakan waktu kenabian (usia 40) dan kerasulan Nabi ﷺ (usia 43).</p>"
+  },
+  "Zakariya al-Anshari": {
+    "ar": "زَكَرِيَّا الْأَنْصَارِيُّ",
+    "w": "823–926 H / 1420–1520 M",
+    "ket": "<p>Syaikhul Islam Abu Yahya Zakariya bin Muhammad al-Anshari al-Mishri, hakim agung Mesir, guru besar al-Azhar, dan ulama lintas disiplin dalam fikih Syafi'i, ushul, tafsir, serta tasawuf. Karyanya <em>Hawasyi al-Baidhawi</em> (<em>Fathul Jalil</em>) dirujuk al-Bajuri mengenai kebiasaan diutusnya para nabi pada usia empat puluh tahun.</p>"
+  },
+  "Ibnu al-Jauzi": {
+    "ar": "ابْنُ الْجَوْزِيِّ الْبَغْدَادِيُّ",
+    "w": "508–597 H / 1114–1201 M",
+    "ket": "<p>Jamaluddin Abul Faraj 'Abdurrahman bin 'Ali bin al-Jauzi al-Baghdadi, ahli hadits, sejarawan, mufasir, dan juru nasihat besar bermazhab Hanbali di Baghdad. Kitabnya <em>al-Maudhu'at</em> menjadi rujukan penting untuk menandai riwayat-riwayat palsu, termasuk riwayat bahwa setiap nabi pasti diutus pada usia empat puluh tahun.</p>"
+  },
+  "Muhammad al-Amir al-Kabir": {
+    "ar": "مُحَمَّدٌ الْأَمِيرُ الْكَبِيرُ",
+    "w": "1154–1232 H / 1742–1817 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Muhammad as-Sunbawi al-Amir al-Kabir al-Maliki, guru besar al-Azhar dan guru langsung Imam Ibrahim al-Bajuri. Pendapat kritisnya sering dikutip al-Bajuri dengan gelar <em>al-'Allamah asy-Syaikh al-Amir</em>, termasuk dalam menimbang riwayat usia kenabian Nabi 'Isa dan Nabi Yahya.</p>"
+  },
+  "Muhammad asy-Syanwani": {
+    "ar": "مُحَمَّدٌ الشَّنْوَانِيُّ",
+    "w": "w. 1233 H / 1818 M",
+    "ket": "<p>Muhammad bin 'Ali bin Manshur asy-Syanwani asy-Syafi'i, ulama besar Mesir yang menjabat Syaikh al-Azhar (1227–1233 H) sekaligus guru langsung Imam al-Bajuri. Beliau menulis banyak hasyiyah bermutu dalam bidang hadits, nahwu, dan tauhid yang kerap dijadikan pegangan oleh al-Bajuri.</p>"
+  },
+  "'Ali al-Khawwash": {
+    "ar": "عَلِيٌّ الْخَوَّاصُ الْبُرُلُّسِيُّ",
+    "w": "w. 939 H / 1532 M",
+    "ket": "<p>Sayyidi 'Ali al-Khawwash al-Burullusi al-Mishri, seorang arif dan guru ruhani Imam 'Abdul Wahhab asy-Sya'rani di Mesir yang terkenal dengan ungkapan-ungkapan hikmahnya yang dalam. Pernyataannya bahwa seorang nabi sudah menjadi nabi sejak kecil ditakwilkan para ulama sebagai kesiapan dan kesempurnaan fitrah sejak dini.</p>"
+  },
+  "Ibnu Hajar al-'Asqalani": {
+    "ar": "ابْنُ حَجَرٍ الْعَسْقَلَانِيُّ",
+    "w": "773–852 H / 1372–1449 M",
+    "ket": "<p>Syihabuddin Abul Fadhl Ahmad bin 'Ali bin Hajar al-'Asqalani al-Mishri, Amirul Mu'minin fil-Hadits dan hakim agung Mesir bermazhab Syafi'i. Kitab syarahnya <em>Fathul Bari Syarh Shahih al-Bukhari</em> menjadi rujukan utama hadits permulaan wahyu, mimpi yang benar selama enam bulan, dan riwayat-riwayat sirah.</p>"
+  },
+  "al-Qasthalani": {
+    "ar": "أَحْمَدُ بْنُ مُحَمَّدٍ الْقَسْطَلَّانِيُّ",
+    "w": "851–923 H / 1448–1517 M",
+    "ket": "<p>Syihabuddin Abul 'Abbas Ahmad bin Muhammad al-Qasthalani al-Mishri, ulama hadits, qira'ah, dan sirah bermazhab Syafi'i. Pengarang <em>Irsyadus Sari</em> (syarah Shahih Bukhari) dan kitab sirah masyhur <em>al-Mawahib al-Laduniyyah bil-Minah al-Muhammadiyyah</em> yang sering dikutip para pensyarah tafsir dan akidah.</p>"
+  },
+  "Muhammad bin Ja'far al-Kattani": {
+    "ar": "مُحَمَّدُ بْنُ جَعْفَرٍ الْكَتَّانِيُّ",
+    "w": "1274–1345 H / 1858–1927 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Ja'far al-Idrisi al-Kattani, ahli hadits dan sejarawan besar asal Fez, Maroko, yang pernah mengajar di Madinah dan Damaskus. Kitabnya <em>Nazhmul Mutanatsir minal-Hadits al-Mutawatir</em> menghimpun hadits-hadits mutawatir, termasuk tentang turunnya Nabi 'Isa di akhir zaman.</p>"
+  },
+  "Zaid bin 'Amr bin Nufail": {
+    "ar": "زَيْدُ بْنُ عَمْرِو بْنِ نُفَيْلٍ",
+    "w": "w. sebelum bi'tsah (~605 M)",
+    "ket": "<p>Salah seorang <em>hunafa'</em> dari Quraisy di masa jahiliyah (sepupu 'Umar bin al-Khaththab dan ayah sahabat Sa'id bin Zaid) yang menolak penyembahan berhala dan berpegang teguh pada sisa ajaran tauhid Nabi Ibrahim sebelum diutusnya Nabi Muhammad ﷺ.</p>"
+  },
+  "Waraqah bin Naufal": {
+    "ar": "وَرَقَةُ بْنُ نَوْفَلٍ",
+    "w": "w. awal bi'tsah (~610 M)",
+    "ket": "<p>Sepupu Sayyidah Khadijah binti Khuwailid radhiyallahu 'anha, seorang tokoh Quraisy berilmu yang mempelajari kitab-kitab suci terdahulu di masa fatrah. Ia termasuk orang pertama yang membenarkan bahwa malaikat yang datang kepada Nabi Muhammad ﷺ di Gua Hira' adalah Jibril (an-Namus) yang pernah turun kepada Nabi Musa.</p>"
+  },
+  "Muhammad bin 'Abdul Wahhab": {
+    "ar": "مُحَمَّدُ بْنُ عَبْدِ الْوَهَّابِ",
+    "w": "1115–1206 H / 1703–1792 M",
+    "ket": "<p>Ulama asal Najd, Semenanjung Arab, penulis <em>Kitabut Tauhid</em> dan <em>al-Ushul ats-Tsalatsah</em>. Ia banyak memopulerkan pembagian tauhid tiga ranah (rububiyyah, uluhiyyah, dan asma' wa shifat) mengikuti jejak Ibnu Taimiyah dalam gerakan dakwah pemurnian ibadah di Jazirah Arab.</p>"
+  },
+  "Imam asy-Syafi'i": {
+    "ar": "مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ",
+    "w": "150–204 H / 767–820 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Idris asy-Syafi'i al-Muththalibi, pendiri mazhab Syafi'i dan perumus pertama disiplin ushul fikih melalui kitab <em>ar-Risalah</em>. Ucapan tegasnya yang mencela ahli kalam ahli bid'ah sering dikutip dalam perdebatan sejarah ilmu kalam, meski ia sendiri juga pernah mendebat tokoh menyimpang seperti Hafsh al-Fard.</p>"
+  },
+  "al-Baihaqi": {
+    "ar": "أَبُو بَكْرٍ الْبَيْهَقِيُّ",
+    "w": "384–458 H / 994–1066 M",
+    "ket": "<p>Ahmad bin al-Husain bin 'Ali al-Baihaqi an-Naisaburi, ahli hadits dan pembela besar mazhab Syafi'i sekaligus akidah Asy'ariyyah asal Khurasan. Pengarang <em>as-Sunan al-Kubra</em>, <em>al-Asma' wash-Shifat</em>, dan <em>Manaqib asy-Syafi'i</em> yang menjelaskan duduk perkara sikap Imam asy-Syafi'i terhadap ilmu kalam.</p>"
+  },
+  "Ibnu 'Asakir": {
+    "ar": "أَبُو الْقَاسِمِ ابْنُ عَسَاكِرَ",
+    "w": "499–571 H / 1105–1176 M",
+    "ket": "<p>Tsiqatud-Din Abul Qasim 'Ali bin al-Hasan bin Hibatillah bin 'Asakir ad-Dimasyqi, hafizh hadits dan sejarawan besar Syam penulis <em>Tarikh Dimasyq</em>. Kitabnya <em>Tabyin Kadzibil Muftari</em> menjadi sumber sejarah utama mengenai biografi Imam Abul Hasan al-Asy'ari dan pembelaan atas manhaj Ahlussunnah.</p>"
+  },
+  "Abu Hanifah": {
+    "ar": "أَبُو حَنِيفَةَ النُّعْمَانُ",
+    "w": "80–150 H / 699–767 M",
+    "ket": "<p>Nu'man bin Tsabit al-Kufi, Imam A'zham dan pendiri mazhab Hanafi dari kalangan generasi tabi'in akhir atau atba'ut tabi'in. Kepada beliau dinisbatkan risalah akidah awal berjudul <em>al-Fiqhul Akbar</em>, yang menjadikan istilah \"al-fiqhul akbar\" salah satu nama klasik bagi ilmu tauhid.</p>"
+  },
+  "as-Suyuthi": {
+    "ar": "جَلَالُ الدِّينِ السُّيُوطِيُّ",
+    "w": "849–911 H / 1445–1505 M",
+    "ket": "<p>Jalaluddin 'Abdurrahman bin Abi Bakr as-Suyuthi al-Mishri, ulama ensiklopedis Mesir bermazhab Syafi'i yang menulis ratusan kitab dalam tafsir, hadits, bahasa, dan sejarah. Kitabnya <em>al-Jami' ash-Shaghir</em> menjadi rujukan penelusuran hadits, termasuk catatan atas riwayat Abu Sa'id tentang keutamaan tauhid dan shalat.</p>"
+  },
+  "Muhammad bin 'Ali ash-Shabban": {
+    "ar": "مُحَمَّدُ بْنُ عَلِيٍّ الصَّبَّانُ",
+    "w": "w. 1206 H / 1792 M",
+    "ket": "<p>Abul 'Irfan Muhammad bin 'Ali ash-Shabban al-Mishri, ulama besar Mesir dalam ilmu nahwu, balaghah, mantiq, dan sastra Arab. Ia dikenal sebagai penyusun tiga bait nazham <em>al-mabadi' al-'asyrah</em> (sepuluh prinsip dasar setiap ilmu) yang masyhur dikutip al-Bajuri dan dihafal di pesantren-pesantren.</p>"
+  },
+  "al-Hasan al-Yusi": {
+    "ar": "الْحَسَنُ بْنُ مَسْعُودٍ الْيُوسِيُّ",
+    "w": "1040–1102 H / 1631–1691 M",
+    "ket": "<p>Abu 'Ali al-Hasan bin Mas'ud al-Yusi, ulama besar Maroko yang menguasai ilmu kalam, fikih, bahasa Arab, dan sastra. Dalam syarah kecil al-Laqqani atas <em>Jauharatut Tauhid</em>, beliau disebut dalam sebagian catatan pinggir sebagai sahabat terpercaya yang meriwayatkan naskah redaksi <em>khala</em> pada Bait 2.</p>"
+  },
+  "Ahmad al-Malawi": {
+    "ar": "أَحْمَدُ بْنُ عَبْدِ الْفَتَّاحِ الْمَلَّوِيُّ",
+    "w": "1088–1181 H / 1677–1767 M",
+    "ket": "<p>Syihabuddin Ahmad bin 'Abdil Fattah al-Malawi asy-Syafi'i, ulama besar al-Azhar yang mahir dalam ilmu mantiq, balaghah, dan tauhid. Catatan-catatan halusnya atas <em>Jauharatut Tauhid</em> kerap dinukil al-Bajuri dengan sebutan asy-Syihab al-Malawi atau Syaikh al-Malawi.</p>"
+  },
+  "'Ukkasyah bin Mihshan": {
+    "ar": "عُكَّاشَةُ بْنُ مِحْصَنٍ الْأَسَدِيُّ",
+    "w": "w. 12 H / 633 M",
+    "ket": "<p>Sahabat mulia dari kalangan Muhajirin yang ikut serta dalam Perang Badar dan gugur sebagai syahid pada masa kekhalifahan Abu Bakr. Dalam kitab-kitab sirah dikisahkan bahwa pedangnya patah saat Perang Badar lalu Nabi ﷺ memberinya sepotong kayu bakar yang atas izin Allah berubah menjadi pedang kokoh.</p>"
+  },
+  "Abu Bakrah": {
+    "ar": "أَبُو بَكْرَةَ نُفَيْعُ بْنُ الْحَارِثِ",
+    "w": "w. 51 H / 671 M",
+    "ket": "<p>Nufai' bin al-Harits ats-Tsaqafi radhiyallahu 'anhu, sahabat Nabi ﷺ yang menetap di Bashrah dan banyak meriwayatkan hadits shahih. Salah satu riwayat terkenalnya adalah pesan Nabi ﷺ dalam khutbah Haji Wada' agar yang hadir menyampaikan ilmu kepada yang tidak hadir.</p>"
+  },
+  "'Abdul Muthalib": {
+    "ar": "عَبْدُ الْمُطَّلِبِ بْنُ هَاشِمٍ",
+    "w": "w. sekitar 578 M",
+    "ket": "<p>Syaibah bin Hasyim, pemimpin Quraisy yang dihormati di Makkah dan kakek Nabi Muhammad ﷺ dari jalur ayah. Ia yang menamai cucunya Muhammad dan mengasuhnya sepeninggal Aminah, serta dikenal lewat bait doanya kepada Allah saat pasukan bergajah Abrahah hendak menyerang Ka'bah.</p>"
+  },
+  "al-'Izz bin 'Abdissalam": {
+    "ar": "الْعِزُّ بْنُ عَبْدِ السَّلَامِ",
+    "w": "577–660 H / 1181–1262 M",
+    "ket": "<p>'Izzuddin 'Abdul 'Aziz bin 'Abdissalam as-Sulami asy-Syafi'i, bergelar Sulthanul 'Ulama, ulama besar Damaskus dan Mesir pengarang <em>Qawa'id al-Ahkam fi Mashalih al-Anam</em>. Pendapat khususnya yang mengutamakan sifat kenabian atas kerasulan dibahas dan ditanggapi al-Bajuri dalam syarah Bait 4.</p>"
+  },
+  "Ahmad as-Sajja'i": {
+    "ar": "أَحْمَدُ بْنُ أَحْمَدَ السُّجَاعِيُّ",
+    "w": "w. 1197 H / 1783 M",
+    "ket": "<p>Syihabuddin Ahmad bin Ahmad as-Sajja'i al-Azhari asy-Syafi'i, ulama Mesir abad ke-12 H yang banyak menulis hasyiyah dan nazham ringkas dalam nahwu, balaghah, dan akidah. Tiga bait nazhamnya yang menghimpun empat belas makna kata <em>rabb</em> dinukil lengkap oleh al-Bajuri.</p>"
+  },
+  "Abu Muhammad al-Juwaini": {
+    "ar": "أَبُو مُحَمَّدٍ الْجُوَيْنِيُّ",
+    "w": "w. 438 H / 1047 M",
+    "ket": "<p>'Abdullah bin Yusuf al-Juwaini asy-Syafi'i, ulama besar Naisabur dan ayahanda Imam al-Haramain al-Juwaini. Beliau dikenal lewat ketelitian fikihnya dalam mazhab Syafi'i, termasuk pandangannya yang menyamakan hukum salam tersendiri kepada selain nabi yang tidak hadir dengan hukum shalawat.</p>"
+  },
+  "Ibnu Ummi Maktum": {
+    "ar": "عَبْدُ اللّٰهِ بْنُ أُمِّ مَكْتُومٍ",
+    "w": "w. sekitar 15 H / 636 M",
+    "ket": "<p>'Abdullah bin Qais bin Za'idah radhiyallahu 'anhu, sahabat mulia dari Quraisy yang tunanetra dan menjadi salah seorang muadzin Nabi ﷺ di Madinah selain Bilal. Kisahnya menjadi bukti penting bahwa syarat sahabat adalah berjumpa dengan Nabi ﷺ, bukan keharusan melihat beliau secara fisik.</p>"
+  },
+  "'Abdullah bin Sa'd bin Abi as-Sarh": {
+    "ar": "عَبْدُ اللّٰهِ بْنُ سَعْدِ بْنِ أَبِي السَّرْحِ",
+    "w": "w. 36 H / 656 M",
+    "ket": "<p>Sahabat dari Bani 'Amir bin Lu'ayy yang sempat menjadi penulis wahyu lalu murtad, kemudian bertaubat dan kembali memeluk Islam dengan baik pada hari Fathu Makkah melalui jaminan 'Utsman bin 'Affan, dan kelak menjabat gubernur Mesir. Kasusnya menjadi contoh bahasan kembalinya status sahabat.</p>"
+  },
+  "Ibnu ash-Shalah": {
+    "ar": "عُثْمَانُ بْنُ عَبْدِ الرَّحْمٰنِ ابْنُ الصَّلَاحِ",
+    "w": "577–643 H / 1181–1245 M",
+    "ket": "<p>Taqiyuddin Abu 'Amr 'Utsman bin 'Abdirrahman asy-Syahrazuri, ahli hadits dan fukaha Syafi'i terkemuka di Damaskus, pengarang <em>Muqaddimah Ibni ash-Shalah</em> dalam ilmu hadits. Dalam masalah al-Khidhir, beliau termasuk ulama yang berpendapat bahwa al-Khidhir masih hidup.</p>"
+  },
+  "Ibnu al-Qayyim": {
+    "ar": "مُحَمَّدُ بْنُ أَبِي بَكْرٍ ابْنُ قَيِّمِ الْجَوْزِيَّةِ",
+    "w": "691–751 H / 1292–1350 M",
+    "ket": "<p>Syamsuddin Abu 'Abdillah Muhammad bin Abi Bakr al-Hanbali, ulama Damaskus pengarang <em>Zad al-Ma'ad</em> dan <em>al-Manar al-Munif</em>. Dalam kajian kritik sanad, beliau menegaskan bahwa riwayat-riwayat marfu' yang menyebut al-Khidhir masih hidup tidak ada yang shahih.</p>"
+  },
+  "al-Asymuni": {
+    "ar": "أَحْمَدُ بْنُ مُحَمَّدٍ الْأُشْمُونِيُّ",
+    "w": "838–929 H / 1435–1523 M",
+    "ket": "<p>Nuruddin Abul Hasan 'Ali bin Muhammad al-Asymuni asy-Syafi'i, pakar nahwu besar Mesir pengarang syarah masyhur atas <em>Alfiyyah Ibnu Malik</em> berjudul <em>Manhaj as-Salik</em>. Al-Bajuri mengutip pendapatnya tentang ketentuan pembuangan huruf <em>fa'</em> saat fi'il pengucapan (<em>qaul</em>) dibuang.</p>"
+  },
+  "Jalaluddin as-Suyuthi": {
+    "ar": "جَلَالُ الدِّينِ السُّيُوطِيُّ",
+    "w": "849–911 H / 1445–1505 M",
+    "ket": "<p>Abdurrahman bin Abi Bakr as-Suyuthi asy-Syafi'i, ulama besar Mesir yang produktif dalam tafsir, hadits, fikih, dan bahasa Arab. Karya nahwunya <em>Ham'ul Hawami'</em> dikutip al-Bajuri sebagai penguat bolehnya mempertahankan huruf <em>fa'</em> meskipun kata <em>fa-aqulu</em> ditakdirkan.</p>"
+  },
+  "ar-Raghib al-Ashfahani": {
+    "ar": "الرَّاغِبُ الْأَصْفَهَانِيُّ",
+    "w": "w. 502 H / 1108 M",
+    "ket": "<p>Abul Qasim al-Husain bin Muhammad ar-Raghib al-Ashfahani, ulama bahasa Arab, tafsir, dan akhlak Islam pengarang <em>al-Mufradat fi Gharib al-Qur'an</em>. Definisinya tentang <em>al-'ilm</em> sebagai mengetahui sesuatu dengan hakikatnya menjadi rujukan utama al-Bajuri pada Bait 5.</p>"
+  },
+  "al-Khalil bin Ahmad": {
+    "ar": "الْخَلِيلُ بْنُ أَحْمَدَ الْفَرَاهِيدِيُّ",
+    "w": "100–170 H / 718–786 M",
+    "ket": "<p>Abu 'Abdirrahman al-Khalil bin Ahmad al-Farahidi asal Bashrah, guru Sibawaih, perumus ilmu 'arudh (timbangan syair Arab) dan penyusun kamus bahasa Arab pertama <em>al-'Ain</em>. Nasihat masyhur tentang empat golongan manusia dalam ilmu dan kebodohan sering dinisbatkan kepadanya.</p>"
+  },
+  "al-Baqillani": {
+    "ar": "أَبُو بَكْرٍ الْبَاقِلَّانِيُّ",
+    "w": "338–403 H / 950–1013 M",
+    "ket": "<p>Qadhi Abu Bakr Muhammad bin ath-Thayyib al-Baqillani al-Maliki, tokoh utama generasi awal mazhab Asy'ari (<em>mutaqaddimun</em>) asal Bashrah yang menetap di Baghdad. Pengarang <em>at-Tamhid</em> dan <em>al-Inshaf</em> yang merapikan argumen rasional Ahlussunnah dalam membela tauhid.</p>"
+  },
+  "al-Juwaini": {
+    "ar": "إِمَامُ الْحَرَمَيْنِ الْجُوَيْنِيُّ",
+    "w": "419–478 H / 1028–1085 M",
+    "ket": "<p>Abul Ma'ali 'Abdul Malik bin 'Abdillah al-Juwaini asy-Syafi'i, bergelar Imamul Haramain, guru besar Imam al-Ghazali di Naisabur. Karyanya <em>al-Irsyad</em> dan <em>asy-Syamil</em> menjadi jembatan penting antara metode ilmu kalam <em>mutaqaddimun</em> dan <em>muta'akhkhirun</em>.</p>"
+  },
+  "Abu Hamid al-Ghazali": {
+    "ar": "أَبُو حَامِدٍ الْغَزَالِيُّ",
+    "w": "450–505 H / 1058–1111 M",
+    "ket": "<p>Hujjatul Islam Muhammad bin Muhammad al-Ghazali ath-Thusi asy-Syafi'i, ulama besar akidah, fikih, ushul, dan tasawuf. Pengarang <em>Ihya' 'Ulumiddin</em>, <em>al-Iqtishad fil I'tiqad</em>, dan <em>Tahafut al-Falasifah</em> yang membedah sekaligus membantah kekeliruan akidah para filsuf.</p>"
+  },
+  "Fakhruddin ar-Razi": {
+    "ar": "فَخْرُ الدِّينِ الرَّازِيُّ",
+    "w": "544–606 H / 1150–1210 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin 'Umar Fakhruddin ar-Razi asy-Syafi'i, tokoh sentral ilmu kalam <em>muta'akhkhirun</em>, ushul fikih, dan tafsir. Karya tafsir monumentalnya berjudul <em>Mafatih al-Ghaib</em> (<em>at-Tafsir al-Kabir</em>) dan karya kalamnya antara lain <em>al-Arba'in</em> serta <em>al-Mathalib al-'Aliyah</em>.</p>"
+  },
+  "Ibnu Sina": {
+    "ar": "ابْنُ سِينَا",
+    "w": "370–428 H / 980–1037 M",
+    "ket": "<p>Abu 'Ali al-Husain bin 'Abdillah bin Sina, filsuf dan dokter besar asal Bukhara pengarang <em>asy-Syifa'</em> dan <em>al-Qanun fi ath-Thibb</em>. Beberapa ajaran filsafatnya—seperti alam qadim, Tuhan tidak mengetahui rincian parsial, dan pengingkaran kebangkitan jasad—dibantah keras para ulama Ahlussunnah.</p>"
+  },
+  "'Abdul Qahir al-Baghdadi": {
+    "ar": "عَبْدُ الْقَاهِرِ الْبَغْدَادِيُّ",
+    "w": "w. 429 H / 1037 M",
+    "ket": "<p>Abu Manshur 'Abdul Qahir bin Thahir al-Baghdadi asy-Syafi'i, ulama kalam dan ushul fikih bermazhab Asy'ari yang lama mengajar di Naisabur. Karyanya <em>al-Farq bainal Firaq</em> dan <em>Ushuluddin</em> menjadi rujukan klasik dalam memetakan aliran-aliran akidah di dunia Islam.</p>"
+  },
+  "Abu Ishaq al-Isfarayini": {
+    "ar": "أَبُو إِسْحَاقَ الْإِسْفَرَايِينِيُّ",
+    "w": "w. 418 H / 1027 M",
+    "ket": "<p>Al-Ustadz Abu Ishaq Ibrahim bin Muhammad al-Isfarayini, imam besar Asy'ariyyah dan ushul fikih asal Khurasan yang sezaman dengan al-Baqillani. Al-Bajuri mengutip dua kalimat padatnya yang merangkum seluruh pokok ilmu tauhid antara <em>tanzih</em> dan penetapan sifat.</p>"
+  },
+  "asy-Syanwani": {
+    "ar": "مُحَمَّدُ بْنُ عَلِيٍّ الشَّنَوَانِيُّ",
+    "w": "w. 1233 H / 1818 M",
+    "ket": "<p>Syaikh Muhammad bin 'Ali asy-Syanwani asy-Syafi'i, ulama besar Mesir yang menjabat Syaikh al-Azhar sejak 1227 H hingga wafatnya. Hasyiyahnya atas <em>Jauharatut Tauhid</em> sering dirujuk al-Bajuri, termasuk dalam menukil dua kalimat ringkas al-Isfarayini.</p>"
+  },
+  "as-Sayyid asy-Syarif al-Jurjani": {
+    "ar": "السَّيِّدُ الشَّرِيفُ الْجُرْجَانِيُّ",
+    "w": "740–816 H / 1340–1413 M",
+    "ket": "<p>'Ali bin Muhammad as-Sayyid asy-Syarif al-Jurjani, tokoh besar ilmu kalam, mantiq, balaghah, dan bahasa Arab asal Astarabad. Pengarang kamus istilah <em>at-Ta'rifat</em> dan <em>Syarh al-Mawaqif</em>; analisisnya tentang tujuh kemungkinan hakikat nama kitab dikutip luas oleh al-Bajuri.</p>"
+  },
+  "al-Khayali": {
+    "ar": "شَمْسُ الدِّينِ الْخَيَالِيُّ",
+    "w": "w. 862 H / 1458 M",
+    "ket": "<p>Syamsuddin Ahmad bin Musa al-Khayali, ulama kalam terkemuka pada era Utsmani yang terkenal lewat hasyiyahnya atas <em>Syarh al-'Aqa'id an-Nasafiyyah</em> karya at-Taftazani. Al-Bajuri mengutip perumpamaannya yang jenaka: \"melepas sepatu sebelum sampai ke tepi sungai\".</p>"
+  },
+  "'Abdul Wahhab asy-Sya'rani": {
+    "ar": "عَبْدُ الْوَهَّابِ الشَّعْرَانِيُّ",
+    "w": "898–973 H / 1493–1565 M",
+    "ket": "<p>Abul Mawahib 'Abdul Wahhab bin Ahmad asy-Sya'rani asy-Syafi'i, ulama fikih dan sufi terkemuka Mesir pengarang <em>Latha'if al-Minan</em> dan <em>al-Mizan al-Kubra</em>. Pandangannya tentang adab menjauhi judul kitab yang menyerupai istilah wahyu dibahas al-Bajuri pada Bait 7.</p>"
+  },
+  "al-Khathib asy-Syirbini": {
+    "ar": "الْخَطِيبُ الشِّرْبِينِيُّ",
+    "w": "w. 977 H / 1570 M",
+    "ket": "<p>Syamsuddin Muhammad bin Ahmad al-Khathib asy-Syirbini, ulama besar mazhab Syafi'i asal Mesir pengarang kitab fikih rujukan <em>Mughnil Muhtaj</em> dan kitab tafsir <em>as-Siraj al-Munir</em>. Al-Bajuri menyebutnya \"Syaikh al-Khathib\" saat menukil nasihat tentang celanya mengharap surga tanpa amal.</p>"
+  },
+  "Ibnu Malik": {
+    "ar": "ابْنُ مَالِكٍ الْأَنْدَلُسِيُّ",
+    "w": "600–672 H / 1204–1274 M",
+    "ket": "<p>Jamaluddin Muhammad bin 'Abdillah bin Malik ath-Tha'i, imam besar ilmu nahwu dan bahasa Arab asal Jaen, Andalusia, yang mengajar hingga wafat di Damaskus. Pengarang nazham masyhur <em>Alfiyyah Ibnu Malik</em> dalam bahar rajaz yang bait pembukanya dikutip al-Bajuri pada Bait 8.</p>"
+  },
+  "Rabi'ah al-'Adawiyyah": {
+    "ar": "رَابِعَةُ الْعَدَوِيَّةُ",
+    "w": "w. 185 H / 801 M",
+    "ket": "<p>Rabi'ah binti Isma'il al-'Adawiyyah, ahli ibadah dan tokoh sufi perempuan masyhur asal Bashrah pada abad ke-2 H. Ia dikenal luas dengan munajat kecintaan murni kepada Allah semata—yang mencerminkan derajat tertinggi keikhlasan (<em>'ulya</em>) dalam pengajaran para ulama.</p>"
+  },
+  "Muhammad al-Ubbi": {
+    "ar": "مُحَمَّدُ بْنُ خَلْفَةَ الْأُبِّيُّ",
+    "w": "w. 827 H / 1424 M",
+    "ket": "<p>Abu 'Abdillah Muhammad bin Khalfah al-Wasytani al-Ubbi al-Maliki, ulama hadits dan akidah terkemuka asal Tunisia. Penulis kitab <em>Ikmal Ikmal al-Mu'lim</em>, syarah besar atas <em>Shahih Muslim</em> yang banyak dikutip ulama Asy'ariyyah termasuk dalam bahasan keselamatan <em>ahl al-fatrah</em>.</p>"
+  },
+  "Imru'ul Qais": {
+    "ar": "امْرُؤُ الْقَيْسِ",
+    "w": "w. skt. 545 M",
+    "ket": "<p>Hunduj bin Hujr al-Kindi, penyair paling masyhur pada masa Jahiliyyah yang kasidahnya termasuk dalam <em>al-Mu'allaqat</em>. Namanya sering disebut dalam perbahasan ulama kalam dan hadits mengenai riwayat-riwayat tentang sebagian tokoh <em>ahl al-fatrah</em>.</p>"
+  },
+  "Hatim ath-Tha'i": {
+    "ar": "حَاتِمٌ الطَّائِيُّ",
+    "w": "w. skt. 578 M",
+    "ket": "<p>Hatim bin 'Abdillah bin Sa'd dari kabilah Thayyi', tokoh dan penyair Arab pra-Islam yang menjadi teladan kedermawanan di jazirah Arab. Kisahnya tentang kemurahan hati dan nasibnya di akhirat dibahas para ulama saat mengurai hukum <em>ahl al-fatrah</em>.</p>"
+  },
+  "Mulla 'Ali al-Qari": {
+    "ar": "مُلَّا عَلِيٌّ الْقَارِي",
+    "w": "w. 1014 H / 1606 M",
+    "ket": "<p>Nuruddin 'Ali bin Sulthan Muhammad al-Qari al-Harawi al-Hanafi, ulama besar ahli hadits, fikih Hanafi, dan akidah yang menetap dan wafat di Makkah. Penulis <em>Mirqat al-Mafatih</em>, syarah <em>al-Fiqh al-Akbar</em>, syarah <em>asy-Syifa'</em>, serta risalah bantahan atas isu imannya Fir'aun berjudul <em>Farr al-'Aun</em>.</p>"
+  },
+  "'Abdurrahman as-Suhaili": {
+    "ar": "عَبْدُ الرَّحْمٰنِ السُّهَيْلِيُّ",
+    "w": "508–581 H / 1114–1185 M",
+    "ket": "<p>Abul Qasim 'Abdurrahman bin 'Abdillah as-Suhaili al-Andalusi, ulama besar sirah, bahasa, dan tafsir asal Malaga yang wafat di Maroko. Karyanya yang paling masyhur adalah <em>ar-Raudh al-Unuf</em>, syarah atas <em>Sirah Ibnu Hisyam</em>, yang dikutip al-Bajuri tentang keluasan kekuasaan dan karunia Allah kepada Nabi ﷺ.</p>"
+  },
+  "Ibnu Qayyim al-Jauziyyah": {
+    "ar": "ابْنُ قَيِّمِ الْجَوْزِيَّةِ",
+    "w": "691–751 H / 1292–1350 M",
+    "ket": "<p>Syamsuddin Abu 'Abdillah Muhammad bin Abi Bakr al-Jauziyyah, ulama fikih, akidah, dan penyucian jiwa asal Damaskus sekaligus murid utama Ibnu Taimiyah. Dalam karya-karyanya seperti <em>Miftah Dar as-Sa'adah</em> dan <em>Thariq al-Hijratain</em>, ia menguraikan secara mendalam soal baik-buruk dan nasib <em>ahl al-fatrah</em>.</p>"
+  },
+  "Ibnu 'Arabi": {
+    "ar": "ابْنُ عَرَبِيٍّ",
+    "w": "560–638 H / 1165–1240 M",
+    "ket": "<p>Muhyiddin Muhammad bin 'Ali bin Muhammad bin 'Arabi ath-Tha'i al-Andalusi, tokoh tasawuf falsafi penulis <em>al-Futuhat al-Makkiyyah</em> dan <em>Fushush al-Hikam</em>. Sebagian pandangannya, termasuk keterangan yang dinisbatkan kepadanya tentang imannya Fir'aun, menuai bantahan tegas dari jumhur ulama Ahlussunnah.</p>"
+  },
+  "Tajuddin as-Subki": {
+    "ar": "تَاجُ الدِّينِ السُّبْكِيُّ",
+    "w": "727–771 H / 1327–1370 M",
+    "ket": "<p>Abu Nashr 'Abdul Wahhab bin 'Ali as-Subki asy-Syafi'i, hakim agung Damaskus, sejarawan, dan pakar ushul fikih serta akidah Asy'ariyyah. Karyanya <em>Jam' al-Jawami'</em> dalam ushul fikih dan akidah menjadi rujukan baku yang dikutip al-Bajuri saat menjelaskan sikap Mu'tazilah terhadap akal.</p>"
+  },
+  "Plato": {
+    "ar": "أَفْلَاطُونُ",
+    "w": "427–347 SM",
+    "ket": "<p>Filsuf Yunani klasik, murid Socrates dan guru Aristoteles, pendiri Akademi di Athena. Dalam salah satu dialog awalnya yang berjudul <em>Euthyphro</em>, ia mengajukan pertanyaan terkenal mengenai hubungan antara kebaikan moral dan kehendak Tuhan yang sejalan dengan perbahasan <em>tahsin</em> dan <em>taqbih</em> dalam ilmu kalam.</p>"
+  },
+  "Imam al-Haramain al-Juwaini": {
+    "ar": "إِمَامُ الْحَرَمَيْنِ الْجُوَيْنِيُّ",
+    "w": "419–478 H / 1028–1085 M",
+    "ket": "<p>Abul Ma'ali 'Abdul Malik bin 'Abdillah al-Juwaini asy-Syafi'i, mahaguru Imam al-Ghazali dan salah satu tokoh puncak akidah Asy'ariyyah serta ushul fikih. Penulis <em>al-Irsyad</em>, <em>asy-Syamil</em>, dan <em>al-Waraqat</em>; ia menegaskan bahwa hakikat akal adalah mengetahui wajibnya yang wajib, jaiznya yang jaiz, dan mustahilnya yang mustahil.</p>"
+  },
+  "ath-Thabari": {
+    "ar": "ابْنُ جَرِيرٍ الطَّبَرِيُّ",
+    "w": "224–310 H / 839–923 M",
+    "ket": "<p>Abu Ja'far Muhammad bin Jarir ath-Thabari, imam para mufassir dan sejarawan Islam asal Amul, Thabaristan, yang menetap di Baghdad. Kitab tafsirnya <em>Jami' al-Bayan</em> (Tafsir ath-Thabari) menghimpun riwayat-riwayat salaf secara menyeluruh, termasuk ragam tafsiran atas QS. asy-Syu'ara': 219.</p>"
+  },
+  "Abu Nu'aim al-Ashbahani": {
+    "ar": "أَبُو نُعَيْمٍ الْأَصْبَهَانِيُّ",
+    "w": "336–430 H / 948–1038 M",
+    "ket": "<p>Ahmad bin 'Abdillah bin Ahmad al-Ashbahani, ahli hadits dan sejarawan besar asal Isfahan penulis <em>Hilyat al-Auliya'</em> dan <em>Dala'il an-Nubuwwah</em>. Dalam <em>Dala'il an-Nubuwwah</em> ia meriwayatkan hadits tentang perpindahan cahaya Nabi ﷺ di sulbi-sulbi yang suci yang dibahas ulama dalam soal kesucian nasab Nabi.</p>"
+  },
+  "Ibnu 'Abbas": {
+    "ar": "عَبْدُ اللّٰهِ بْنُ عَبَّاسٍ",
+    "w": "3 SH–68 H / 619–687 M",
+    "ket": "<p>'Abdullah bin 'Abbas bin 'Abdil Muththalib radhiyallahu 'anhuma, sepupu Nabi ﷺ yang dijuluki <em>Tarjumanul Qur'an</em> (juru tafsir Al-Qur'an) berkat doa khusus Rasulullah ﷺ agar ia dikaruniai kefahaman agama dan ilmu takwil.</p>"
+  },
+  "'Aisyah binti Abi Bakr": {
+    "ar": "عَائِشَةُ بِنْتُ أَبِي بَكْرٍ",
+    "w": "w. 58 H / 678 M",
+    "ket": "<p>Ummul Mukminin 'Aisyah binti Abi Bakr ash-Shiddiq radhiyallahu 'anha, istri Nabi Muhammad ﷺ yang amat faqih, cerdas, dan termasuk sahabat terbanyak yang meriwayatkan hadits Nabi serta menjadi rujukan utama para sahabat dan tabi'in.</p>"
+  },
+  "'Urwah bin az-Zubair": {
+    "ar": "عُرْوَةُ بْنُ الزُّبَيْرِ",
+    "w": "23–94 H / 644–713 M",
+    "ket": "<p>Abu 'Abdillah 'Urwah bin az-Zubair bin al-'Awwam, salah satu dari tujuh ahli fikih besar (<em>fuqaha' as-sab'ah</em>) Madinah dari kalangan tabi'in dan keponakan Ummul Mukminin 'Aisyah radhiyallahu 'anha yang banyak meriwayatkan hadits dan sirah darinya.</p>"
+  },
+  "al-Yusi": {
+    "ar": "الْحَسَنُ بْنُ مَسْعُودٍ الْيُوسِيُّ",
+    "w": "1040–1102 H / 1631–1691 M",
+    "ket": "<p>Abu 'Ali al-Hasan bin Mas'ud al-Yusi al-Maghribi, ulama besar Maroko ahli tauhid, fikih Maliki, sastra, dan tasawuf yang dijuluki pembaharu ilmu di negeri Maghrib. Pengarang <em>Hasyiyah 'ala Syarh al-Kubra</em> as-Sanusi dan <em>al-Muhadharat</em>; kisahnya tentang dua perempuan yang keliru membayangkan Allah sebagai makhluk dikutip al-Bajuri untuk menegaskan bahaya akidah tanpa ilmu.</p>"
+  },
+  "al-Amidi": {
+    "ar": "سَيْفُ الدِّينِ الْآمِدِيُّ",
+    "w": "551–631 H / 1156–1233 M",
+    "ket": "<p>Saifuddin Abul Hasan 'Ali bin Abi 'Ali al-Amidi, imam besar ilmu kalam Asy'ariyyah dan ushul fikih bermazhab Syafi'i asal Amid (Diyarbakir) yang mengajar di Kairo dan Damaskus. Pengarang <em>Abkar al-Afkar</em>, <em>Ghayatul Maram</em>, dan <em>al-Ihkam fi Ushulil Ahkam</em>; beliau meriwayatkan kesepakatan ulama Asy'ariyyah bahwa seorang muqallid tidak dihukumi kafir.</p>"
+  },
+  "Abu Hasyim al-Jubba'i": {
+    "ar": "أَبُو هَاشِمٍ الْجُبَّائِيُّ",
+    "w": "277–321 H / 890–933 M",
+    "ket": "<p>'Abdussalam bin Muhammad bin 'Abdul Wahhab al-Jubba'i, tokoh terkemuka aliran Mu'tazilah Bashrah dan putra Abu 'Ali al-Jubba'i. Dikenal dengan teori <em>ahwal</em> dalam ilmu kalam serta dua pendapatnya yang masyhur dikritik Ahlussunnah: tidak sahnya iman seorang muqallid dan anggapan bahwa kewajiban pertama mukallaf adalah keraguan.</p>"
+  },
+  "Usamah bin Zaid": {
+    "ar": "أُسَامَةُ بْنُ زَيْدٍ",
+    "w": "w. 54 H / 674 M",
+    "ket": "<p>Abu Muhammad Usamah bin Zaid bin Haritsah <em>radhiyallahu 'anhuma</em>, sahabat mulia yang dijuluki <em>Hibb Rasulillah</em> (kesayangan Rasulullah ﷺ) sekaligus panglima muda yang diangkat Nabi ﷺ menjelang wafatnya. Teguran tegas Nabi ﷺ kepadanya ketika ia membunuh seseorang yang baru mengucapkan syahadat menjadi kaidah emas bahwa hukum dunia bergantung pada pengakuan lahir.</p>"
+  },
+  "Abu Bakar ash-Shiddiq": {
+    "ar": "أَبُو بَكْرٍ الصِّدِّيقُ",
+    "w": "w. 13 H / 634 M",
+    "ket": "<p>'Abdullah bin 'Utsman at-Taimi <em>radhiyallahu 'anhu</em>, sahabat paling utama, pendamping hijrah Rasulullah ﷺ, dan khalifah pertama kaum Muslimin. Ungkapan hikmah masyhur tentang batas akal manusia, \"Ketidakmampuan mencapai hakikat pengenalan adalah pengenalan itu sendiri,\" sering dinisbatkan kepada beliau dalam kitab-kitab akidah dan tasawuf.</p>"
+  },
+  "al-Qadhi al-Baqillani": {
+    "ar": "الْقَاضِي أَبُو بَكْرٍ الْبَاقِلَّانِيُّ",
+    "w": "338–403 H / 950–1013 M",
+    "ket": "<p>Abu Bakr Muhammad bin ath-Thayyib al-Baqillani, imam besar generasi awal Asy'ariyyah asal Bashrah yang bermazhab Maliki dan dijuluki <em>Syaikhus Sunnah</em>. Pengarang <em>at-Tamhid</em>, <em>al-Inshaf</em>, dan <em>I'jazul Qur'an</em>; beliau merinci bahwa kewajiban pertama mukallaf adalah bagian awal penalaran, yakni menyusun premis pertama tentang kebaruan alam.</p>"
+  },
+  "Mu'adz bin Jabal": {
+    "ar": "مُعَاذُ بْنُ جَبَلٍ",
+    "w": "w. 18 H / 639 M",
+    "ket": "<p>Abu 'Abdirrahman Mu'adz bin Jabal al-Anshari <em>radhiyallahu 'anhu</em>, sahabat mulia dari kalangan Anshar yang dipuji Rasulullah ﷺ sebagai umat yang paling mengetahui perkara halal dan haram. Hadits pengutusannya sebagai dai dan hakim ke Yaman menjadi landasan utama urutan dakwah Islam yang dimulai dari persaksian tauhid.</p>"
+  },
+  "René Descartes": {
+    "ar": "رِينِيه دِيكَارْت",
+    "w": "1596–1650 M",
+    "ket": "<p>Filsuf dan matematikawan Prancis abad ke-17 yang menggagas metode meragukan segala sesuatu terlebih dahulu untuk menemukan fondasi kepastian akal. Gagasannya kerap dibandingkan oleh para pengkaji akidah dengan pendapat Abu Hasyim al-Jubba'i yang menjadikan keraguan sebagai kewajiban pertama, suatu pandangan yang ditolak al-Bajuri dalam ilmu tauhid.</p>"
   }
 }

@@ -22,15 +22,14 @@
 | 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham) | 1 file (127 hal) | `#8B452A` | Menunggu |
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal) | `#2B6141` | Menunggu |
 | 11 | *Ilmu Ushul Fikih* Jilid 1–2 | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa → dipecah) | `#8A4E16` | Menunggu |
-| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Kitab #1 — Sampel Acuan Emas siap tinjau** (`buku.json`, `B00/bab.json`, `00-001`, `00-004`, `TOTAL ISSUES: 0`) |
+| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Jilid 1 progres: Bab 0–4 tuntas (23/91 bahasan, 114 tokoh, `TOTAL ISSUES: 0`)** |
 | 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal) | `#1B5E54` | Menunggu |
 
-## Catatan Tahap Sampel Acuan Emas (*Syarah Jauharah Tauhid*)
-- Selesai dan lulus gerbang mutu (`TOTAL ISSUES: 0`):
-  - `kitab/syarah-jauharah-tauhid/buku.json` (Pengantar Kitab + SVG `tangga`)
-  - `kitab/syarah-jauharah-tauhid/tokoh.json` (12 tokoh)
-  - `kitab/syarah-jauharah-tauhid/bab/00/bab.json` (Pengantar Bab 1 + Kartu Identitas + SVG `sungai` + Kesimpulan + Ikhtisar & Daftar Istilah + 7 *Su'al Muraja'ah* ber-`<details>`)
-  - `kitab/syarah-jauharah-tauhid/bab/00/00-001.json` (*Khutbah al-Bajuri*: 8 pasangan 1-ke-1 selang-seling, SVG `radial` & `lingkaran`, total 14.264 hrf vs awal 3.551 hrf)
-  - `kitab/syarah-jauharah-tauhid/bab/00/00-004.json` (*Hamdalah: Hakikat Pujian*, Bait 1: `.bait-card` + `.susunan`, 19 pasangan 1-ke-1 selang-seling, `.qayd`, SVG `venn` & `matriks`, `.syubhat` Munazharah, takhrij Shahih Muslim no. 2577, total 19.732 hrf vs awal 12.077 hrf)
-- Build sukses: `dist/Syarah Jauharah Tauhid - Jilid 1.html` (0,64 MB) dan `dist/Syarah Jauharah Tauhid - Jilid 2.html` (0,50 MB).
-- Menunggu tinjauan & persetujuan Bos sebelum menuntaskan sisa Bab 0 (`00-002`, `00-003`, `00-005`) hingga Bab 25.
+## Progres *Syarah Jauharah Tauhid* — Jilid 1 (Bab 0–12, 91 bahasan)
+- [x] `buku.json` (Pengantar Kitab + SVG `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 0** (*Pembukaan Kitab*, 5/5 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 1** (*Nabi Pembawa Tauhid*, 7/7 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 2** (*Sebab Penulisan, Nama, dan Doa Nazhim*, 4/4 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 3** (*Kewajiban Mukallaf dan Hukum Akal*, 3/3 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 4** (*Taklid dan Kewajiban Pertama*, 4/4 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
+- [ ] **Bab 5–12** (68 bahasan tersisa) — sedang dikerjakan paralel.
