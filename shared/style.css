@@ -683,8 +683,9 @@ details.susunan-d .susunan{margin:0;border:0;border-radius:0;padding:12px 16px 1
 .fn-foot ol.fn-list li{margin:.55em 0}
 
 /* filter tambahan lintas disiplin */
-.hide-tkr .p-tkr{display:none}
-.hide-ar.hide-tr.hide-rk.hide-mf.hide-tkr.hide-ex.hide-pp.hide-ah.hide-kr.hide-nt .allhidden{display:block}
+.hide-tkr .p-tkr,.hide-sp .p-sp{display:none}
+.p-sp details.susunan-d{margin:0}
+.hide-ar.hide-tr.hide-sp.hide-rk.hide-mf.hide-tkr.hide-ex.hide-pp.hide-ah.hide-kr.hide-nt .allhidden{display:block}
 
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}

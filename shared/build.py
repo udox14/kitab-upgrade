@@ -11,9 +11,9 @@ import alat
 
 SHARED = alat.SHARED
 ROOT = alat.ROOT
-UNIT_FIELDS = {'id', 'title', 'jn', 'bt', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'fn', 'pg', 'catatan'}
+UNIT_FIELDS = {'id', 'title', 'jn', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'fn', 'pg', 'catatan'}
 BAB_FIELDS = {'kn', 'id', 'ar', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan', 'hd', 'catatan'}
-HTML_FIELDS = {'bt', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
+HTML_FIELDS = {'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
 
 
 def jload(p, errors, name):
@@ -146,7 +146,7 @@ def render(meta, J, sub, BK, TK, jilid_nama=None):
         .replace('{{BRAND_SUB}}', meta.get('brandSub', ''))
         .replace('{{SEARCH_PH}}', meta.get('searchPh', 'Cari kata Arab, istilah, atau bahasan...'))
         .replace('{{FOOT}}', meta.get('foot', ''))
-        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'jnLabels', 'krBottom')}))
+        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'jnLabels', 'krBottom', 'mfBeforeRk')}))
         .replace('{{BAGIAN}}', js(J.get('BAGIAN', [])))
         .replace('{{BAB}}', js([slim(m) for m in sub]))
         .replace('{{BUKU}}', js(BK))

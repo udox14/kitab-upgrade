@@ -190,8 +190,8 @@ const ALLU=[];KITAB.forEach(k=>k.u.forEach(u=>ALLU.push(u)));
 const FDEF=[
   ['ar','Teks Arab',u=>u.mt],
   ['tr','Terjemah',u=>u.tr],
-  ['rk',LB.rk,u=>u.rk],
-  ['mf',LB.mf,u=>u.mf],
+  ['sp',LB.sp||'Susunan Prosa',u=>u.sp],
+  ...(META.mfBeforeRk?[['mf',LB.mf,u=>u.mf],['rk',LB.rk,u=>u.rk]]:[['rk',LB.rk,u=>u.rk],['mf',LB.mf,u=>u.mf]]),
   ['tkr',LB.tkr,u=>u.tk&&u.tk.length],
   ['ex',LB.ex,u=>u.ex||u.is],
   ['pp',LB.pp,u=>u.pp],
@@ -294,15 +294,18 @@ function render(i,push){
   }else{
     const u=k.u[x.u],P=headPath(k,u.hp);
     (u.fn||[]).forEach(n=>{curFnMap[String(n.n)]=n;});
+    const spH=u.sp?part('p-sp',LB.sp||'Susunan Kalimat Prosa',`<div class="prose">${u.sp}</div>`):'';
+    const mfH=u.mf?part('p-mf',LB.mf,`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'';
+    const rkH=u.rk?part('p-rk',LB.rk,u.rk):'';
+    const tkH=u.tk&&u.tk.length?part('p-tkr',LB.tkr,`<details class="tkd"><summary>${u.tk.length} riwayat diperiksa</summary><ul class="tkl">${u.tk.map(t=>`<li>${djBadge(t.d)}<span class="tk-r">${t.r}<span class="tk-s">${esc(t.s)}</span></span></li>`).join('')}</ul></details>`):'';
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)}</p>`+
       (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar||'')}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
-      (u.bt?part('p-mttr',LB.bt||'Bait Nazham dan Susunan Kalimat',`<div class="prose">${u.bt}</div>`):'')+
+      (u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'')+
       renderMatanTr(u)+
-      (u.rk?part('p-rk',LB.rk,u.rk):'')+
-      (u.tk&&u.tk.length?part('p-tkr',LB.tkr,`<details class="tkd"><summary>${u.tk.length} riwayat diperiksa</summary><ul class="tkl">${u.tk.map(t=>`<li>${djBadge(t.d)}<span class="tk-r">${t.r}<span class="tk-s">${esc(t.s)}</span></span></li>`).join('')}</ul></details>`):'')+
-      (u.mf?part('p-mf',LB.mf,`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
+      spH+
+      (META.mfBeforeRk?(mfH+rkH+tkH):(rkH+tkH+mfH))+
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+
       (u.ah?part('p-ah',LB.ah,`<div class="prose ahs">${u.ah}</div>`):'')+
@@ -351,7 +354,7 @@ UNITS.forEach((x,i)=>{
   const k=KITAB[x.k];
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
-  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['tr','rk','mf','ex','pp','ah','kr','is','nt'].map(f=>strip(u[f]))].join(' ')]);}
+  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
 const AR=/[\u0600-\u06ff]/;

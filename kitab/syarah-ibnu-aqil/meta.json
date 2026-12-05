@@ -10,7 +10,8 @@
   "searchPh": "Cari kata Arab, bait, kaidah nahwu, syahid, atau tokoh...",
   "storageKey": "syarah-ibnu-aqil",
   "krBottom": true,
-  "foot": "Syarah Ibnu 'Aqil 'ala Alfiyah Ibnu Malik karya Imam Baha'uddin 'Abdullah bin 'Aqil al-Hasyimi (w. 769 H) atas nazham al-Khulashah (Alfiyah, 1.002 bait) karya Imam Jamaluddin Muhammad bin Malik ath-Tha'i (w. 672 H), merujuk tahqiq dan hasyiyah Minhatul Jalil karya Syaikh Muhammad Muhyiddin 'Abdul Hamid (w. 1392 H). Teks ayat memakai rasm Utsmani; bait Alfiyah beserta terjemah per bait, susunan kalimat, syarah dan terjemah disusun selang-seling disertai kosakata, peta kaidah, perbandingan Bashrah–Kufah, bedah i'rab, syawahid syair, miskonsepsi, dan catatan kaki. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "mfBeforeRk": true,
+  "foot": "Syarah Ibnu 'Aqil 'ala Alfiyah Ibnu Malik karya Imam Baha'uddin 'Abdullah bin 'Aqil al-Hasyimi (w. 769 H) atas nazham al-Khulashah (Alfiyah, 1.002 bait) karya Imam Jamaluddin Muhammad bin Malik ath-Tha'i (w. 672 H), merujuk tahqiq dan hasyiyah Minhatul Jalil karya Syaikh Muhammad Muhyiddin 'Abdul Hamid (w. 1392 H). Teks ayat memakai rasm Utsmani; bait Alfiyah beserta terjemah per bait, syarah dan terjemah selang-seling, susunan kalimat prosa, kosakata, ringkasan inti, peta kaidah, perbandingan Bashrah–Kufah, bedah i'rab, syawahid syair, miskonsepsi, dan catatan kaki disusun tertib. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
   "theme": {
     "light": {
       "--accent": "#1B5E54",
@@ -28,10 +29,11 @@
     }
   },
   "labels": {
-    "bt": "Bait Alfiyah dan Susunan Kalimat",
+    "bt": "Bait Alfiyah",
+    "sp": "Susunan Kalimat Prosa",
     "rk": "Ringkasan Inti",
     "tkr": "Takhrij Riwayat",
-    "mf": "Kosakata",
+    "mf": "Kosakata Penting",
     "ex": "Penjelasan",
     "pp": "Peta Kaidah dan Perbandingan Mazhab",
     "ah": "Bedah I'rab, Tashrif, dan Syawahid",

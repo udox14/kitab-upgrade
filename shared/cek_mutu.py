@@ -59,7 +59,7 @@ EJAAN = [
     (re.compile(r'\btobat\b', re.I), 'taubat'),
     (re.compile(r'\bAl-?Quran\b|\bAlquran\b|\bal-Quran\b'), "Al-Qur'an"),
 ]
-READER_FIELDS = ('title', 'bt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
+READER_FIELDS = ('title', 'bt', 'sp', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
 
 
 # ------------------------------------------------------------------ SVG checks (exact port from milal)
@@ -443,7 +443,7 @@ class Checker:
         new_total = (
             prose + alat.text_len(S.get('pp', '')) + alat.text_len(ah)
             + alat.text_len(kr) + alat.text_len(is_) + alat.text_len(nt)
-            + alat.text_len(rk) + alat.text_len(mf)
+            + alat.text_len(rk) + alat.text_len(mf) + alat.text_len(S.get('sp', ''))
         )
         if orig_len > 0 and new_total < orig_len:
             bad('EX BELOW ORIG', 'total pembahasan baru (%d) < versi awal (%d) — kualitas tidak boleh turun!' % (new_total, orig_len))
@@ -460,7 +460,7 @@ class Checker:
             bad('TK LOW', '%d takhrij < %d' % (len(tk), TK_NEED(u.get('hd', 0))))
 
         # Ayat, tokoh, SVG
-        for f in ('ex', 'pp', 'ah', 'kr', 'is', 'nt', 'rk'):
+        for f in ('ex', 'pp', 'ah', 'kr', 'is', 'nt', 'rk', 'sp'):
             h = S.get(f)
             if not isinstance(h, str):
                 continue
