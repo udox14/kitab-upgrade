@@ -23,7 +23,7 @@
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal) | `#2B6141` | Menunggu |
 | 11 | *Ilmu Ushul Fikih* Jilid 1–2 | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa → dipecah) | `#8A4E16` | Menunggu |
 | 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Jilid 1 SELESAI 100% (Bab 0–12: 91/91)** · **Jilid 2 berjalan: Bab 13–21 selesai (69/93 bahasan, total 426 tokoh, `TOTAL ISSUES: 0`)** |
-| 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal) | `#1B5E54` | Menunggu |
+| 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal → 81 bab, 402 bahasan) | `#1B5E54` | **Sampel SELESAI: kerangka 4 jilid + `buku.json` + `tokoh.json` (25 tokoh) + Bab 0–1 tuntas (8/96 bahasan Jilid 1, 14 SVG, `TOTAL ISSUES: 0`)** |
 
 ## Progres *Syarah Jauharah Tauhid* — Jilid 1 (Bab 0–12, 91/91 bahasan — SELESAI)
 - [x] `buku.json` (Pengantar Kitab + SVG `tangga`) & `tokoh.json` (**426 tokoh** hingga Bab 21) — `TOTAL ISSUES: 0`
@@ -53,3 +53,10 @@
 - [x] **Bab 20** (*Balasan Amal dan Peristiwa-Peristiwa Hari Kiamat*, 7/7 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 21** (*Alam Gaib yang Agung, Surga-Neraka, Haudh, dan Syafaat*, 7/7 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [ ] **Bab 22–25** (24 bahasan) — sedang dikerjakan.
+
+## Progres *Syarah Ibnu 'Aqil* — Sampel Jilid 1 (Bab 0–1, 8/96 bahasan Jilid 1; total 81 bab / 402 bahasan lintas 4 jilid)
+- [x] Kerangka 4 jilid: `meta.json` (tema hijau zamrud `#1B5E54` / `#73C7BA`), `data.json` (81 bab, 402 bahasan utuh dari `awal/`), `buku.json` (Pengantar Kitab + SVG `tangga` 4 jilid), `tokoh.json` (**25 tokoh**) — `TOTAL ISSUES: 0`
+- [x] **Bab 0** (*Mukadimah Sang Nazhim*, Bait 1–7, 3/3 bahasan + `bab.json` + 4 SVG: `sungai`, `radial`, `perisai`, `timbangan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 1** (*Kalam dan Unsur-Unsur Penyusunnya*, Bait 8–14, 5/5 bahasan + `bab.json` + 3 syahid syair bernomor + 9 SVG: `pohon`, `lingkaran`, `venn`, `radial`, `pohon`, `matriks`, `cermin`, `tangga`, `timbangan`) — `TOTAL ISSUES: 0`
+- [x] **Build sampel HTML**: `dist/Syarah Ibnu Aqil - Jilid 1.html` (0,81 MB) serta kerangka Jilid 2–4 tanpa galat — siap ditinjau sebelum lanjut Bab 2 dst.
+- [ ] **Bab 2–12** Jilid 1 (88 bahasan) & Jilid 2–4 (306 bahasan) — menunggu persetujuan sampel.
