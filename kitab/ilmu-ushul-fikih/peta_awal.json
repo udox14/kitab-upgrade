@@ -1,0 +1,1388 @@
+{
+  "00-001": {
+    "jilid": 1,
+    "article": "biografi",
+    "poin": "biografi-p1",
+    "pair_slice": [
+      0,
+      12
+    ]
+  },
+  "00-002": {
+    "jilid": 1,
+    "article": "pengantar",
+    "poin": "pengantar-p1",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "00-003": {
+    "jilid": 1,
+    "article": "pengantar",
+    "poin": "pengantar-p2",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "00-004": {
+    "jilid": 1,
+    "article": "pengantar",
+    "poin": "pengantar-p3",
+    "pair_slice": [
+      0,
+      11
+    ]
+  },
+  "01-001": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "01-002": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p2",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "01-003": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p3",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "01-004": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p4",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "01-005": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p5",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "01-006": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p6",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "01-007": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p7",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "01-008": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p8",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "01-009": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p9",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "01-010": {
+    "jilid": 1,
+    "article": "muqaddimah",
+    "poin": "muqaddimah-p10",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "02-001": {
+    "jilid": 1,
+    "article": "adillah",
+    "poin": "adillah-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "02-002": {
+    "jilid": 1,
+    "article": "adillah",
+    "poin": "adillah-p2",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "02-003": {
+    "jilid": 1,
+    "article": "adillah",
+    "poin": "adillah-p3",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "02-004": {
+    "jilid": 1,
+    "article": "adillah",
+    "poin": "adillah-p4",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "02-005": {
+    "jilid": 1,
+    "article": "adillah",
+    "poin": "adillah-p5",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "03-001": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p1",
+    "pair_slice": [
+      0,
+      1
+    ]
+  },
+  "03-002": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "03-003": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p3",
+    "pair_slice": [
+      0,
+      1
+    ]
+  },
+  "03-004": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p4",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "03-005": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p5",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "03-006": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p6",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "03-007": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p7",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "03-008": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p8",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "03-009": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p9",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "03-010": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p10",
+    "pair_slice": [
+      0,
+      11
+    ]
+  },
+  "03-011": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p11",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "03-012": {
+    "jilid": 1,
+    "article": "quran",
+    "poin": "quran-p12",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "04-001": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "04-002": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "04-003": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "04-004": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p4",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "04-005": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p5",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "04-006": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p6",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "04-007": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p7",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "04-008": {
+    "jilid": 1,
+    "article": "sunnah",
+    "poin": "sunnah-p8",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "05-001": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p1",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "05-002": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p2",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "05-003": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "05-004": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p4",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "05-005": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p5",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "05-006": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p6",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "05-007": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p7",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "05-008": {
+    "jilid": 1,
+    "article": "ijma",
+    "poin": "ijma-p8",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-001": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p1",
+    "pair_slice": [
+      0,
+      9
+    ]
+  },
+  "06-002": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p2",
+    "pair_slice": [
+      0,
+      9
+    ]
+  },
+  "06-003": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p3",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-004": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p4",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "06-005": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p5",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-006": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p6",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-007": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p7",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "06-008": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p8",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-009": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p9",
+    "pair_slice": [
+      0,
+      10
+    ]
+  },
+  "06-010": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p10",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "06-011": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p11",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "06-012": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p12",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "06-013": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p12",
+    "pair_slice": [
+      3,
+      8
+    ]
+  },
+  "06-014": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p12",
+    "pair_slice": [
+      8,
+      11
+    ]
+  },
+  "06-015": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p13",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "06-016": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p14",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "06-017": {
+    "jilid": 1,
+    "article": "qiyas",
+    "poin": "qiyas-p14",
+    "pair_slice": [
+      5,
+      10
+    ]
+  },
+  "07-001": {
+    "jilid": 1,
+    "article": "istihsan",
+    "poin": "istihsan-p1",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "07-002": {
+    "jilid": 1,
+    "article": "istihsan",
+    "poin": "istihsan-p2",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "07-003": {
+    "jilid": 1,
+    "article": "istihsan",
+    "poin": "istihsan-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "08-001": {
+    "jilid": 1,
+    "article": "maslahah",
+    "poin": "maslahah-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "08-002": {
+    "jilid": 1,
+    "article": "maslahah",
+    "poin": "maslahah-p2",
+    "pair_slice": [
+      0,
+      12
+    ]
+  },
+  "08-003": {
+    "jilid": 1,
+    "article": "maslahah",
+    "poin": "maslahah-p3",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "08-004": {
+    "jilid": 1,
+    "article": "maslahah",
+    "poin": "maslahah-p4",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "09-001": {
+    "jilid": 1,
+    "article": "urf",
+    "poin": "urf-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "09-002": {
+    "jilid": 1,
+    "article": "urf",
+    "poin": "urf-p2",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "10-001": {
+    "jilid": 1,
+    "article": "istishhab",
+    "poin": "istishhab-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "10-002": {
+    "jilid": 1,
+    "article": "istishhab",
+    "poin": "istishhab-p2",
+    "pair_slice": [
+      0,
+      10
+    ]
+  },
+  "11-001": {
+    "jilid": 1,
+    "article": "syaru",
+    "poin": "syaru-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "12-001": {
+    "jilid": 1,
+    "article": "shahabi",
+    "poin": "shahabi-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "13-001": {
+    "jilid": 1,
+    "article": "hakim",
+    "poin": "hakim-p1",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "13-002": {
+    "jilid": 1,
+    "article": "hakim",
+    "poin": "hakim-p2",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "13-003": {
+    "jilid": 1,
+    "article": "hakim",
+    "poin": "hakim-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "14-001": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "14-002": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p2",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "14-003": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p2",
+    "pair_slice": [
+      3,
+      5
+    ]
+  },
+  "14-004": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "14-005": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p4",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "14-006": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p5",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "14-007": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p6",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "14-008": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p7",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "14-009": {
+    "jilid": 1,
+    "article": "hukm",
+    "poin": "hukm-p8",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "15-001": {
+    "jilid": 1,
+    "article": "hukm-wadhi",
+    "poin": "hukm-wadhi-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "15-002": {
+    "jilid": 1,
+    "article": "hukm-wadhi",
+    "poin": "hukm-wadhi-p2",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "15-003": {
+    "jilid": 1,
+    "article": "hukm-wadhi",
+    "poin": "hukm-wadhi-p3",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "15-004": {
+    "jilid": 1,
+    "article": "hukm-wadhi",
+    "poin": "hukm-wadhi-p4",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "15-005": {
+    "jilid": 1,
+    "article": "hukm-wadhi",
+    "poin": "hukm-wadhi-p5",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "16-001": {
+    "jilid": 1,
+    "article": "mahkum-fih",
+    "poin": "mahkum-fih-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "16-002": {
+    "jilid": 1,
+    "article": "mahkum-fih",
+    "poin": "mahkum-fih-p2",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "16-003": {
+    "jilid": 1,
+    "article": "mahkum-fih",
+    "poin": "mahkum-fih-p3",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "17-001": {
+    "jilid": 1,
+    "article": "mahkum-alaih",
+    "poin": "mahkum-alaih-p1",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "17-002": {
+    "jilid": 1,
+    "article": "mahkum-alaih",
+    "poin": "mahkum-alaih-p2",
+    "pair_slice": [
+      0,
+      9
+    ]
+  },
+  "17-003": {
+    "jilid": 1,
+    "article": "mahkum-alaih",
+    "poin": "mahkum-alaih-p3",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "18-001": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "18-002": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p2",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "18-003": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p3",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "18-004": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p4",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "18-005": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p5",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "18-006": {
+    "jilid": 2,
+    "article": "dalalah",
+    "poin": "dalalah-p6",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "19-001": {
+    "jilid": 2,
+    "article": "mafhum",
+    "poin": "mafhum-p1",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "19-002": {
+    "jilid": 2,
+    "article": "mafhum",
+    "poin": "mafhum-p2",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "19-003": {
+    "jilid": 2,
+    "article": "mafhum",
+    "poin": "mafhum-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "19-004": {
+    "jilid": 2,
+    "article": "mafhum",
+    "poin": "mafhum-p3",
+    "pair_slice": [
+      3,
+      6
+    ]
+  },
+  "19-005": {
+    "jilid": 2,
+    "article": "mafhum",
+    "poin": "mafhum-p4",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "20-001": {
+    "jilid": 2,
+    "article": "wadhih",
+    "poin": "wadhih-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "20-002": {
+    "jilid": 2,
+    "article": "wadhih",
+    "poin": "wadhih-p2",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "20-003": {
+    "jilid": 2,
+    "article": "wadhih",
+    "poin": "wadhih-p3",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "20-004": {
+    "jilid": 2,
+    "article": "wadhih",
+    "poin": "wadhih-p4",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "20-005": {
+    "jilid": 2,
+    "article": "wadhih",
+    "poin": "wadhih-p5",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "21-001": {
+    "jilid": 2,
+    "article": "mubham",
+    "poin": "mubham-p1",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "21-002": {
+    "jilid": 2,
+    "article": "mubham",
+    "poin": "mubham-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "21-003": {
+    "jilid": 2,
+    "article": "mubham",
+    "poin": "mubham-p3",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "21-004": {
+    "jilid": 2,
+    "article": "mubham",
+    "poin": "mubham-p4",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "22-001": {
+    "jilid": 2,
+    "article": "musytarak",
+    "poin": "musytarak-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "22-002": {
+    "jilid": 2,
+    "article": "musytarak",
+    "poin": "musytarak-p2",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "22-003": {
+    "jilid": 2,
+    "article": "musytarak",
+    "poin": "musytarak-p3",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "23-001": {
+    "jilid": 2,
+    "article": "am",
+    "poin": "am-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "23-002": {
+    "jilid": 2,
+    "article": "am",
+    "poin": "am-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "23-003": {
+    "jilid": 2,
+    "article": "am",
+    "poin": "am-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "23-004": {
+    "jilid": 2,
+    "article": "am",
+    "poin": "am-p4",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "23-005": {
+    "jilid": 2,
+    "article": "am",
+    "poin": "am-p5",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "24-001": {
+    "jilid": 2,
+    "article": "khash",
+    "poin": "khash-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "24-002": {
+    "jilid": 2,
+    "article": "khash",
+    "poin": "khash-p2",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "24-003": {
+    "jilid": 2,
+    "article": "khash",
+    "poin": "khash-p3",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "24-004": {
+    "jilid": 2,
+    "article": "khash",
+    "poin": "khash-p4",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "25-001": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p1",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "25-002": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "25-003": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p3",
+    "pair_slice": [
+      0,
+      7
+    ]
+  },
+  "25-004": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p4",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "25-005": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p5",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "25-006": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p6",
+    "pair_slice": [
+      0,
+      8
+    ]
+  },
+  "25-007": {
+    "jilid": 2,
+    "article": "maqashid",
+    "poin": "maqashid-p7",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "26-001": {
+    "jilid": 2,
+    "article": "haqq",
+    "poin": "haqq-p1",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "26-002": {
+    "jilid": 2,
+    "article": "haqq",
+    "poin": "haqq-p1",
+    "pair_slice": [
+      2,
+      4
+    ]
+  },
+  "26-003": {
+    "jilid": 2,
+    "article": "haqq",
+    "poin": "haqq-p2",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "26-004": {
+    "jilid": 2,
+    "article": "haqq",
+    "poin": "haqq-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "27-001": {
+    "jilid": 2,
+    "article": "ijtihad",
+    "poin": "ijtihad-p1",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "27-002": {
+    "jilid": 2,
+    "article": "ijtihad",
+    "poin": "ijtihad-p2",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "27-003": {
+    "jilid": 2,
+    "article": "ijtihad",
+    "poin": "ijtihad-p3",
+    "pair_slice": [
+      0,
+      5
+    ]
+  },
+  "27-004": {
+    "jilid": 2,
+    "article": "ijtihad",
+    "poin": "ijtihad-p4",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "28-001": {
+    "jilid": 2,
+    "article": "naskh",
+    "poin": "naskh-p1",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "28-002": {
+    "jilid": 2,
+    "article": "naskh",
+    "poin": "naskh-p2",
+    "pair_slice": [
+      0,
+      2
+    ]
+  },
+  "28-003": {
+    "jilid": 2,
+    "article": "naskh",
+    "poin": "naskh-p2",
+    "pair_slice": [
+      2,
+      5
+    ]
+  },
+  "28-004": {
+    "jilid": 2,
+    "article": "naskh",
+    "poin": "naskh-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  },
+  "29-001": {
+    "jilid": 2,
+    "article": "taarudh",
+    "poin": "taarudh-p1",
+    "pair_slice": [
+      0,
+      4
+    ]
+  },
+  "29-002": {
+    "jilid": 2,
+    "article": "taarudh",
+    "poin": "taarudh-p2",
+    "pair_slice": [
+      0,
+      6
+    ]
+  },
+  "29-003": {
+    "jilid": 2,
+    "article": "taarudh",
+    "poin": "taarudh-p3",
+    "pair_slice": [
+      0,
+      3
+    ]
+  }
+}

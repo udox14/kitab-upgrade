@@ -1,0 +1,55 @@
+{
+  "slug": "ilmu-ushul-fikih",
+  "disiplin": "ushul-fikih",
+  "defaultJn": "kaidah",
+  "maxArChunk": 450,
+  "outFile": "Ilmu Ushul Fikih.html",
+  "brandAr": "عِلْمُ أُصُولِ الْفِقْهِ",
+  "brandLat": "Ilmu Ushul Fikih",
+  "brandSub": "Syekh 'Abdul Wahhab Khallaf · matan, terjemah, perbandingan mazhab, hukum modern & latihan",
+  "desc": "Ilmu Ushul Fikih ('Ilmu Ushulil Fiqh) karya Syekh 'Abdul Wahhab Khallaf (w. 1375 H / 1956 M) dalam satu kitab utuh mencakup empat bagian pokok: Dalil-Dalil Syariat, Hukum-Hukum Syar'i, Kaidah Ushul Kebahasaan, dan Kaidah Ushul Tasyri'iyyah. Dilengkapi matan Arab berharakat lengkap dan terjemah selang-seling 1-ke-1, kosakata istilah ushul bertashrif, ringkasan inti, takhrij riwayat, penjelasan bervisual kreatif, peta perbandingan mazhab, bedah definisi dan furu' fikih beserta perbandingan ilmu hadits bila diperlukan, penerapan kekinian dan hukum Indonesia, miskonsepsi, latihan kasus interaktif, serta catatan tahqiq.",
+  "searchPh": "Cari kata Arab, kaidah ushul, dalil, mazhab, atau tokoh...",
+  "storageKey": "ilmu-ushul-fikih",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Ilmu Ushul Fikih ('Ilmu Ushulil Fiqh) karya Syekh 'Abdul Wahhab Khallaf (w. 1375 H / 1956 M), Guru Besar Hukum Islam Fakultas Hukum Universitas Kairo, disajikan utuh dalam satu jilid mencakup Pembuka, Mukadimah, Dalil-Dalil Syariat, Hukum-Hukum Syar'i, Kaidah Ushul Kebahasaan, dan Kaidah Ushul Tasyri'iyyah. Teks ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya; riwayat hadits dan atsar diperiksa dengan jujur beserta perbandingan istilah ahli hadits dan ahli ushul bila diperlukan. Dilengkapi peta perbandingan mazhab Hanafiyah dan Jumhur, bedah definisi serta furu' fikih, penerapan kontemporer dan perbandingan hukum Indonesia, miskonsepsi, latihan kasus interaktif, dan catatan tahqiq. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#8A4E16",
+      "--accent-soft": "#F6EAE0",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#E3AD74",
+      "--accent-soft": "#342316",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "mt": "Matan Ilmu Ushul Fikih",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata dan Istilah Ushul",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Perbandingan Mazhab dan Kaidah",
+    "ah": "Bedah Definisi, Furu' Fikih, dan Munazharah Mazhab",
+    "is": "Penerapan Kekinian, Hukum Indonesia, dan Faidah Belajar",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Latihan Kasus Singkat",
+    "kr": "Catatan Tahqiq dan Rujukan",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Mazhab dan Disiplin Ilmu"
+  },
+  "jnLabels": {
+    "bayan": "Pengantar & Sejarah",
+    "dalil": "Dalil Syariat",
+    "hukum": "Hukum Syar'i",
+    "kaidah": "Kaidah Ushul"
+  }
+}
