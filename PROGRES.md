@@ -114,7 +114,7 @@
 - [ ] **Bab 48–54** Jilid 3 (31 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
 - **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (4,94 MB).
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 68/105 bahasan — Gelombang 1–4 Tuntas)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 89/105 bahasan — Gelombang 1–5 Tuntas)
 - [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 56** (*'Awamil al-Jazm*, Bait 695–708, 5/5 bahasan + `bab.json` + 13 syahid no. 334–346 + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 57** (*Fasal Lau*, Bait 709–711, 1/1 bahasan + `bab.json` + 2 syahid no. 347–348 + 3 SVG unik) — `TOTAL ISSUES: 0`
@@ -131,5 +131,11 @@
 - [x] **Bab 68** (*Nasab / Nisbah*, Bait 855–880, 7/7 bahasan + `bab.json` + Syahid no. 356 + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 69** (*Waqf*, Bait 881–899, 5/5 bahasan + `bab.json` + Syahid no. 357 + 6 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 70** (*Imalah*, Bait 900–914, 4/4 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
-- [x] **Build Jilid 4 (Gelombang 4)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**3,99 MB**, 68/105 bahasan, +25 tokoh baru, `TOTAL ISSUES: 0`)
-- [ ] **Bab 71–80** Jilid 4 (37 bahasan tersisa, termasuk 5 Takmilah Bab 76–80) — berlanjut per gelombang.
+- [x] **Bab 71** (*Tashrif*, Bait 915–937, 4/4 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 72** (*Fasal Hamzah Washal*, Bait 938–942, 2/2 bahasan + `bab.json` + Syahid no. 358 + 5 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 73** (*Ibdal dan I'lal*, Bait 943–985, 9/9 bahasan + `bab.json` + Syahid no. 359 + 10 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 74** (*Dua Fasal: Ta' Ifti'al & Pembuangan Huruf*, Bait 986–990, 2/2 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 75** (*Idgham & Penutup Alfiyah*, Bait 991–1002, 4/4 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Build Jilid 4 (Gelombang 5)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**5,03 MB**, 89/105 bahasan, +8 tokoh baru, `TOTAL ISSUES: 0`)
+- [ ] **Bab 76–80** Jilid 4 (16 bahasan: 5 Takmilah Tashrif al-Af'al) — Gelombang 6 (final).
+
