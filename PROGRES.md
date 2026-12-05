@@ -22,11 +22,11 @@
 | 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham) | 1 file (127 hal) | `#8B452A` | Menunggu |
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal) | `#2B6141` | Menunggu |
 | 11 | *Ilmu Ushul Fikih* Jilid 1–2 | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa → dipecah) | `#8A4E16` | Menunggu |
-| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **Jilid 1 SELESAI 100% (Bab 0–12: 91/91)** · **Jilid 2 berjalan: Bab 13–22 selesai (73/93 bahasan, total 432 tokoh, `TOTAL ISSUES: 0`)** |
+| 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **SELESAI 100% (Jilid 1–2, Bab 0–25: 184/184 bahasan, 471 tokoh, 239 SVG dari 19 ragam bentuk, `TOTAL ISSUES: 0`, `dist/` Jilid 1: 4,50 MB & Jilid 2: 4,39 MB)** |
 | 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal → 81 bab, 402 bahasan) | `#1B5E54` | **Sampel SELESAI: kerangka 4 jilid + `buku.json` + `tokoh.json` (25 tokoh) + Bab 0–1 tuntas (8/96 bahasan Jilid 1, 14 SVG, `TOTAL ISSUES: 0`)** |
 
 ## Progres *Syarah Jauharah Tauhid* — Jilid 1 (Bab 0–12, 91/91 bahasan — SELESAI)
-- [x] `buku.json` (Pengantar Kitab + SVG `tangga`) & `tokoh.json` (**432 tokoh** hingga Bab 22) — `TOTAL ISSUES: 0`
+- [x] `buku.json` (Pengantar Kitab + SVG `tangga`) & `tokoh.json` (**471 tokoh** lintas Jilid 1–2) — `TOTAL ISSUES: 0`
 - [x] **Bab 0** (*Pembukaan Kitab: Khutbah, Basmalah, Hamdalah, dan Shalawat*, 5/5 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 1** (*Nabi Pembawa Tauhid*, 7/7 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 2** (*Sebab Penulisan, Nama, dan Doa Nazhim*, 4/4 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
@@ -40,9 +40,9 @@
 - [x] **Bab 10** (*Nama-Nama Allah, Nash Mutasyabihat, dan Kalamullah*, 9/9 bahasan + `bab.json` + 10 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 11** (*Yang Mustahil dan yang Jaiz bagi Allah; Perbuatan Hamba*, 10/10 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 12** (*Tidak Ada yang Wajib atas Allah; Qadha' dan Qadar; Ru'yah*, 10/10 bahasan + `bab.json` + 11 SVG) — `TOTAL ISSUES: 0`
-- [x] **Build final Jilid 1**: `dist/Syarah Jauharah Tauhid - Jilid 1.html` (**4,50 MB**, 1.220 pasangan matan–terjemah 1-ke-1, 484 kutipan ayat terverifikasi, 122 takhrij riwayat, 132 SVG dari 18 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh 91 bahasan)
+- [x] **Build final Jilid 1**: `dist/Syarah Jauharah Tauhid - Jilid 1.html` (**4,50 MB**, 1.220 pasangan matan–terjemah 1-ke-1, 484 kutipan ayat terverifikasi, 122 takhrij riwayat, 132 SVG dari 18 ragam bentuk termasuk `buku.json`, `TOTAL ISSUES: 0` lintas seluruh 91 bahasan)
 
-## Progres *Syarah Jauharah Tauhid* — Jilid 2 (Bab 13–25, 73/93 bahasan)
+## Progres *Syarah Jauharah Tauhid* — Jilid 2 (Bab 13–25, 93/93 bahasan — SELESAI)
 - [x] **Bab 13** (*Para Rasul: Pengutusan dan Sifat-Sifatnya*, 8/8 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 14** (*Kenabian, Keutamaan Makhluk, dan Mukjizat*, 8/8 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 15** (*Keistimewaan Nabi Muhammad ﷺ*, 9/9 bahasan + `bab.json` + 10 SVG) — `TOTAL ISSUES: 0`
@@ -53,7 +53,10 @@
 - [x] **Bab 20** (*Balasan Amal dan Peristiwa-Peristiwa Hari Kiamat*, 7/7 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 21** (*Alam Gaib yang Agung, Surga-Neraka, Haudh, dan Syafaat*, 7/7 bahasan + `bab.json` + 8 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 22** (*Syuhada, Rezeki, Tawakal, dan Hakikat Wujud*, 4/4 bahasan + `bab.json` + 6 SVG) — `TOTAL ISSUES: 0`
-- [ ] **Bab 23–25** (20 bahasan) — sedang dikerjakan.
+- [x] **Bab 23** (*Dosa, Taubat, Maqashid, Riddah, dan Imamah*, 6/6 bahasan + `bab.json` + 7 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 24** (*Amar Ma'ruf, Penyakit Hati, dan Tasawuf*, 8/8 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
+- [x] **Bab 25** (*Penutup: Ittiba', Ikhlas, dan Doa*, 6/6 bahasan + `bab.json` + 7 SVG) — `TOTAL ISSUES: 0`
+- [x] **Build final Jilid 2**: `dist/Syarah Jauharah Tauhid - Jilid 2.html` (**4,39 MB**, 1.137 pasangan matan–terjemah 1-ke-1, 455 kutipan ayat terverifikasi, 378 takhrij riwayat, 107 SVG dari 18 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh 184 bahasan Jilid 1–2)
 
 ## Progres *Syarah Ibnu 'Aqil* — Sampel Jilid 1 (Bab 0–1, 8/96 bahasan Jilid 1; total 81 bab / 402 bahasan lintas 4 jilid)
 - [x] Kerangka 4 jilid: `meta.json` (tema hijau zamrud `#1B5E54` / `#73C7BA`), `data.json` (81 bab, 402 bahasan utuh dari `awal/`), `buku.json` (Pengantar Kitab + SVG `tangga` 4 jilid), `tokoh.json` (**25 tokoh**) — `TOTAL ISSUES: 0`
