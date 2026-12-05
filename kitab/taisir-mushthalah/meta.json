@@ -1,0 +1,57 @@
+{
+  "slug": "taisir-mushthalah",
+  "disiplin": "mushthalah-hadits",
+  "defaultJn": "kaidah",
+  "maxArChunk": 450,
+  "outFile": "Taisir Mushthalah al-Hadits.html",
+  "brandAr": "تَيْسِيرُ مُصْطَلَحِ الْحَدِيثِ",
+  "brandLat": "Taisir Mushthalah al-Hadits",
+  "brandSub": "Dr. Mahmud ath-Thahhan · Matan, terjemah, bagan sanad, alur uji, contoh hadits, latihan",
+  "desc": "Taisir Mushthalah al-Hadits karya Dr. Mahmud bin Ahmad ath-Thahhan (1354–1444 H / 1935–2022 M): matan Arab berharakat lengkap beserta catatan kaki asli pengarang (hamisy) interaktif, terjemah selang-seling 1-ke-1, kosakata bertashrif, ringkasan inti, takhrij riwayat, penjelasan mendalam bervisual kreatif & bagan sanad serta alur pemeriksaan, peta kedudukan dan perbandingan istilah, bedah contoh hadits, pelajaran dan penerapan masa kini, miskonsepsi, latihan singkat, serta catatan tahqiq dan perbandingan ulama.",
+  "searchPh": "Cari kata Arab, istilah hadits, nama perawi, kitab, atau bahasan...",
+  "storageKey": "taisir-mushthalah",
+  "krBottom": true,
+  "mfBeforeRk": true,
+  "foot": "Taisir Mushthalah al-Hadits karya Dr. Mahmud bin Ahmad ath-Thahhan (1354–1444 H / 1935–2022 M), disusun mengikuti sistematika Nukhbat al-Fikar karya al-Hafizh Ibnu Hajar al-'Asqalani (w. 852 H), dilengkapi perbandingan rujukan induk seperti Muqaddimah Ibnu ash-Shalah, Tadrib ar-Rawi as-Suyuthi, Fath al-Mughits as-Sakhawi, dan Nuzhat an-Nazhar Ibnu Hajar bila diperlukan. Ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya; catatan kaki asli pengarang tersedia lewat angka klik pada matan dan terjemah. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#8A3B2E",
+      "--accent-soft": "#F6E6E3",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#E59689",
+      "--accent-soft": "#381E1A",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "mt": "Matan Dr. Mahmud ath-Thahhan",
+    "mttr": "Matan dan Terjemah",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "mf": "Kosakata Penting",
+    "ex": "Penjelasan",
+    "pp": "Peta Kedudukan dan Perbandingan Istilah",
+    "ah": "Bedah Sanad, Matan, dan Contoh Hadits",
+    "kr": "Catatan Tahqiq dan Perbandingan Ulama",
+    "is": "Pelajaran dan Penerapan Masa Kini",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Latihan Singkat",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Ulama Hadits"
+  },
+  "jnLabels": {
+    "kaidah": "Istilah & Kaidah",
+    "dalil": "Contoh & Takhrij",
+    "bayan": "Pengantar & Konsep",
+    "adab": "Adab & Periwayatan",
+    "kisah": "Sejarah & Perawi",
+    "hukum": "Hukum & Jarh Ta'dil"
+  }
+}
