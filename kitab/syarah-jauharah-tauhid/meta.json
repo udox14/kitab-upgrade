@@ -1,0 +1,65 @@
+{
+  "slug": "syarah-jauharah-tauhid",
+  "disiplin": "akidah",
+  "defaultJn": "akidah",
+  "maxArChunk": 450,
+  "brandAr": "تُحْفَةُ الْمُرِيدِ عَلَى جَوْهَرَةِ التَّوْحِيدِ",
+  "brandLat": "Syarah Jauharah Tauhid",
+  "brandSub": "al-Laqqani & al-Bajuri · matan, syarah, terjemah, penjelasan",
+  "desc": "Tuhfatul Murid karya Imam Ibrahim al-Bajuri atas Jauharatut Tauhid karya Imam Ibrahim al-Laqqani: bait nazham, susunan kalimat, syarah dan terjemah selang-seling, kosakata, peta posisi, dalil Ahlussunnah, munazharah, catatan tahqiq, visual kreatif, dan su'al muraja'ah.",
+  "searchPh": "Cari kata Arab, bait, sifat Allah, istilah, atau tokoh...",
+  "storageKey": "jauharah-tauhid",
+  "foot": "Tuhfatul Murid 'ala Jauharatit Tauhid karya Imam Ibrahim bin Muhammad al-Bajuri (w. 1276 H), Syaikh al-Azhar, atas nazham Jauharatut Tauhid (144 bait) karya Imam Ibrahim al-Laqqani al-Maliki (w. 1041 H). Teks ayat di penjelasan memakai rasm Utsmani; bait nazham, susunan kalimat, syarah dan terjemah disusun selang-seling agar nyaman dibaca, disertai kosakata, peta posisi, tanggapan Ahlussunnah, catatan tahqiq, miskonsepsi, dan su'al muraja'ah. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#5B3A8E",
+      "--accent-soft": "#EFE9F8",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#C1A4F0",
+      "--accent-soft": "#291D3D",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "bt": "Bait Nazham dan Susunan Kalimat",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "mf": "Kosakata",
+    "ex": "Penjelasan",
+    "pp": "Peta Posisi",
+    "ah": "Dalil dan Tanggapan Ahlussunnah",
+    "kr": "Catatan Tahqiq",
+    "is": "Pelajaran dan Pengajaran",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Mazhab"
+  },
+  "jnLabels": {
+    "akidah": "Akidah",
+    "nazham": "Bait & Syarah",
+    "bayan": "Pengantar & Kaidah",
+    "dalil": "Dalil Akidah",
+    "adab": "Adab & Tasawuf"
+  },
+  "jilid": [
+    {
+      "nama": "Jilid 1",
+      "file": "Syarah Jauharah Tauhid - Jilid 1.html",
+      "dari": 0,
+      "sampai": 12
+    },
+    {
+      "nama": "Jilid 2",
+      "file": "Syarah Jauharah Tauhid - Jilid 2.html",
+      "dari": 13,
+      "sampai": 25
+    }
+  ]
+}
