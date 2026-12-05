@@ -109,7 +109,7 @@
 - [ ] **Bab 43–54** Jilid 3 (49 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
 - **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (4,17 MB).
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 47/105 bahasan — Gelombang 1–3 Tuntas)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 68/105 bahasan — Gelombang 1–4 Tuntas)
 - [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 56** (*'Awamil al-Jazm*, Bait 695–708, 5/5 bahasan + `bab.json` + 13 syahid no. 334–346 + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 57** (*Fasal Lau*, Bait 709–711, 1/1 bahasan + `bab.json` + 2 syahid no. 347–348 + 3 SVG unik) — `TOTAL ISSUES: 0`
@@ -122,5 +122,9 @@
 - [x] **Bab 64** (*Maqshur dan Mamdud*, Bait 771–777, 3/3 bahasan + `bab.json` + Syahid no. 353 + 7 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 65** (*Tatsniyah & Jamak Salim Maqshur/Mamdud*, Bait 778–790, 4/4 bahasan + `bab.json` + Syahid no. 354 + 6 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 66** (*Jamak Taksir*, Bait 791–832, 11/11 bahasan + `bab.json` + Syahid no. 355 + 14 SVG unik) — `TOTAL ISSUES: 0`
-- [x] **Build Jilid 4 (Gelombang 3)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**3,03 MB**, 47/105 bahasan, +2 tokoh baru, `TOTAL ISSUES: 0`)
-- [ ] **Bab 67–80** Jilid 4 (58 bahasan tersisa, termasuk 5 Takmilah Bab 76–80) — berlanjut per gelombang.
+- [x] **Bab 67** (*Tashghir*, Bait 833–854, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 68** (*Nasab / Nisbah*, Bait 855–880, 7/7 bahasan + `bab.json` + Syahid no. 356 + 8 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 69** (*Waqf*, Bait 881–899, 5/5 bahasan + `bab.json` + Syahid no. 357 + 6 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 70** (*Imalah*, Bait 900–914, 4/4 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Build Jilid 4 (Gelombang 4)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**3,99 MB**, 68/105 bahasan, +25 tokoh baru, `TOTAL ISSUES: 0`)
+- [ ] **Bab 71–80** Jilid 4 (37 bahasan tersisa, termasuk 5 Takmilah Bab 76–80) — berlanjut per gelombang.
