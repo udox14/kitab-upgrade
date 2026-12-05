@@ -306,9 +306,10 @@ function render(i,push){
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+
       (u.ah?part('p-ah',LB.ah,`<div class="prose ahs">${u.ah}</div>`):'')+
-      pr('p-kr',LB.kr,u.kr)+
+      (!META.krBottom?pr('p-kr',LB.kr,u.kr):'')+
       pr('p-ex p-is',LB.is,u.is)+
       (u.nt?part('p-nt',LB.nt,`<div class="notes prose">${u.nt}</div>`):'')+
+      (META.krBottom&&u.kr?part('p-kr p-kr-foot',LB.kr,`<div class="prose fn-foot">${u.kr}</div>`):'')+
       (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Bahasan ini baru memuat matan.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
     crumb=`<b>${esc(k.id)}</b> · ${esc(unitName(x))}`;
