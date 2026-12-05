@@ -123,7 +123,7 @@
 - [ ] **Bab 53–54** Jilid 3 (15 bahasan tersisa) — gelombang penutup berikutnya.
 - **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (5,64 MB).
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 89/105 bahasan — Gelombang 1–5 Tuntas)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 105/105 bahasan — SELESAI 100%)
 - [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 56** (*'Awamil al-Jazm*, Bait 695–708, 5/5 bahasan + `bab.json` + 13 syahid no. 334–346 + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 57** (*Fasal Lau*, Bait 709–711, 1/1 bahasan + `bab.json` + 2 syahid no. 347–348 + 3 SVG unik) — `TOTAL ISSUES: 0`
@@ -145,6 +145,11 @@
 - [x] **Bab 73** (*Ibdal dan I'lal*, Bait 943–985, 9/9 bahasan + `bab.json` + Syahid no. 359 + 10 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 74** (*Dua Fasal: Ta' Ifti'al & Pembuangan Huruf*, Bait 986–990, 2/2 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Bab 75** (*Idgham & Penutup Alfiyah*, Bait 991–1002, 4/4 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
-- [x] **Build Jilid 4 (Gelombang 5)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**5,03 MB**, 89/105 bahasan, +8 tokoh baru, `TOTAL ISSUES: 0`)
-- [ ] **Bab 76–80** Jilid 4 (16 bahasan: 5 Takmilah Tashrif al-Af'al) — Gelombang 6 (final).
+- [x] **Bab 76** (*Takmilah I: Fi'il Mujarrad dan Mazid*, prosa sharaf, 3/3 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 77** (*Takmilah II: Shahih & Mu'tal; Salim, Mudha'af, dan Mahmuz*, prosa sharaf, 3/3 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 78** (*Takmilah III: Fi'il Mitsal dan Ajwaf*, prosa sharaf, 3/3 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 79** (*Takmilah IV: Fi'il Naqish dan Lafif*, prosa sharaf, 3/3 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 80** (*Takmilah V: Mudhari', Amr, Tashrif Dhamir, Taukid Fi'il & Penutup*, prosa sharaf, 4/4 bahasan + `bab.json` + 8 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Build final Jilid 4**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**6,03 MB**, 26/26 bab, **105/105 bahasan**, 912 pasangan matan–terjemah 1-ke-1, 722 kutipan ayat rasm Utsmani terverifikasi, 47 bedah syahid syair ber-*Konteks Syair*, 16 takhrij riwayat, 176 SVG dari 18 ragam bentuk unik, `TOTAL ISSUES: 0` lintas seluruh Bab 55–80)
+
 
