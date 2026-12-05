@@ -74,7 +74,7 @@
 - [x] **Build sementara Jilid 1**: `dist/Syarah Ibnu Aqil - Jilid 1.html` (**3,30 MB**, 66/96 bahasan, `TOTAL ISSUES: 0`)
 - [ ] **Bab 8, 9, 12** Jilid 1 (30 bahasan tersisa) — gelombang penutup berikutnya.
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 2 (Bab 13–27, 45/78 bahasan)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 2 (Bab 13–27, 55/78 bahasan)
 - [x] **Bab 13** (*La yang Menafikan Jenis*, Bait 197–205, 5/5 bahasan + `bab.json` + 8 syahid no. 109–116 + 7 SVG: `pohon`, `perisai`, `tangga`, `matriks`, `jembatan`, `timbangan`, `spektrum`) — `TOTAL ISSUES: 0`
 - [x] **Bab 14** (*Zhanna dan Saudari-saudarinya*, Bait 206–219, 6/6 bahasan + `bab.json` + 20 syahid no. 117–136 + 9 SVG: `pohon`, `radial`, `cermin`, `timbangan`, `spektrum`, `perisai`, `matriks`, `jembatan`, `tangga`) — `TOTAL ISSUES: 0`
 - [x] **Bab 15** (*A'lama dan Ara*, Bait 220–224, 3/3 bahasan + `bab.json` + 5 syahid no. 137–141 + 7 SVG: `pohon`, `tangga`, `jembatan`, `cermin`, `timbangan`, `radial`, `spektrum`) — `TOTAL ISSUES: 0`
@@ -84,8 +84,11 @@
 - [x] **Bab 19** (*Fi'il Muta'addi dan Lazim*, Bait 267–277, 5/5 bahasan + `bab.json` + Syahid no. 159 + 6 SVG: `pohon`, `jembatan`, `radial`, `timbangan`, `spektrum`, `perisai`) — `TOTAL ISSUES: 0`
 - [x] **Bab 20** (*Tanazu' — Perebutan Amal*, Bait 278–285, 3/3 bahasan + `bab.json` + 2 syahid no. 160–161 + 6 SVG: `pohon`, `cermin`, `timbangan`, `matriks`, `jembatan`, `simpul`) — `TOTAL ISSUES: 0`
 - [x] **Bab 21** (*Maf'ul Muthlaq*, Bait 286–297, 6/6 bahasan + `bab.json` + Syahid no. 162 + 8 SVG: `pohon`, `radial`, `timbangan`, `kosmos`, `spektrum`, `perisai`, `jembatan`, `tangga`) — `TOTAL ISSUES: 0`
-- [ ] **Bab 22–27** Jilid 2 (33 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
-- **Build sementara Jilid 2**: `dist/Syarah Ibnu Aqil - Jilid 2.html` (2,63 MB).
+- [x] **Bab 22** (*Maf'ul Lah — Maf'ul li Ajlih*, Bait 298–302, 2/2 bahasan + `bab.json` + 3 syahid no. 163–165 + 5 SVG: `pohon`, `perisai`, `cermin`, `spektrum`, `timbangan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 23** (*Maf'ul Fih — Zharaf*, Bait 303–310, 5/5 bahasan + `bab.json` + 7 SVG: `pohon`, `lingkaran`, `radial`, `timbangan`, `peta`, `spektrum`, `jembatan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 24** (*Maf'ul Ma'ah*, Bait 311–315, 3/3 bahasan + `bab.json` + Syahid no. 166 + 6 SVG: `pohon`, `cermin`, `jembatan`, `timbangan`, `spektrum`, `simpul`) — `TOTAL ISSUES: 0`
+- [ ] **Bab 25–27** Jilid 2 (23 bahasan tersisa) — gelombang penutup berikutnya.
+- **Build sementara Jilid 2**: `dist/Syarah Ibnu Aqil - Jilid 2.html` (3,13 MB).
 
 ## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 74/123 bahasan)
 - [x] **Bab 28** (*Huruf Jar*, Bait 364–384, 9/9 bahasan + `bab.json` + 10 SVG: `pohon`, `radial`, `venn`, `spektrum`, `jembatan`, `lingkaran`, `cermin`, `timbangan`, `perisai`, `tangga`) — `TOTAL ISSUES: 0`
