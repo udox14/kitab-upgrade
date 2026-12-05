@@ -57,10 +57,10 @@
 - [x] **Bab 24** (*Amar Ma'ruf, Penyakit Hati, dan Tasawuf*, 8/8 bahasan + `bab.json` + 9 SVG) — `TOTAL ISSUES: 0`
 - [x] **Bab 25** (*Penutup: Ittiba', Ikhlas, dan Doa*, 6/6 bahasan + `bab.json` + 7 SVG) — `TOTAL ISSUES: 0`
 - [x] **Build final Jilid 2**: `dist/Syarah Jauharah Tauhid - Jilid 2.html` (**4,39 MB**, 1.137 pasangan matan–terjemah 1-ke-1, 455 kutipan ayat terverifikasi, 378 takhrij riwayat, 107 SVG dari 18 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh 184 bahasan Jilid 1–2)
-- [x] **Audit & perbaikan SVG Jilid 1–2 (Des 2026)**: 239 SVG dirender di Chrome headless lalu dicek otomatis (teks keluar bidang, teks bertumpuk, teks luber dari kotak/elips, garis menabrak teks) dan diperiksa visual satu per satu. Hasil: ±85% sudah layak; **34 SVG diperbaiki/dibuat ulang**:
+- [x] **Audit & perbaikan SVG Jilid 1–2 (Des 2026)**: 239 SVG dirender di Chrome headless lalu dicek otomatis (teks keluar bidang, teks bertumpuk, teks luber dari kotak/elips, garis menabrak teks) dan diperiksa visual satu per satu. Hasil: ±85% sudah layak; **37 SVG diperbaiki/dibuat ulang**:
   - *Timbangan* (14): balok kini selalu melewati titik tumpu; sisi yang benar/kokoh dibuat **turun (berat)** — sebelumnya 6 neraca justru memberatkan pendapat yang ditolak (12-001, 15-004, 16-007, 17-004, 22-002, 24-004); 05-002 dibuat seimbang ("sama-sama mungkin"); 08-002 & 10-003 dibuat ulang; 13-001 & 21-007 titik tumpu diturunkan ke balok.
-  - *Dibuat ulang* (11): 01-005 (spektrum; juga membuang `var(--acc)` yang tidak ada), 05-003 (piramida + label samping), 08-010 (tangga), 10-007 & 11-007 (jembatan), 14-001 (gunung), 11-005 & 19-005 (perisai), 21-001 (kosmos), pohon Bab 18 & 23 (sungai), pohon Bab 21.
-  - *Perbaikan lokal* (9): 01-006, 04-002, 09-004, 12-002, 12-008, 14-006, 15-007, 20-001, 21-002, 24-008, 25-005.
+  - *Dibuat ulang* (12): 01-005 (spektrum; juga membuang `var(--acc)` yang tidak ada), 05-003 (piramida + label samping), 08-010 (tangga), 10-007 & 11-007 (jembatan), 14-001 (gunung), 11-005 & 19-005 (perisai), 21-001 (kosmos), pohon Bab 18 & 23 (sungai), pohon Bab 21.
+  - *Perbaikan lokal* (11): 01-006, 04-002, 09-004, 12-002, 12-008, 14-006, 15-007, 20-001, 21-002, 24-008, 25-005.
   - `cek_mutu.py --semua --lengkap` → `TOTAL ISSUES: 0`; rebuild `dist/` Jilid 1: 4,51 MB · Jilid 2: 4,41 MB.
 
 ## Progres *Syarah Ibnu 'Aqil* — Jilid 1 (Bab 0–12, 96/96 bahasan — SELESAI 100%)
