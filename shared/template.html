@@ -122,6 +122,7 @@ KITAB.forEach((k,ki)=>{
   UNITS.push({t:'k',k:ki,key:'k'+k.kn});
   k.u.forEach((u,ui)=>UNITS.push({t:'u',k:ki,u:ui,key:u.id}));
 });
+if(BUKU&&BUKU.glosarium)UNITS.push({t:'g',k:0,key:'glosarium'});
 UNITS.forEach((x,i)=>KEYIDX[x.key]=i);
 const hasSyarah=u=>!!(u.tr||u.ex);
 function headPath(k,hp){
@@ -131,7 +132,7 @@ function headPath(k,hp){
   return out;
 }
 const uTitle=u=>u.title||('Bagian '+u.id.slice(3));
-function unitName(x){if(!x)return'';if(x.t==='b')return'Pengantar Kitab';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Bagian '+u.id.slice(3);}
+function unitName(x){if(!x)return'';if(x.t==='b')return'Pengantar Kitab';if(x.t==='g')return LB.glosarium||'Glosarium Istilah';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Bagian '+u.id.slice(3);}
 
 // ---------- daftar isi ----------
 const toc=$('toc'),hitsEl=$('hits');
@@ -146,6 +147,9 @@ KITAB.forEach((k,ki)=>{
   if(r&&k.bg!==lastRb){th+=`<div class="rubu-h"><span>${esc(r.id)}</span><span class="ar" lang="ar">${esc(r.ar||'')}</span></div>`;lastRb=k.bg;}
   th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}">${k.ar?`<span class="kar" lang="ar">${esc(k.ar)}</span>`:''}<span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} bahasan</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
 });
+if(BUKU&&BUKU.glosarium){
+  th+=`<div class="rubu-h"><span>Lampiran</span><span class="ar" lang="ar">${esc(BUKU.glosariumAr||'مُعْجَمُ الْمُصْطَلَحَاتِ')}</span></div><div class="kit"><div class="kit-h"><a href="#glosarium" data-key="glosarium"><span class="kid">${esc(LB.glosarium||'Glosarium Istilah')}</span><span class="kn">${esc(BUKU.glosariumSub||'Daftar istilah & sesat pikir')}</span></a></div></div>`;
+}
 toc.insertAdjacentHTML('beforeend',th);
 const built={};
 function buildKit(ki){
@@ -277,6 +281,10 @@ function render(i,push){
   if(x.t==='b'){
     h=`<article class="page"><p class="eyebrow">Pengantar Kitab</p><p class="babttl" lang="ar">${esc(META.brandAr||'')}</p><h1 class="ttl">${esc(META.brandLat||'')}</h1>`+pr('p-ex','Pengantar',BUKU.pengantar)+pr('p-ex','Peta Seluruh Kitab',BUKU.peta)+`</article>`;
     crumb='<b>Pengantar Kitab</b>';
+  }else if(x.t==='g'){
+    const gt=LB.glosarium||'Glosarium Istilah';
+    h=`<article class="page"><p class="eyebrow">Lampiran</p>${BUKU.glosariumAr?`<p class="babttl" lang="ar">${esc(BUKU.glosariumAr)}</p>`:''}<h1 class="ttl">${esc(gt)}</h1>`+pr('p-ex',gt,BUKU.glosarium)+`</article>`;
+    crumb=`<b>${esc(gt)}</b>`;
   }else if(x.t==='k'){
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id):esc(META.brandLat||'')}</p>${k.ar?`<p class="babttl" lang="ar">${esc(k.ar)}</p>`:''}<h1 class="ttl">${esc(k.id)}</h1>`+
       (k.intro?pr('p-ex','Pengantar Bab',k.intro):`<div class="pending">${clock}<div><b>Pengantar bab menyusul.</b></div></div>`)+
@@ -333,7 +341,7 @@ function render(i,push){
   $('prevBtn').disabled=!pv;$('nextBtn').disabled=!nx;$('prevT').textContent=unitName(pv);$('nextT').textContent=unitName(nx);
   $('pos').textContent=(cur+1)+' / '+UNITS.length;$('bar').style.width=((cur+1)/UNITS.length*100)+'%';
   toc.querySelectorAll('.cur').forEach(a=>a.classList.remove('cur'));
-  if(x.t!=='b')openKit(x.k);
+  if(x.t!=='b'&&x.t!=='g')openKit(x.k);
   if(x.t==='u'){const u=k.u[x.u];const g=$('kg'+x.k+'-'+(u.hp==null?'x':u.hp));if(g)g.classList.add('open');}
   const link=toc.querySelector(`a[data-key="${x.key}"][data-own]`)||toc.querySelector(`a[data-key="${x.key}"]`);
   if(link){link.classList.add('cur');const rr=link.getBoundingClientRect(),tr=toc.getBoundingClientRect();if(rr.top<tr.top+40||rr.bottom>tr.bottom-20)toc.scrollTop+=rr.top-tr.top-tr.height/3;}
@@ -355,6 +363,7 @@ const IDX=[];
 UNITS.forEach((x,i)=>{
   const k=KITAB[x.k];
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
+  else if(x.t==='g')IDX.push([i,strip(BUKU.glosarium)]);
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
   else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt'].map(f=>strip(u[f]))].join(' ')]);}
 });

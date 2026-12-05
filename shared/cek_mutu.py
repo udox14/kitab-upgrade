@@ -573,11 +573,17 @@ class Checker:
             iss.append('[BUKU] pengantar < 2200 huruf')
         if not re.search(r'<svg\b[^>]*data-bentuk=', S.get('peta', '')):
             iss.append('[BUKU] peta seluruh kitab wajib <svg data-bentuk=…>')
-        for fk in ('pengantar', 'peta'):
-            tb = alat.tag_balance(S.get(fk, ''))
+        for fk in ('pengantar', 'peta', 'glosarium'):
+            val = S.get(fk, '')
+            if not val:
+                continue
+            tb = alat.tag_balance(val)
             if tb:
                 iss.append('[BUKU HTML] %s %s' % (fk, tb[:4]))
-            for sm in re.finditer(r'<svg\b.*?</svg>', S.get(fk, ''), re.S):
+            lam = lambda c, msg='': iss.append('[%s] buku.%s: %s' % (c, fk, msg))
+            self.cek_ayat(fk, val, lam)
+            self.cek_tokoh(fk, val, lam)
+            for sm in re.finditer(r'<svg\b.*?</svg>', val, re.S):
                 iss += check_svg(sm.group(0), 'buku.' + fk) + svg_bentuk(sm.group(0), 'buku.' + fk)[1]
         for k, v in self.TOKOH.items():
             if not isinstance(v, dict) or not v.get('ar') or not v.get('w') or alat.text_len(v.get('ket', '')) < 60:

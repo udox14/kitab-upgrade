@@ -1,0 +1,61 @@
+{
+  "slug": "sullam-al-munawroq",
+  "disiplin": "mantiq",
+  "defaultJn": "kaidah",
+  "maxArChunk": 450,
+  "outFile": "Sullam al-Munawroq.html",
+  "brandAr": "السُّلَّمُ الْمُنَوْرَقُ · إِيضَاحُ الْمُبْهَمِ",
+  "brandLat": "As-Sullam al-Munawraq",
+  "brandSub": "al-Akhdari & Syarah ad-Damanhuri · 142 bait mantiq, prosa, syarah, sesat pikir, latihan",
+  "desc": "As-Sullam al-Munawraq fi 'Ilm al-Manthiq (142 bait) karya Imam 'Abdurrahman al-Akhdari disertai syarah lengkap Idhah al-Mubham karya Syaikhul Azhar Imam Ahmad ad-Damanhuri (w. 1192 H): bait nazham dan terjemah 1-ke-1, susunan kalimat prosa dan rincian i'rab bait, syarah Arab dan terjemah selang-seling 1-ke-1, kosakata bertashrif, ringkasan inti, penjelasan mendalam bervisual kreatif, peta klasifikasi dan syarat, bedah definisi dan susunan qiyas, penerapan fikih–ushul–akidah dan nalar sehari-hari, miskonsepsi dan sesat pikir (mughalathah), latihan uji nalar interaktif, catatan tahqiq, serta glosarium istilah mantiq.",
+  "searchPh": "Cari kata Arab, nomor bait, istilah mantiq, sesat pikir, atau tokoh...",
+  "storageKey": "sullam-al-munawroq",
+  "krBottom": true,
+  "mfBeforeRk": true,
+  "spBeforeMt": true,
+  "foot": "As-Sullam al-Munawraq fi 'Ilm al-Manthiq (142 bait) karya Imam Abu Zaid 'Abdurrahman bin Muhammad ash-Shaghir al-Akhdari (w. 953/983 H), disertai syarah lengkap Idhah al-Mubham min Ma'ani as-Sullam karya Syaikhul Azhar Imam Ahmad bin 'Abdul Mun'im ad-Damanhuri (w. 1192 H), merujuk pula Syarh al-Akhdari, Syarh al-Malawi, Hasyiyah ash-Shabban, Hasyiyah al-Bajuri, Mi'yar al-'Ilm dan al-Mustashfa (al-Ghazali), serta ar-Risalah asy-Syamsiyyah (al-Katibi). Teks ayat memakai rasm Utsmani beserta terjemahnya; bait nazham, susunan prosa dan i'rab bait, syarah dan terjemah selang-seling 1-ke-1, kosakata bertashrif, penjelasan bervisual kreatif, peta klasifikasi dan syarat, bedah definisi dan susunan qiyas, penerapan fikih–ushul–akidah dan nalar sehari-hari, miskonsepsi dan sesat pikir, latihan uji nalar, catatan tahqiq, serta glosarium istilah disusun tertib. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#2B5B78",
+      "--accent-soft": "#E6F0F6",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#85B8D9",
+      "--accent-soft": "#1B2E3B",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "bt": "Bait Nazham as-Sullam al-Munawraq",
+    "sp": "Susunan Kalimat Prosa dan I'rab Bait",
+    "mt": "Syarah Idhah al-Mubham (ad-Damanhuri)",
+    "mttr": "Syarah Idhah al-Mubham dan Terjemah",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "mf": "Kosakata dan Istilah Mantiq",
+    "ex": "Penjelasan",
+    "pp": "Peta Klasifikasi, Syarat, dan Rumus",
+    "ah": "Bedah Definisi, Susunan Qiyas, dan Perbandingan Ulama",
+    "is": "Penerapan Fikih, Ushul, Akidah, dan Nalar Sehari-hari",
+    "nt": "Miskonsepsi dan Sesat Pikir (Mughalathah)",
+    "lt": "Latihan Uji Nalar Singkat",
+    "kr": "Catatan Tahqiq dan Rujukan",
+    "glosarium": "Glosarium Istilah Mantiq dan Sesat Pikir",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Ulama Mantiq"
+  },
+  "jnLabels": {
+    "kaidah": "Kaidah & Konsep",
+    "dalil": "Qiyas & Burhan",
+    "akidah": "Akidah & Penalaran",
+    "hukum": "Hukum Syar'i",
+    "adab": "Khutbah & Adab",
+    "bayan": "Pengantar & Kedudukan"
+  }
+}
