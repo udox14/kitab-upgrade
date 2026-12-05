@@ -71,3 +71,13 @@
 - [x] **Bab 29** (*Idhafah*, Bait 385–419, 11/11 bahasan + `bab.json` + 12 SVG: `sungai`, `jembatan`, `cermin`, `perisai`, `timbangan`, `peta`, `pohon`, `venn`, `spektrum`, `tangga`, `siklus`, `matriks`) — `TOTAL ISSUES: 0`
 - [ ] **Bab 30–54** Jilid 3 (103 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
 - **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (1,51 MB).
+
+## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 18/105 bahasan — Gelombang 1 Tuntas)
+- [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 56** (*'Awamil al-Jazm*, Bait 695–708, 5/5 bahasan + `bab.json` + 13 syahid no. 334–346 + 8 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 57** (*Fasal Lau*, Bait 709–711, 1/1 bahasan + `bab.json` + 2 syahid no. 347–348 + 3 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 58** (*Amma, Laula, dan Lauma*, Bait 712–716, 2/2 bahasan + `bab.json` + 3 syahid no. 349–351 + 4 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Bab 59** (*Al-Ikhbar bil-Ladzi wal-Alif wal-Lam*, Bait 717–725, 3/3 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+- [x] **Build Jilid 4 (Gelombang 1)**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**1,54 MB**, 18/105 bahasan, +37 tokoh baru, `TOTAL ISSUES: 0`)
+- [ ] **Bab 60–80** Jilid 4 (87 bahasan tersisa, termasuk 5 Takmilah Bab 76–80) — berlanjut per gelombang.
+
