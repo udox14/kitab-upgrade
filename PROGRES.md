@@ -90,7 +90,7 @@
 - [ ] **Bab 25–27** Jilid 2 (23 bahasan tersisa) — gelombang penutup berikutnya.
 - **Build sementara Jilid 2**: `dist/Syarah Ibnu Aqil - Jilid 2.html` (3,13 MB).
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 74/123 bahasan)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 3 (Bab 28–54, 92/123 bahasan)
 - [x] **Bab 28** (*Huruf Jar*, Bait 364–384, 9/9 bahasan + `bab.json` + 10 SVG: `pohon`, `radial`, `venn`, `spektrum`, `jembatan`, `lingkaran`, `cermin`, `timbangan`, `perisai`, `tangga`) — `TOTAL ISSUES: 0`
 - [x] **Bab 29** (*Idhafah*, Bait 385–419, 11/11 bahasan + `bab.json` + 12 SVG: `sungai`, `jembatan`, `cermin`, `perisai`, `timbangan`, `peta`, `pohon`, `venn`, `spektrum`, `tangga`, `siklus`, `matriks`) — `TOTAL ISSUES: 0`
 - [x] **Bab 30** (*Mudhaf kepada Ya' Mutakallim*, Bait 420–423, 2/2 bahasan + `bab.json` + 3 SVG: `pohon`, `cermin`, `tangga`) — `TOTAL ISSUES: 0`
@@ -106,8 +106,13 @@
 - [x] **Bab 40** (*Taukid*, Bait 520–533, 6/6 bahasan + `bab.json` + 7 SVG: `sungai`, `timbangan`, `lingkaran`, `tangga`, `venn`, `perisai`, `cermin`) — `TOTAL ISSUES: 0`
 - [x] **Bab 41** (*'Athaf Bayan*, Bait 534–539, 2/2 bahasan + `bab.json` + 3 SVG: `simpul`, `cermin`, `venn`) — `TOTAL ISSUES: 0`
 - [x] **Bab 42** (*'Athaf Nasaq*, Bait 540–564, 8/8 bahasan + `bab.json` + 9 SVG: `peta`, `radial`, `timeline`, `tangga`, `cermin`, `spektrum`, `timbangan`, `perisai`, `jembatan`) — `TOTAL ISSUES: 0`
-- [ ] **Bab 43–54** Jilid 3 (49 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
-- **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (4,17 MB).
+- [x] **Bab 43** (*Badal*, Bait 565–572, 4/4 bahasan + `bab.json` + 5 SVG: `pohon`, `cermin`, `radial`, `perisai`, `jembatan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 44** (*Nida'*, Bait 573–591, 9/9 bahasan + `bab.json` + 10 SVG: `sungai`, `spektrum`, `perisai`, `pohon`, `timbangan`, `cermin`, `venn`, `matriks`, `jembatan`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 45** (*Munada Mudhaf ke Ya' Mutakallim*, Bait 592–594, 2/2 bahasan + `bab.json` + 3 SVG: `tangga`, `radial`, `cermin`) — `TOTAL ISSUES: 0`
+- [x] **Bab 46** (*Isim Khusus Nida'*, Bait 595–597, 1/1 bahasan + `bab.json` + 2 SVG: `lingkaran`, `perisai`) — `TOTAL ISSUES: 0`
+- [x] **Bab 47** (*Istighatsah*, Bait 598–600, 2/2 bahasan + `bab.json` + 3 SVG: `simpul`, `jembatan`, `timbangan`) — `TOTAL ISSUES: 0`
+- [ ] **Bab 48–54** Jilid 3 (31 bahasan tersisa) — dalam pengerjaan gelombang berikutnya.
+- **Build sementara Jilid 3**: `dist/Syarah Ibnu Aqil - Jilid 3.html` (4,94 MB).
 
 ## Progres *Syarah Ibnu 'Aqil* — Jilid 4 (Bab 55–80, 68/105 bahasan — Gelombang 1–4 Tuntas)
 - [x] **Bab 55** (*I'rab Fi'il Mudhari'*, Bait 676–694, 7/7 bahasan + `bab.json` + 12 syahid no. 322–333 + 10 SVG unik) — `TOTAL ISSUES: 0`
