@@ -586,7 +586,7 @@ ol.ls summary{cursor:pointer;font-family:var(--f-ui);font-size:12.5px;font-weigh
 .tbl.pp table{min-width:540px}
 .tbl.pp th:first-child,.tbl.pp td:first-child{font-weight:600;width:20%}
 .p-ah .ahs{border-left:3px solid var(--good);padding-left:16px}
-.p-ah .ahs:has(.irab-card,.syahid,.susunan-d){border-left:0;padding-left:0}
+.p-ah .ahs:has(.irab-card,.syahid,.susunan-d,.bal-ex){border-left:0;padding-left:0}
 .hujjah{border:1px solid color-mix(in srgb,var(--good) 40%,var(--line));background:var(--good-soft);border-radius:12px;padding:12px 16px;margin:1em 0}
 .hujjah::before{content:"Hujjah";display:block;font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--good);margin-bottom:4px}
 .hujjah p{margin:.35em 0}
@@ -686,6 +686,56 @@ details.susunan-d .susunan{margin:0;border:0;border-radius:0;padding:12px 16px 1
 .hide-tkr .p-tkr,.hide-sp .p-sp{display:none}
 .p-sp details.susunan-d{margin:0}
 .hide-ar.hide-tr.hide-sp.hide-rk.hide-mf.hide-tkr.hide-ex.hide-pp.hide-ah.hide-kr.hide-nt .allhidden{display:block}
+
+/* kotak susunan prosa (taqdir) berpenanda warna */
+.taqdir{margin:.9em 0;padding:12px 16px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--surface-2) 48%,var(--surface))}
+.taqdir .tq-lbl{font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+.taqdir .tq-ar{font-family:var(--f-ar);font-size:calc(1.42rem * var(--scale));line-height:2.15;direction:rtl;text-align:right;color:var(--ink);margin:0}
+.taqdir .tq-add{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 48%,var(--line));border-radius:6px;padding:0 6px;color:var(--ink)}
+.taqdir .tq-mv{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 52%,var(--line));border-radius:6px;padding:0 6px;color:var(--ink)}
+.taqdir .tq-leg{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-family:var(--f-ui);font-size:12px;color:var(--ink-2)}
+.taqdir .tq-leg span{display:inline-flex;align-items:center;gap:6px}
+.taqdir .tq-leg i{display:inline-block;width:13px;height:13px;border-radius:4px;flex:none}
+.taqdir .tq-leg i.l-add{background:var(--accent-soft);border:1.5px solid var(--accent)}
+.taqdir .tq-leg i.l-mv{background:var(--gold-soft);border:1.5px solid var(--gold)}
+
+/* kartu contoh & analisis balaghah (Arab maupun Bahasa Indonesia) */
+.bal-ex{margin:1em 0 1.2em;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.bal-ex .be-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 16px;background:color-mix(in srgb,var(--accent-soft) 55%,var(--surface));border-bottom:1px solid var(--line);font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--ink)}
+.bal-ex .be-tag{font-family:var(--f-ui);font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 38%,var(--line));color:var(--accent)}
+.bal-ex .be-tag.t-gold{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 42%,var(--line));background:var(--gold-soft)}
+.bal-ex .be-tag.t-good{color:var(--good);border-color:color-mix(in srgb,var(--good) 42%,var(--line));background:var(--good-soft)}
+.bal-ex .be-ar{padding:14px 18px 10px;font-family:var(--f-ar);font-size:calc(1.5rem * var(--scale));line-height:2.05;direction:rtl;text-align:right;color:var(--ink);margin:0}
+.bal-ex .be-id{padding:12px 18px 8px;font-style:italic;font-size:1.03em;line-height:1.65;color:var(--ink);margin:0}
+.bal-ex .be-tr{padding:0 18px 10px;font-size:.96em;color:var(--ink-2);line-height:1.65;margin:0}
+.bal-ex .be-an{padding:11px 18px 13px;border-top:1px dashed var(--line);background:color-mix(in srgb,var(--surface-2) 42%,var(--surface));font-size:.95em;line-height:1.68;color:var(--ink)}
+.bal-ex .be-an p{margin:0 0 .5em}.bal-ex .be-an p:last-child{margin:0}
+
+/* latihan singkat interaktif (details.qa) */
+.qa-box{margin:1.35em 0 .6em;padding:14px 16px 16px;border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--surface-2) 32%,var(--surface))}
+.qa-box .qa-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.qa-box .qa-head h4{margin:0;font-family:var(--f-ui);font-size:14px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--accent)}
+.qa-box .qa-head span{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3)}
+details.qa{margin:.6em 0;border:1px solid var(--line);border-radius:11px;background:var(--surface);overflow:hidden;transition:border-color .18s}
+details.qa:last-child{margin-bottom:0}
+details.qa[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+details.qa>summary{cursor:pointer;list-style:none;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:11px 15px;font-weight:600;font-size:.97em;line-height:1.6;color:var(--ink);transition:background .15s}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary:hover{background:color-mix(in srgb,var(--accent-soft) 42%,var(--surface))}
+details.qa>summary::after{content:"▸";flex:none;font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--accent);margin-top:2px;transition:transform .2s}
+details.qa[open]>summary{background:color-mix(in srgb,var(--accent-soft) 45%,var(--surface));border-bottom:1px dashed var(--line)}
+details.qa[open]>summary::after{transform:rotate(90deg)}
+details.qa .ans{padding:11px 15px 13px;background:color-mix(in srgb,var(--good-soft) 42%,var(--surface));border-left:3px solid var(--good);font-size:.95em;line-height:1.68;color:var(--ink)}
+details.qa .ans::before{content:"Kunci & Penjelasan";display:block;font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--good);margin-bottom:4px}
+details.qa .ans p{margin:0 0 .5em}
+details.qa .ans p:last-child{margin:0}
+@media (max-width:600px){
+  .qa-box{padding:12px 12px 13px}
+  details.qa>summary{padding:10px 12px;font-size:.94em}
+  details.qa .ans{padding:10px 12px 11px}
+  .taqdir{padding:10px 13px}
+  .bal-ex .be-ar,.bal-ex .be-id,.bal-ex .be-tr,.bal-ex .be-an{padding-left:13px;padding-right:13px}
+}
 
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}

@@ -1,0 +1,55 @@
+{
+  "slug": "jauhar-al-maknun",
+  "disiplin": "balaghah",
+  "defaultJn": "nazham",
+  "maxArChunk": 450,
+  "outFile": "Jauhar al-Maknun.html",
+  "brandAr": "الْجَوْهَرُ الْمَكْنُونُ · حِلْيَةُ اللُّبِّ الْمَصُونِ",
+  "brandLat": "Al-Jauhar al-Maknun",
+  "brandSub": "al-Akhdari & Syarah ad-Damanhuri · 291 bait, syarah, i'rab, syawahid, latihan",
+  "desc": "Al-Jauhar al-Maknun fi Shadaf ats-Tsalatsah al-Funun karya Imam 'Abdurrahman al-Akhdari (w. 983 H) disertai syarah lengkap Hilyat al-Lubb al-Mashun karya Syaikhul Azhar Imam Ahmad ad-Damanhuri (w. 1192 H): 291 bait balaghah berharakat lengkap beserta terjemah per bait, syarah Arab dan terjemah selang-seling 1-ke-1, tabel i'rab dan susunan prosa (taqdir) bait, kosakata bertashrif, ringkasan inti, penjelasan mendalam bervisual kreatif, peta uslub, bedah balaghah Arab dan kaitan bahasa Indonesia, lintas disiplin, latihan singkat interaktif, miskonsepsi, serta catatan tahqiq.",
+  "searchPh": "Cari kata Arab, nomor bait, istilah balaghah, syahid, atau tokoh...",
+  "storageKey": "jauhar-al-maknun",
+  "krBottom": true,
+  "mfBeforeRk": true,
+  "foot": "Al-Jauhar al-Maknun fi Shadaf ats-Tsalatsah al-Funun (291 bait) karya Imam Abu Zaid 'Abdurrahman bin Muhammad ash-Shaghir al-Akhdari (w. 983 H), disertai syarah lengkap Hilyat al-Lubb al-Mashun karya Syaikhul Azhar Imam Ahmad bin 'Abdul Mun'im ad-Damanhuri (w. 1192 H), merujuk kitab induk Talkhish al-Miftah (al-Qazwini), Mukhtashar al-Ma'ani (at-Taftazani), serta Dala'il al-I'jaz dan Asrar al-Balaghah ('Abdul Qahir al-Jurjani). Teks ayat memakai rasm Utsmani; bait nazham, syarah dan terjemah selang-seling 1-ke-1, struktur i'rab dan taqdir bait, kosakata bertashrif, penjelasan bervisual kreatif, peta uslub, bedah balaghah Arab dan kaitan bahasa Indonesia, lintas disiplin, latihan interaktif, miskonsepsi, dan catatan tahqiq disusun tertib. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#8B452A",
+      "--accent-soft": "#F7EAE4",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#E5A085",
+      "--accent-soft": "#382018",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "bt": "Bait Nazham al-Jauhar al-Maknun",
+    "sp": "Struktur I'rab dan Susunan Prosa Bait",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "mf": "Kosakata Penting",
+    "ex": "Penjelasan",
+    "pp": "Peta Uslub dan Cabang",
+    "ah": "Bedah Balaghah, Syawahid, dan Kaitan Bahasa Indonesia",
+    "kr": "Catatan Tahqiq dan Rujukan",
+    "is": "Pelajaran, Lintas Disiplin, dan Latihan Singkat",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Ulama Balaghah"
+  },
+  "jnLabels": {
+    "nazham": "Bait & Syarah",
+    "kaidah": "Kaidah Balaghah",
+    "bayan": "Pengantar & Konsep",
+    "dalil": "Syawahid & Uslub",
+    "adab": "Khutbah & Adab"
+  }
+}

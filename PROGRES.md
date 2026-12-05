@@ -19,7 +19,7 @@
 | 6 | *Sullam al-Munawroq* | `sullam-al-munawroq` | Mantiq (Nazham) | 1 file (60 hal) | `#2B5B78` | Menunggu |
 | 7 | *Risalah al-Mu'awanah* | `risalah-al-muawanah` | Akhlak & Tasawuf | 1 file (37 hal → dipecah) | `#7D3244` | Menunggu |
 | 8 | *Taisir Mushthalah al-Hadits* | `taisir-mushthalah` | Mushthalah Hadits | 1 file (89 hal) | `#8A3B2E` | Menunggu |
-| 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham) | 1 file (127 hal) | `#8B452A` | Menunggu |
+| 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham + Syarah ad-Damanhuri) | 1 file (127 hal) + OpenITI *Hilyat al-Lubb al-Mashun* (128 hal) → 22 bab, 120 bahasan | `#8B452A` | **Tahap 1 Kerangka SELESAI: `meta.json`, `data.json` (291 bait + 100% syarah ad-Damanhuri), `buku.json` (+ SVG `peta`), `tokoh.json` (29 tokoh), CSS `.taqdir`/`.bal-ex`/`.qa` (`TOTAL ISSUES: 0`)** |
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal) | `#2B6141` | Menunggu |
 | 11 | *Ilmu Ushul Fikih* Jilid 1–2 | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa → dipecah) | `#8A4E16` | Menunggu |
 | 12 | *Syarah Jauharah Tauhid* Jilid 1–2 | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file (236 hal → 26 bab, 184 bahasan) | `#5B3A8E` | **SELESAI 100% (Jilid 1–2, Bab 0–25: 184/184 bahasan, 471 tokoh, 239 SVG dari 19 ragam bentuk, `TOTAL ISSUES: 0`, `dist/` Jilid 1: 4,50 MB & Jilid 2: 4,39 MB)** |
@@ -152,4 +152,14 @@
 - [x] **Bab 80** (*Takmilah V: Mudhari', Amr, Tashrif Dhamir, Taukid Fi'il & Penutup*, prosa sharaf, 4/4 bahasan + `bab.json` + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Build final Jilid 4**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**6,03 MB**, 26/26 bab, **105/105 bahasan**, 912 pasangan matan–terjemah 1-ke-1, 722 kutipan ayat rasm Utsmani terverifikasi, 47 bedah syahid syair ber-*Konteks Syair*, 16 takhrij riwayat, 176 SVG dari 18 ragam bentuk unik, `TOTAL ISSUES: 0` lintas seluruh Bab 55–80)
 
-
+## Progres *Al-Jauhar al-Maknun (Syarah Ḥilyat al-Lubb al-Maṣūn)* — 22 Bab, 120 Bahasan
+- [x] **Tahap 1 — Kerangka & Infrastruktur CSS**:
+  - Sumber syarah resmi OpenITI: `1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1` (*Ḥilyat al-Lubb al-Maṣūn bi-Syarḥ al-Jauhar al-Maknūn* karya Syaikhul Azhar Imam Ahmad ad-Damanhuri, w. 1192 H; 128 hlm., 131.575 huruf Arab utuh).
+  - `kitab/jauhar-al-maknun/meta.json` — tema terakota `#8B452A` / `#E5A085`, `mfBeforeRk: true`, `krBottom: true`, label disiplin balaghah.
+  - `kitab/jauhar-al-maknun/data.json` — **6 Bagian · 22 Bab · 120 bahasan** (1 Mukadimah Syarah & Basmalah + 119 bahasan Bait 1–291; 291/291 bait utuh dalam `.bait-card`, seluruh paragraf `mt` ad-Damanhuri ≤ 419 huruf Arab, `orig_ex_len` dikunci dari `awal/Jauhar al-Maknun.html`; catatan: `maani-127-128` + `maani-129-130` digabung ke `08-003` karena 1 paragraf *saqath* di naskah Shamela).
+  - `kitab/jauhar-al-maknun/buku.json` & `tokoh.json` (29 tokoh awal) — Pengantar Kitab + SVG kreatif `peta` 3 Fann Balaghah (`cek_mutu.py jauhar-al-maknun buku` → `TOTAL ISSUES: 0`).
+  - `shared/style.css` — poles tampilan komponen `.taqdir` (kotak susunan prosa berpenanda warna), `.bal-ex` (kartu contoh & analisis balaghah Arab/Indonesia), dan `.qa-box` / `details.qa` (latihan singkat interaktif) untuk mode terang & gelap.
+- [x] **Ketetapan format baku *Al-Jauhar al-Maknun***:
+  - Urutan komponen per bahasan: **Bait Nazham (`bt`, `.bait-card` 1-ke-1) → Syarah ad-Damanhuri & Terjemah (`mt` + `tr`, `.pairs` selang-seling 1-ke-1) → Struktur I'rab & Susunan Prosa Bait (`sp`, terlipat `<details class="susunan-d">` + tabel i'rab + `.taqdir`) → Kosakata Penting (`mf`, terlipat, 3 kolom + `.sr`) → Ringkasan Inti (`rk`) → Takhrij Riwayat (`tk`) → Penjelasan (`ex`, + ≥ 1–2 SVG kreatif 23 katalog) → Peta Uslub & Cabang (`pp`) → Bedah Balaghah, Syawahid Arab, & Kaitan Bahasa Indonesia (`ah`, digabung & ditingkatkan dengan `.bal-ex` + `.syahid` + tabel perbandingan) → Pelajaran, Lintas Disiplin, & Latihan Singkat Interaktif (`is`, `.cards` + `.qa-box`/`details.qa`) → Miskonsepsi (`nt`, `.nb-k`/`.kr`) → Catatan Tahqiq & Rujukan (`kr`, paling bawah)**.
+  - 7 halaman khusus `awal/` diserap ke `buku.json` (`pengantar`, bagian `penutup`) dan `bab.json` (`peta-muqaddimah`, 4 halaman `rangkuman-*`, penutup Bab 21).
+- [ ] **Tahap 2 — Sampel Bab 0 & Bab 1** (13 bahasan: Mukadimah–Khutbah & Muqaddimah Fashahah–Balaghah) + build perdana — dilanjutkan di sesi berikutnya.
