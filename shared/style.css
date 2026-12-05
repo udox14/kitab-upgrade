@@ -788,6 +788,17 @@ details.qa .ans p:last-child{margin:0}
   .uji-yes{height:24px}
 }
 
+/* bagan rantai sanad vertikal (.sv-sn-*) — gaya menurun per generasi khas Taisir */
+.sv-sn-band{fill:color-mix(in srgb,var(--surface-2) 72%,transparent);stroke:none}
+.sv-sn-band2{fill:color-mix(in srgb,var(--surface-2) 32%,transparent);stroke:none}
+.sv-sn-lbl{font-family:var(--f-ui);font-size:12px;fill:var(--ink-3);font-weight:600}
+.sv-sn-nabi{fill:var(--accent);stroke:var(--accent);stroke-width:1.4}
+.sv-sn-nabi-t{fill:var(--surface);font-weight:700}
+.sv-sn-ok{fill:none;stroke:var(--good);stroke-width:1.6}
+.sv-sn-ok-t{fill:var(--good);font-weight:600}
+.sv-sn-hi{fill:none;stroke:var(--bad);stroke-width:2.3}
+.sv-sn-dash{fill:none;stroke:var(--ink-3);stroke-width:1.4;stroke-dasharray:4 3}
+
 /* kartu munazharah mazhab & perbandingan hukum modern (khas Ilmu Ushul Fikih) */
 .munazharah{margin:1.15em 0;border:1px solid color-mix(in srgb,var(--q) 38%,var(--line));border-radius:13px;background:var(--surface);overflow:hidden}
 .munazharah .mz-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 16px;background:color-mix(in srgb,var(--q) 11%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--q) 26%,var(--line));font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--q)}
