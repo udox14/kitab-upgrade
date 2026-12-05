@@ -58,7 +58,7 @@
 - [x] **Bab 25** (*Penutup: Ittiba', Ikhlas, dan Doa*, 6/6 bahasan + `bab.json` + 7 SVG) — `TOTAL ISSUES: 0`
 - [x] **Build final Jilid 2**: `dist/Syarah Jauharah Tauhid - Jilid 2.html` (**4,39 MB**, 1.137 pasangan matan–terjemah 1-ke-1, 455 kutipan ayat terverifikasi, 378 takhrij riwayat, 107 SVG dari 18 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh 184 bahasan Jilid 1–2)
 
-## Progres *Syarah Ibnu 'Aqil* — Jilid 1 (Bab 0–12, 66/96 bahasan — Gelombang 1–2 Tuntas)
+## Progres *Syarah Ibnu 'Aqil* — Jilid 1 (Bab 0–12, 96/96 bahasan — SELESAI 100%)
 - [x] Kerangka 4 jilid: `meta.json` (tema hijau zamrud `#1B5E54` / `#73C7BA`), `data.json` (81 bab, 402 bahasan utuh dari `awal/`), `buku.json` (Pengantar Kitab + SVG `tangga` 4 jilid), `tokoh.json` — `TOTAL ISSUES: 0`
 - [x] **Penyesuaian format sampel (baku untuk seluruh *Syarah Ibnu 'Aqil*)**: tanpa Su'al Muraja'ah; nomor bait di awal bait (rapi di layar HP); terjemah bait berpasangan 1-ke-1 tepat setelah setiap bait; tanpa label "Alfiyah Ibnu Malik / Bahar Rajaz" di kartu bait; urutan bagian tertib: **Bait Alfiyah → Matan & Terjemah → Susunan Kalimat Prosa (`sp`, default terlipat) → Kosakata Penting (`mf`, default terlipat, `mfBeforeRk: true`) → Ringkasan Inti (`rk`) → Penjelasan (`ex`) → Peta Kaidah (`pp`) → Bedah I'rab `.irab-card` & Syawahid `.sy-dl` ber-*Konteks Syair* (`ah`) → Pelajaran & Perumpamaan umum (`is`) → Miskonsepsi (`nt`) → Catatan Kaki (`kr`, `krBottom: true`)**.
 - [x] **Bab 0** (*Mukadimah Sang Nazhim*, Bait 1–7, 3/3 bahasan + `bab.json` + 4 SVG: `sungai`, `radial`, `perisai`, `timbangan`) — `TOTAL ISSUES: 0`
@@ -69,10 +69,12 @@
 - [x] **Bab 5** (*Isim Isyarat*, Bait 82–87, 2/2 bahasan + `bab.json` + 2 syahid no. 23–24 + 4 SVG dari 4 ragam bentuk) — `TOTAL ISSUES: 0`
 - [x] **Bab 6** (*Isim Maushul*, Bait 88–105, 10/10 bahasan + `bab.json` + 11 syahid no. 25–35 + 13 SVG dari 13 ragam bentuk) — `TOTAL ISSUES: 0`
 - [x] **Bab 7** (*Ma'rifah dengan Alat Ta'rif (أَلْ)*, Bait 106–112, 4/4 bahasan + `bab.json` + 2 syahid no. 36–37 + 8 SVG dari 8 ragam bentuk) — `TOTAL ISSUES: 0`
+- [x] **Bab 8** (*Mubtada' dan Khabar*, Bait 113–142, 12/12 bahasan + `bab.json` + 22 syahid no. 38–59 + 14 SVG dari 14 ragam bentuk) — `TOTAL ISSUES: 0`
+- [x] **Bab 9** (*Kana dan Saudari-saudarinya*, Bait 143–157, 8/8 bahasan + `bab.json` + 15 syahid no. 60–74 + 10 SVG dari 10 ragam bentuk) — `TOTAL ISSUES: 0`
 - [x] **Bab 10** (*Ma, La, Lata, dan In yang Menyerupai Laisa*, Bait 158–163, 4/4 bahasan + `bab.json` + 9 syahid no. 75–83 + 7 SVG dari 7 ragam bentuk) — `TOTAL ISSUES: 0`
 - [x] **Bab 11** (*Af'al Muqarabah (Kada dan Saudari-saudarinya)*, Bait 164–173, 5/5 bahasan + `bab.json` + 11 syahid no. 84–94 + 10 SVG dari 10 ragam bentuk) — `TOTAL ISSUES: 0`
-- [x] **Build sementara Jilid 1**: `dist/Syarah Ibnu Aqil - Jilid 1.html` (**3,30 MB**, 66/96 bahasan, `TOTAL ISSUES: 0`)
-- [ ] **Bab 8, 9, 12** Jilid 1 (30 bahasan tersisa) — gelombang penutup berikutnya.
+- [x] **Bab 12** (*Inna dan Saudari-saudarinya*, Bait 174–196, 10/10 bahasan + `bab.json` + 15 kartu syahid no. 95–108 & Syahid 2 + 13 SVG dari 13 ragam bentuk) — `TOTAL ISSUES: 0`
+- [x] **Build final Jilid 1**: `dist/Syarah Ibnu Aqil - Jilid 1.html` (**4,65 MB**, 96/96 bahasan, 825 pasangan matan–terjemah 1-ke-1, 702 kutipan ayat Al-Qur'an terverifikasi, 115 kartu syahid syair, 23 takhrij riwayat, 134 SVG dari 21 ragam bentuk, `TOTAL ISSUES: 0` lintas seluruh Bab 0–12)
 
 ## Progres *Syarah Ibnu 'Aqil* — Jilid 2 (Bab 13–27, 78/78 bahasan — SELESAI 100%)
 - [x] **Bab 13** (*La yang Menafikan Jenis*, Bait 197–205, 5/5 bahasan + `bab.json` + 8 syahid no. 109–116 + 7 SVG: `pohon`, `perisai`, `tangga`, `matriks`, `jembatan`, `timbangan`, `spektrum`) — `TOTAL ISSUES: 0`
