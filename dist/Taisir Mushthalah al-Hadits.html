@@ -779,7 +779,7 @@ details.qa .ans p:last-child{margin:0}
 .uji-end.warn{border-color:var(--gold);background:var(--gold-soft)}
 .uji-end.bad{border-color:var(--bad);background:var(--bad-soft)}
 .uji-cap{margin:12px 0 0;font-family:var(--f-ui);font-size:12.5px;color:var(--ink-2);text-align:center;line-height:1.5}
-@media (max-width:560px){
+@media (max-width:620px){
   .hcard-m{padding:12px 13px 4px}
   .hcard-m .ar{font-size:calc(1.48rem * var(--scale))}
   .hcard-t,.hcard-ctx{padding-left:13px;padding-right:13px}
@@ -787,8 +787,10 @@ details.qa .ans p:last-child{margin:0}
   .hcard-f>div{border-right:0;border-bottom:1px solid var(--line)}
   .hcard-f>div:last-child{border-bottom:0}
   .uji-box{padding:12px 11px 10px}
-  .uji-row{grid-template-columns:1fr}
-  .uji-no{margin:6px 0 0 16px}
+  .uji-row{grid-template-columns:1fr;gap:0}
+  .uji-no{margin:0 0 0 24px;padding:8px 0 2px 0;border-left:1.8px solid var(--good)}
+  .uji-no::before{flex:0 0 16px}
+  .uji-yes{height:24px}
 }
 
 /* Tema khusus per kitab disuntikkan oleh build.py */
