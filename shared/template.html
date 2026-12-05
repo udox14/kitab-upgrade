@@ -303,8 +303,9 @@ function render(i,push){
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
       (u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'')+
+      (u.bt?spH:'')+
       renderMatanTr(u)+
-      spH+
+      (!u.bt?spH:'')+
       (META.mfBeforeRk?(mfH+rkH+tkH):(rkH+tkH+mfH))+
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+
