@@ -1,27 +1,27 @@
 {
   "BAGIAN": [
     {
-      "id": "Pembuka · Mukadimah Pengarang",
+      "id": "Pembuka · Mukadimah",
       "ar": "المُقَدِّمَةُ"
     },
     {
-      "id": "Klaster I · Fondasi Ilmu dan Niat",
-      "ar": "الأَسَاسُ: العِلْمُ وَالنِّيَّةُ"
+      "id": "Klaster I · Fondasi",
+      "ar": "الأَسَاسُ"
     },
     {
-      "id": "Klaster II · Relasi Belajar dan Takzim",
-      "ar": "العَلَاقَاتُ: الِاخْتِيَارُ وَالتَّعْظِيمُ"
+      "id": "Klaster II · Relasi",
+      "ar": "العَلَاقَاتُ"
     },
     {
-      "id": "Klaster III · Proses dan Metode Belajar",
-      "ar": "مَنْهَجُ التَّعَلُّمِ وَطَرِيقُهُ"
+      "id": "Klaster III · Proses",
+      "ar": "المَنْهَجُ"
     },
     {
-      "id": "Klaster IV · Penopang Lahir dan Batin",
-      "ar": "رَكَائِزُ التَّحْصِيلِ وَالْبَرَكَةِ"
+      "id": "Klaster IV · Penopang",
+      "ar": "الرَّكَائِزُ"
     },
     {
-      "id": "Penutup · Khatimah dan Peta Penerapan",
+      "id": "Penutup · Khatimah",
       "ar": "الخَاتِمَةُ"
     }
   ],

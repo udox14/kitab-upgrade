@@ -39,19 +39,19 @@
   "labels": {
     "mt": "Matan Ta'lim al-Muta'allim",
     "mttr": "Matan dan Terjemah",
-    "mf": "Kosakata dan Istilah Adab",
+    "mf": "Kosakata & Istilah Adab",
     "rk": "Ringkasan Inti",
     "tkr": "Takhrij Riwayat",
     "ex": "Penjelasan",
-    "pp": "Peta Adab dan Amal Praktis",
-    "ah": "Dalil Wahyu, Perkataan Salaf, dan Khazanah Kitab Adab",
-    "is": "Jembatan Pedagogi Modern dan Penerapan Kekinian",
-    "nt": "Miskonsepsi dan Pelurusannya",
-    "lt": "Refleksi dan Studi Kasus Singkat",
-    "kr": "Catatan Tahqiq, Tajribah, dan Rujukan",
+    "pp": "Peta Adab Praktis",
+    "ah": "Dalil & Khazanah Adab",
+    "is": "Jembatan Pedagogi Modern & Penerapan Kekinian",
+    "nt": "Miskonsepsi",
+    "lt": "Refleksi & Studi Kasus",
+    "kr": "Tahqiq & Tajribah",
     "babKartu": "Identitas Fasal",
     "babPohon": "Peta Alur Fasal",
-    "babBanding": "Catatan Khazanah Kitab Adab dan Pedagogi"
+    "babBanding": "Khazanah Kitab Adab dan Pedagogi"
   },
   "jnLabels": {
     "adab": "Adab & Metode",
