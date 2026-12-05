@@ -179,4 +179,10 @@
 - [x] **Bab 2** (*Pengantar Ilmu Ma'ani dan Isnad Khabari*, Bait 32–55, 8/8 bahasan + `bab.json` + 9 SVG unik: `pohon`, `radial`, `timbangan`, `cermin`, `tangga`, `jembatan`, `perisai`, `matriks`, `peta`) — `TOTAL ISSUES: 0`
 - [x] **Bab 3** (*Bab 2 · Musnad Ilaih*, Bait 56–89, 14/14 bahasan + `bab.json` + 15 SVG unik: `sungai`, `perisai`, `pohon`, `tangga`, `radial`, `jembatan`, `spektrum`, `lingkaran`, `simpul`, `peta`, `timbangan`, `venn`, `piramida`, `cermin`, `siklus`) — `TOTAL ISSUES: 0`
 - [x] **Bab 4** (*Keluar dari Tuntutan Lahiriah / Khilaf Muqtadha azh-Zhahir*, Bait 90–95, 3/3 bahasan + `bab.json` + 4 SVG unik: `simpul`, `cermin`, `siklus`, `timeline`) — `TOTAL ISSUES: 0`
-- [ ] **Bab 5–21** (Fann I lanjutan, Fann II Ilmu Bayan, Fann III Ilmu Badi', dan Khatimah — 82 bahasan tersisa).
+- [x] **Bab 5** (*Bab 3 · Musnad*, Bait 96–110, 6/6 bahasan + `bab.json` + 7 SVG unik: `pohon`, `timbangan`, `jembatan`, `perisai`, `cermin`, `radial`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 6** (*Bab 4 · Muta'alliqat al-Fi'l*, Bait 111–117, 3/3 bahasan + `bab.json` + 4 SVG unik: `sungai`, `cermin`, `perisai`, `tangga`) — `TOTAL ISSUES: 0`
+- [x] **Bab 7** (*Bab 5 · Qashr (Pembatasan Makna)*, Bait 118–121, 2/2 bahasan + `bab.json` + 3 SVG unik: `lingkaran`, `venn`, `matriks`) — `TOTAL ISSUES: 0`
+- [x] **Bab 8** (*Bab 6 · Insya' (Kalimat Tuntutan)*, Bait 122–132, 4/4 bahasan + `bab.json` + 5 SVG unik: `radial`, `pohon`, `spektrum`, `matriks`, `jembatan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 9** (*Bab 7 · Fashl dan Washl*, Bait 133–139, 3/3 bahasan + `bab.json` + 4 SVG unik: `simpul`, `venn`, `perisai`, `jembatan`) — `TOTAL ISSUES: 0`
+- [x] **Bab 10** (*Bab 8 · Ijaz, Ithnab, dan Musawah*, Bait 140–147, 5/5 bahasan + `bab.json` menyerap penuh `rangkuman-maani` + 6 SVG unik: `peta`, `timbangan`, `piramida`, `tangga`, `radial`, `cermin`) — `TOTAL ISSUES: 0` (**Fann I Ilmu Ma'ani TUNTAS 100%, 61/120 bahasan**)
+- [ ] **Bab 11–21** (Fann II Ilmu Bayan, Fann III Ilmu Badi', dan Khatimah — 59 bahasan tersisa).
