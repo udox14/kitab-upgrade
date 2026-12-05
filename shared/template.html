@@ -109,7 +109,7 @@ const JN=META.jnLabels||{kaidah:'Kaidah',hukum:'Hukum & Amal',akidah:'Akidah',da
 const LB=Object.assign({
   rk:'Ringkasan Inti',tkr:'Takhrij Riwayat',mf:'Kosakata',ex:'Penjelasan',
   pp:'Peta Konsep',ah:'Pendalaman & Dalil',kr:'Catatan Tahqiq',
-  is:'Pelajaran dan Pengajaran',nt:'Miskonsepsi dan Pelurusannya',
+  is:'Pelajaran dan Pengajaran',nt:'Miskonsepsi dan Pelurusannya',lt:'Latihan Singkat',
   babKartu:'Ringkasan Bab',babPohon:'Peta Cabang Bab',babBanding:'Catatan Perbandingan'
 },META.labels||{});
 const rubuOf=k=>(BAGIAN&&BAGIAN.length&&k.bg!=null)?BAGIAN[k.bg]:null;
@@ -197,7 +197,8 @@ const FDEF=[
   ['pp',LB.pp,u=>u.pp],
   ['ah',LB.ah,u=>u.ah],
   ['kr',LB.kr,u=>u.kr],
-  ['nt',LB.nt,u=>u.nt]
+  ['nt',LB.nt,u=>u.nt],
+  ['lt',LB.lt,u=>u.lt]
 ];
 const F=FDEF.filter(f=>ALLU.some(f[2])).map(f=>f[0]);
 $('filters').insertAdjacentHTML('beforeend',FDEF.filter(f=>F.includes(f[0])).map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="true">${esc(f[1])}</button>`).join(''));
@@ -312,6 +313,7 @@ function render(i,push){
       (!META.krBottom?pr('p-kr',LB.kr,u.kr):'')+
       pr('p-ex p-is',LB.is,u.is)+
       (u.nt?part('p-nt',LB.nt,`<div class="notes prose">${u.nt}</div>`):'')+
+      (u.lt?part('p-lt',LB.lt,`<div class="prose">${u.lt}</div>`):'')+
       (META.krBottom&&u.kr?part('p-kr p-kr-foot',LB.kr,`<div class="prose fn-foot">${u.kr}</div>`):'')+
       (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Bahasan ini baru memuat matan.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
@@ -354,7 +356,7 @@ UNITS.forEach((x,i)=>{
   const k=KITAB[x.k];
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
-  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt'].map(f=>strip(u[f]))].join(' ')]);}
+  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
 const AR=/[\u0600-\u06ff]/;

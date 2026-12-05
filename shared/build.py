@@ -11,9 +11,9 @@ import alat
 
 SHARED = alat.SHARED
 ROOT = alat.ROOT
-UNIT_FIELDS = {'id', 'title', 'jn', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'fn', 'pg', 'catatan'}
+UNIT_FIELDS = {'id', 'title', 'jn', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'lt', 'fn', 'pg', 'catatan'}
 BAB_FIELDS = {'kn', 'id', 'ar', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan', 'hd', 'catatan'}
-HTML_FIELDS = {'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
+HTML_FIELDS = {'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
 
 
 def jload(p, errors, name):
