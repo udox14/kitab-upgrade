@@ -87,7 +87,9 @@ Halaman ringkasan "للحفظ" dan Muqaddimah juga menjadi bahasan (karena beris
 
 Catatan kaki awal yang berisi **biografi tokoh** dipindah menjadi entri `tokoh.json` (popup `<b class="tkh">`), jadi tidak hilang dan bisa dipakai lintas bahasan. Perkiraan 350–500 tokoh.
 
-**Bahasan Khulashah "للحفظ"** (17 buah): `jn: bayan`, ciri khas **mode hafalan**: SVG `timeline` wajib, `ex` per peristiwa, `is` berisi kiat menghafal + uji diri `details.qa`.
+**Bahasan Khulashah "للحفظ"** (17 buah): `jn: bayan`, ciri khas **mode hafalan**: SVG `timeline` wajib, `is` berisi kiat menghafal + uji diri `details.qa`.
+
+> **ATURAN KHUSUS (keputusan Udox, 5 Des 2026): bahasan Khulashah TIDAK BOLEH mengulang uraian yang sudah ada di dars-dars sebelumnya.** Isinya hanya hal yang belum dibahas di dars: (1) menyambungkan seluruh peristiwa periode/tahun/khalifah menjadi satu garis waktu & sebab-akibat; (2) angka, usia, tahun, dan urutan untuk dihafal; (3) perbandingan redaksi khulashah dengan dars (apa yang diringkas, diringkas bagaimana); (4) kiat & jembatan keledai menghafal; (5) uji diri. Untuk rincian peristiwa cukup rujuk nama dars-nya ("lihat bahasan *Perang Badar Kubra*"), tanpa menulis ulang syarahnya.
 
 **Jenis (`jn`)**: default `kisah`; `hukum` untuk dars syariat (mis. Syariat-syariat Baru, Penghapusan Adopsi, Ayat Hijab & Haji, Hukum Persusuan bila dominan); `akidah` untuk Mukjizat & Isra' Mi'raj; `adab` untuk Akhlak Beliau; `bayan` untuk Muqaddimah & Khulashah.
 
@@ -110,6 +112,15 @@ Catatan kaki awal yang berisi **biografi tokoh** dipindah menjadi entri `tokoh.j
 4. **Penutup** — `--semua --lengkap` 0 issues, 3 file `dist/` < 10 MB.
 
 Catatan beban: `orig_ex_len` per dars rata-rata 12–25 rb huruf (maks ±45 rb di Dars 3 Jilid 1), jadi setiap bahasan baru kira-kira setebal bahasan Ibnu Aqil.
+
+## 6b. Keputusan yang Sudah Disetujui (5 Des 2026)
+
+1. 1 dars = 1 bahasan. 2. Label "Historian's Fallacy" → "Waspada Salah Menilai Sejarah". 3. Periode Kedua dipecah jadi 6 bab tematik (Bagian tetap pembagian asli). 4. Sampel Bab 0–1 + build perdana ditinjau dulu. 5. Bahasan Khulashah tidak mengulang isi dars (lihat §3).
+
+## Alat Bantu
+
+- `sumber.py daftar` / `sumber.py lihat j1-d03` / `sumber.py lihat 3:dars-14` — tampilkan matan+terjemah dan seluruh syarah awal satu dars (bahan menulis bahasan; catatan kaki tokoh awal juga tampil di sini).
+- `kerangka.py` — bangun ulang `data.json` (27 bab, 159 bahasan; `mt` utuh, `orig_ex_len`, `hd`, `src` = id halaman awal, `khul` = 1 untuk bahasan Khulashah).
 
 ## 7. Aturan Tidak Mengganggu Pekerjaan Lain (Jauhar al-Maknun sedang digarap paralel)
 

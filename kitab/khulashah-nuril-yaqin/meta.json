@@ -1,0 +1,72 @@
+{
+ "slug": "khulashah-nuril-yaqin",
+ "disiplin": "sirah",
+ "defaultJn": "kisah",
+ "maxArChunk": 450,
+ "brandAr": "خُلَاصَةُ نُورِ الْيَقِينِ فِي سِيرَةِ سَيِّدِ الْمُرْسَلِينَ",
+ "brandLat": "Khulashah Nuril Yaqin",
+ "brandSub": "Umar 'Abdul Jabbar · matan, terjemah, syarah sirah, kronologi, ibrah",
+ "desc": "Khulashah Nuril Yaqin fi Sirati Sayyidil Mursalin karya Ustadz Umar 'Abdul Jabbar (3 jilid): matan berharakat dan terjemah per butir selang-seling, soal dan khulashah hafalan, kosakata, ringkasan inti, takhrij riwayat, penjelasan mendalam bervisual kreatif, peta kronologi dan tokoh, ibrah dan sikap Ahlussunnah, pesan moral dan catatan guru, pelurusan salah menilai sejarah, serta catatan tahqiq dan rujukan.",
+ "searchPh": "Cari kata Arab, peristiwa, tempat, tahun, atau tokoh...",
+ "storageKey": "khulashah-nuril-yaqin",
+ "krBottom": true,
+ "mfBeforeRk": true,
+ "foot": "Khulashah Nuril Yaqin fi Sirati Sayyidil Mursalin karya Ustadz Umar 'Abdul Jabbar, ringkasan dari Nurul Yaqin karya Syaikh Muhammad al-Khudhari Bek (w. 1345 H), disunting oleh Ustadz Mushthafa as-Saqqa. Teks ayat di penjelasan memakai rasm Utsmani; matan dan terjemah disusun selang-seling per butir, disertai kosakata, ringkasan inti, takhrij riwayat, peta kronologi dan tokoh, ibrah dan sikap Ahlussunnah, pesan moral, catatan guru, pelurusan salah menilai sejarah, dan catatan tahqiq. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+ "theme": {
+  "light": {
+   "--accent": "#2B6141",
+   "--accent-soft": "#E4EFE8",
+   "--gold": "#8C5E14",
+   "--gold-soft": "#F6ECD6",
+   "--q": "#165C59"
+  },
+  "dark": {
+   "--accent": "#82C99D",
+   "--accent-soft": "#1B3225",
+   "--gold": "#DEB368",
+   "--gold-soft": "#362A19",
+   "--q": "#7AC4BE"
+  }
+ },
+ "labels": {
+  "rk": "Ringkasan Inti",
+  "tkr": "Takhrij Riwayat",
+  "mf": "Kosakata Penting",
+  "ex": "Penjelasan",
+  "pp": "Peta Kronologi dan Tokoh",
+  "ah": "Ibrah dan Sikap Ahlussunnah",
+  "kr": "Catatan Tahqiq dan Rujukan",
+  "is": "Pesan Moral, Penerapan, dan Catatan Guru",
+  "nt": "Waspada Salah Menilai Sejarah",
+  "babKartu": "Identitas Bab",
+  "babPohon": "Garis Waktu Bab",
+  "babBanding": "Perbandingan Riwayat"
+ },
+ "jnLabels": {
+  "kisah": "Sirah & Peristiwa",
+  "bayan": "Muqaddimah & Khulashah",
+  "akidah": "Akidah & Mukjizat",
+  "hukum": "Syariat & Hukum",
+  "adab": "Akhlak & Teladan"
+ },
+ "jilid": [
+  {
+   "nama": "Jilid 1",
+   "file": "Khulashah Nuril Yaqin - Jilid 1.html",
+   "dari": 0,
+   "sampai": 8
+  },
+  {
+   "nama": "Jilid 2",
+   "file": "Khulashah Nuril Yaqin - Jilid 2.html",
+   "dari": 9,
+   "sampai": 20
+  },
+  {
+   "nama": "Jilid 3",
+   "file": "Khulashah Nuril Yaqin - Jilid 3.html",
+   "dari": 21,
+   "sampai": 26
+  }
+ ]
+}

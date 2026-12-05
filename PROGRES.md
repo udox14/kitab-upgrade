@@ -152,6 +152,11 @@
 - [x] **Bab 80** (*Takmilah V: Mudhari', Amr, Tashrif Dhamir, Taukid Fi'il & Penutup*, prosa sharaf, 4/4 bahasan + `bab.json` + 8 SVG unik) — `TOTAL ISSUES: 0`
 - [x] **Build final Jilid 4**: `dist/Syarah Ibnu Aqil - Jilid 4.html` (**6,03 MB**, 26/26 bab, **105/105 bahasan**, 912 pasangan matan–terjemah 1-ke-1, 722 kutipan ayat rasm Utsmani terverifikasi, 47 bedah syahid syair ber-*Konteks Syair*, 16 takhrij riwayat, 176 SVG dari 18 ragam bentuk unik, `TOTAL ISSUES: 0` lintas seluruh Bab 55–80)
 
+## Progres *Khulashah Nuril Yaqin* — Jilid 1–3 (27 Bab, 159 Bahasan)
+- Rencana & keputusan: `kitab/khulashah-nuril-yaqin/RENCANA.md` (wajib dibaca sebelum menulis bahasan Khulashah).
+- [x] **Tahap 1 — Kerangka**: `meta.json` (tema hijau `#2B6141`/`#82C99D`, label disiplin sirah, 3 jilid: Bab 0–8 · 9–20 · 21–26), `data.json` (6 Bagian · 27 Bab · 159 bahasan: 141 dars + 2 muqaddimah + 16 khulashah/ringkasan; `mt` utuh dari `awal/`, `orig_ex_len` total ±1,94 juta huruf), `buku.json` (pengantar gabungan sampul J1–J2 + pengantar J3, SVG `timeline` tiga jilid; `TOTAL ISSUES: 0`), `tokoh.json` (11 tokoh awal), alat `sumber.py` & `kerangka.py`.
+- [ ] **Tahap 2 — Sampel Bab 0–1** (6 bahasan) + build perdana Jilid 1 → ditinjau.
+
 ## Progres *Al-Jauhar al-Maknun (Syarah Ḥilyat al-Lubb al-Maṣūn)* — 22 Bab, 120 Bahasan
 - [x] **Tahap 1 — Kerangka & Infrastruktur CSS**:
   - Sumber syarah resmi OpenITI: `1190AhmadDamanhuri.LubbMasun.ShamAY0034541-ara1` (*Ḥilyat al-Lubb al-Maṣūn bi-Syarḥ al-Jauhar al-Maknūn* karya Syaikhul Azhar Imam Ahmad ad-Damanhuri, w. 1192 H; 128 hlm., 131.575 huruf Arab utuh).
