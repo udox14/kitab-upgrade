@@ -1,0 +1,64 @@
+{
+  "slug": "talim-al-mutaallim",
+  "disiplin": "akhlak-adab",
+  "defaultJn": "adab",
+  "maxArChunk": 450,
+  "allowJargon": [
+    "pedagogi"
+  ],
+  "outFile": "Ta'lim al-Muta'allim.html",
+  "brandAr": "تَعْلِيمُ الْمُتَعَلِّمِ طَرِيقَ التَّعَلُّمِ",
+  "brandLat": "Ta'lim al-Muta'allim",
+  "brandSub": "Syekh Burhanuddin az-Zarnuji · matan, terjemah, adab ilmu, tahqiq riwayat & jembatan pedagogi",
+  "desc": "Ta'lim al-Muta'allim Thariq at-Ta'allum karya Syekh Burhanuddin az-Zarnuji (w. ±620 H) disajikan lengkap mencakup Mukadimah, tiga belas fasal adab dan metode menuntut ilmu, serta Khatimah dan Peta Penerapan. Dilengkapi matan Arab berharakat lengkap beserta bait syair 2 kolom dan terjemah selang-seling 1-ke-1, kosakata adab bertashrif, ringkasan inti, takhrij riwayat yang jujur, penjelasan bervisual kreatif, peta adab dan amal praktis, dalil wahyu dan khazanah kitab adab salaf, jembatan pedagogi modern dan penerapan kekinian, miskonsepsi, studi kasus refleksi interaktif, serta catatan tahqiq dan pembedaan tajribah.",
+  "searchPh": "Cari kata Arab, adab belajar, syair, hadits, tokoh, atau konsep pedagogi...",
+  "storageKey": "talim-al-mutaallim",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Ta'lim al-Muta'allim Thariq at-Ta'allum karya Syekh Burhanuddin az-Zarnuji (w. ±620 H / 1223 M), ulama mazhab Hanafi dari kawasan Ma Wara'a an-Nahr (Transoksiana), disajikan utuh mencakup Mukadimah, tiga belas fasal, dan Khatimah. Teks ayat Al-Qur'an di dalam syarah memakai rasm Utsmani beserta terjemahnya; riwayat hadits dan atsar diperiksa dengan jujur dan dibedakan tegas dari tajribah (pengalaman guru serta pengetahuan kesehatan klasik). Istilah pedagogi dan ilmu belajar modern dijelaskan langsung dalam bahasa Indonesia agar mudah dipahami tanpa kamus. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#244B7A",
+      "--accent-soft": "#E6EEF7",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59",
+      "--plum": "#5B4A8B",
+      "--plum-bg": "#ECE8F6"
+    },
+    "dark": {
+      "--accent": "#8AB4E8",
+      "--accent-soft": "#1D2E45",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE",
+      "--plum": "#C3B5F0",
+      "--plum-bg": "#242038"
+    }
+  },
+  "labels": {
+    "mt": "Matan Ta'lim al-Muta'allim",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata dan Istilah Adab",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Adab dan Amal Praktis",
+    "ah": "Dalil Wahyu, Perkataan Salaf, dan Khazanah Kitab Adab",
+    "is": "Jembatan Pedagogi Modern dan Penerapan Kekinian",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Refleksi dan Studi Kasus Singkat",
+    "kr": "Catatan Tahqiq, Tajribah, dan Rujukan",
+    "babKartu": "Identitas Fasal",
+    "babPohon": "Peta Alur Fasal",
+    "babBanding": "Catatan Khazanah Kitab Adab dan Pedagogi"
+  },
+  "jnLabels": {
+    "adab": "Adab & Metode",
+    "bayan": "Mukadimah & Penutup",
+    "dalil": "Dalil & Keutamaan",
+    "kaidah": "Kaidah Belajar",
+    "kisah": "Kisah & Keteladanan",
+    "nazham": "Syair Hikmah"
+  }
+}

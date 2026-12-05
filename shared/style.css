@@ -814,6 +814,20 @@ details.qa .ans p:last-child{margin:0}
   .qaidah-box{padding:10px 13px}
 }
 
+/* bait syair berpasangan 2 kolom di dalam matan (.sy-b) & kartu Jembatan Pedagogi (.jembatan) — khas Ta'lim al-Muta'allim */
+.pair-ar p.sy-b{display:grid;grid-template-columns:1fr 1fr;gap:4px 26px;text-align:center;text-align-last:center;padding:4px 6px}
+.pair-ar p.sy-b span{display:block;text-align:center;text-align-last:center}
+.pair-tr p.bait{font-style:italic;padding-left:14px;border-left:2.5px solid color-mix(in srgb,var(--accent) 42%,var(--line));color:var(--ink)}
+.jembatan{--jm-c:var(--plum,#5B4A8B);--jm-bg:var(--plum-bg,#ECE8F6);margin:1.15em 0;border:1px solid color-mix(in srgb,var(--jm-c) 32%,var(--line));border-radius:13px;background:color-mix(in srgb,var(--jm-bg) 55%,var(--surface));overflow:hidden}
+.jembatan .jm-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 16px;background:color-mix(in srgb,var(--jm-bg) 88%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--jm-c) 24%,var(--line));font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--jm-c)}
+.jembatan .jm-tag{font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:var(--surface);border:1px solid color-mix(in srgb,var(--jm-c) 38%,var(--line));color:var(--jm-c)}
+.jembatan .jm-body{padding:12px 16px 14px;font-size:.96em;line-height:1.7;color:var(--ink)}
+.jembatan .jm-body p{margin:0 0 .6em}.jembatan .jm-body p:last-child{margin:0}
+@media (max-width:600px){
+  .pair-ar p.sy-b{grid-template-columns:1fr;gap:2px}
+  .jembatan .jm-h,.jembatan .jm-body{padding-left:13px;padding-right:13px}
+}
+
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}
 

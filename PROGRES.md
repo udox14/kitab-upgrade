@@ -11,7 +11,7 @@
 
 | No | Kitab | Slug | Disiplin | File Awal | Tema Aksen | Status |
 |---:|---|---|---|---|---|---|
-| 1 | *Ta'lim al-Muta'allim* | `talim-al-mutaallim` | Akhlak & Adab | 1 file (16 hal → dipecah) | `#244B7A` | Menunggu |
+| 1 | *Ta'lim al-Muta'allim* | `talim-al-mutaallim` | Akhlak & Adab | 1 file (16 hal → 6 bagian, 15 bab, 78 bahasan) | `#244B7A` | **Kerangka & Sampel SELESAI (15 bab, 78 bahasan utuh + `buku.json` + `tokoh.json` 35 tokoh + 4 `bab.json` Bab 1, 5, 6, 13 + 4 sampel `01-001`, `05-002`, `06-005`, `13-002`, 9 SVG 0/9 render issues, `.sy-b`/`.bait` & `.jembatan`, `TOTAL ISSUES: 0`, preview `dist/Ta'lim al-Muta'allim.html` 0,44 MB)** |
 | 2 | *Sullam at-Taufiq* | `sullam-at-taufiq` | Fikih–Akidah–Tasawuf | 1 file (68 hal) | `#24614B` | Menunggu |
 | 3 | *Al-Ajurrumiyah* | `al-ajurrumiyah` | Nahwu | 1 file (33 hal) | `#96402B` | Menunggu |
 | 4 | *Durusul Aqaid* Jilid 4 | `durusul-aqaid-4` | Akidah | 1 file (91 hal) | `#2C4B8C` | Menunggu |
@@ -226,3 +226,20 @@
   - `04-006.json` (*Pembagian Sunah dari Sisi Sanad: Mutawatir, Masyhur, dan Ahad*, dengan perbandingan mendalam sumber-sumber ilmu hadis vs Hanafiyah, SVG `piramida`).
   - `19-004.json` (*Perselisihan Jumhur dan Hanafiyah tentang Mafhum Mukhalafah*, hasil pecahan kedua `mafhum-p3`, SVG `cermin`).
   - Preview build: `dist/Ilmu Ushul Fikih.html` (**1,29 MB**, menunggu review Bos sebelum eksekusi penuh Bab 0–29).
+
+## Progres *Ta'lim al-Muta'allim* (Syekh Burhanuddin az-Zarnuji) — 1 Jilid Utuh, 15 Bab, 78 Bahasan
+- [x] **Tahap 1 — Kerangka, Ekstraksi Matan Utuh & Infrastruktur Khusus Adab/Pedagogi**:
+  - Pencarian syarah digital (OpenITI 2025 14.154 naskah, Shamela, KetabOnline, Turath.io): teks ketikan *Syarah Ibrahim bin Isma'il* belum tersedia di OpenITI/Shamela (hanya PDF pindaian), sehingga matan memakai naskah berharakat penuh yang telah ditashih dari `awal/Ta'lim al-Muta'allim.html`, sementara faedah *Syarah Ibrahim bin Isma'il* & kitab adab salaf (*Ihya'*, *Tadzkirat as-Sami'*, *al-Majmu'*, *al-Faqih wa al-Mutafaqqih*) dirujuk pada syarah, `ah`, dan `kr`.
+  - `shared/style.css` — penambahan gaya bait syair 2 kolom berpasangan 1-ke-1 (`.pair-ar p.sy-b` & `.pair-tr p.bait`) serta kartu khas **Jembatan Pedagogi** (`.jembatan` bernuansa `--plum` / `--plum-bg` khas `awal/`).
+  - `shared/cek_mutu.py` — dukungan per-kitab `allowJargon` di `meta.json` (khusus `talim-al-mutaallim` mengizinkan istilah *pedagogi* yang selalu dijelaskan maknanya secara langsung agar pembaca tidak perlu membuka kamus).
+  - `kitab/talim-al-mutaallim/meta.json` — tema Biru Lapis klasik (`#244B7A` / `#8AB4E8`, `--plum: #5B4A8B` / `#C3B5F0`), `mfBeforeRk: true`, `krBottom: true`, `allowJargon: ["pedagogi"]`, label disiplin adab & pedagogi lengkap.
+  - `kitab/talim-al-mutaallim/data.json` — **6 Bagian (Pembuka, 4 Klaster Fasal, Penutup) · 15 Bab (Bab 0–14) · 78 Bahasan** utuh (**8.398 kata Arab, 0 kata hilang**, seluruh paragraf Arab ≤ 424 `alat.ar_len`, 58 blok syair / 130 bait siap berpasangan 1-ke-1 `.sy-b` ↔ `.bait`, seluruh `orig_ex_len` terkunci dari `awal/`).
+  - `kitab/talim-al-mutaallim/buku.json` & `tokoh.json` (35 tokoh awal) — Pengantar Kitab lengkap menyerap 7 bagian pengantar `awal/` (biografi, jejak Nusantara, sikap terhadap riwayat & *tajribah*, tabel padanan pedagogi modern, dan catatan tashih) + SVG `peta` 4 Klaster 13 Fasal (`TOTAL ISSUES: 0`).
+- [x] **Ketetapan format baku *Ta'lim al-Muta'allim* (disetujui pada tahap perencanaan)**:
+  - Urutan komponen per bahasan: **Matan & Terjemah 1-ke-1 (`mt`/`tr`, harakat lengkap + syair 2 kolom `.sy-b`/`.bait`) → Kosakata & Istilah Adab (`mf`, default terlipat, 3 kolom + `.sr`) → Ringkasan Inti (`rk`) → Takhrij Riwayat (`tk`, jujur) → Penjelasan (`ex` + ≥ 1 SVG kreatif 23 katalog) → Peta Adab dan Amal Praktis (`pp`, tidak di-skip) → Dalil Wahyu, Perkataan Salaf, dan Khazanah Kitab Adab (`ah`, `<p class="ayb">` + `<p class="ay-tr">`) → Jembatan Pedagogi Modern dan Penerapan Kekinian (`is`, kartu `.jembatan` menjelaskan setiap istilah pedagogi modern secara lugas + `.kasus`) → Miskonsepsi (`nt`, `.nb-k`/`.kr`) → Refleksi dan Studi Kasus Singkat (`lt`, `.qa-box`/`details.qa`, 3 kasus) → Catatan Tahqiq, *Tajribah*, dan Rujukan (`kr`, paling bawah)**.
+- [x] **Tahap 2 — Sampel Review (4 Bahasan Representatif + 4 `bab.json`) — SELESAI (`TOTAL ISSUES: 0` & 0/9 SVG render issues)**:
+  - `bab/01/bab.json` (SVG `pohon`) + **`01-001.json`** (*Ilmu yang Wajib: 'Ilm al-Hal*, prosa + fikih Hanafi–Syafi'i + takhrij hadits + tabel 8 keadaan modern, SVG `lingkaran`).
+  - `bab/05/bab.json` (SVG `tangga`) + **`05-002.json`** (*Syair Imam asy-Syafi'i tentang Kesungguhan*, uji 7 bait syair 2 kolom `.sy-b` ↔ `.bait` 1-ke-1, SVG `timbangan`).
+  - `bab/06/bab.json` (SVG `sungai`) + **`06-005.json`** (*Mudzakarah, Munazharah, dan Mutharahah*, kisah asy-Syafi'i + *peer instruction* & *retrieval practice*, SVG `venn`).
+  - `bab/13/bab.json` (SVG `radial`) + **`13-002.json`** (*Daftar Kebiasaan yang "Mendatangkan Fakir"*, pemilahan 6 golongan dalil syariat vs *tajribah* bebas *thiyarah*, SVG `perisai`).
+  - Preview build: `dist/Ta'lim al-Muta'allim.html` (**0,44 MB**, menunggu review Bos sebelum eksekusi penuh Bab 0–14).

@@ -235,15 +235,19 @@ class Checker:
         self.max_ar_chunk = self.meta.get('maxArChunk', MAX_AR_CHUNK)
 
     def gaya(self, S, bad):
+        allow_j = tuple(x.lower() for x in (self.meta.get('allowJargon') or []))
         for f in READER_FIELDS:
             v = S.get(f)
             if not isinstance(v, str):
                 continue
             t = re.sub(r'<svg\b.*?</svg>', lambda m: ' '.join(re.findall(r'>([^<]+)<', m.group(0))), v, flags=re.S)
             t = re.sub(r'<[^>]+>', ' ', t)
-            j = JARGON.search(t)
-            if j:
+            for j in JARGON.finditer(t):
+                w = j.group(0).lower()
+                if allow_j and any(w.startswith(p) for p in allow_j):
+                    continue
                 bad('JARGON', '%s: "%s" — pakai bahasa Indonesia alami' % (f, j.group(0)))
+                break
             c = CODE_RX.search(t)
             if c:
                 bad('KODE INTERNAL', '%s: "%s" — jangan sebut kode/"unit"/"halaman"; pakai "bahasan", "pembahasan", "uraian"' % (f, c.group(0)))
