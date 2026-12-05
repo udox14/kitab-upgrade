@@ -117,6 +117,16 @@ Catatan beban: `orig_ex_len` per dars rata-rata 12–25 rb huruf (maks ±45 rb d
 
 1. 1 dars = 1 bahasan. 2. Label "Historian's Fallacy" → "Waspada Salah Menilai Sejarah". 3. Periode Kedua dipecah jadi 6 bab tematik (Bagian tetap pembagian asli). 4. Sampel Bab 0–1 + build perdana ditinjau dulu. 5. Bahasan Khulashah tidak mengulang isi dars (lihat §3).
 
+## 6c. Revisi Setelah Tinjauan Sampel (5 Des 2026) — WAJIB untuk Bab 2 dst.
+Masukan pengguna: pembahasan terasa lebih dangkal dan kurang menarik dibanding versi asli. Penyebabnya bukan isi yang hilang, melainkan susunan: matan tercabut dari syarahnya, subjudul diganti lead tebal sehingga menjadi tembok paragraf, hadits terselip di tengah kalimat, dan biografi tokoh tersembunyi di popup. Aturan baru:
+1. **Irama kitab asli**: dalam `ex`, setiap butir dibuka kotak `<div class="naskah"><b>Butir n · Judul</b>` berisi matan butir (Arab), terjemahnya, dan catatan bahasa matan; baru sesudahnya syarah butir itu.
+2. **Subjudul per topik**: setiap topik syarah memakai `<h4>n. Judul</h4>` bernomor urut sepanjang `ex` (setara h3 di versi asli), bukan paragraf yang diawali teks tebal.
+3. **Hadits/atsar dalam kotak**: `<figure class="dalil"><p class="dq">Arab</p><figcaption>"terjemah"</figcaption><cite>sumber</cite></figure>`.
+4. **Ayat selalu dengan terjemah**: `<p class="ayb">` lalu `<p class="ayt"><em>"terjemah Kemenag" (QS. Nama [s]: a)</em></p>`; ayat berurutan dikelompokkan dengan satu terjemah.
+5. **Mengenal Tokoh**: di akhir butir, kotak `.faidah` berisi biografi singkat tokoh yang pertama kali muncul (sekali saja sekitab), menggantikan catatan kaki biografi versi asli.
+6. **Latihan Menjawab Soal Kitab** (`qa-box`) diletakkan di bawah bagian Waspada Salah Menilai Sejarah (akhir `nt`), bukan di `is`.
+7. **Kedalaman**: syarah butir tidak boleh hanya menyalin ulang uraian versi asli; tiap butir wajib menambah sesuatu yang bermakna (latar, analisis sebab-akibat, kaitan dengan dars lain, faedah bahasa atau fikih), tanpa memadatkan paragraf asli.
+
 ## Alat Bantu
 
 - `sumber.py daftar` / `sumber.py lihat j1-d03` / `sumber.py lihat 3:dars-14` — tampilkan matan+terjemah dan seluruh syarah awal satu dars (bahan menulis bahasan; catatan kaki tokoh awal juga tampil di sini).
