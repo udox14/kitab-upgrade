@@ -828,7 +828,26 @@ details.qa .ans p:last-child{margin:0}
   .jembatan .jm-h,.jembatan .jm-body{padding-left:13px;padding-right:13px}
 }
 
+/* kartu amalan praktis & muhasabah (.amal-box) + pandangan ulama (.ulama-box) — khas akhlak & tasawuf */
+.amal-box{margin:1.2em 0;border:1px solid color-mix(in srgb,var(--q) 34%,var(--line));border-radius:13px;background:var(--surface);overflow:hidden}
+.amal-box .am-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;background:color-mix(in srgb,var(--q) 10%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--q) 24%,var(--line));font-family:var(--f-ui);font-size:13.5px;font-weight:700;color:var(--q)}
+.amal-box .am-tag{font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:var(--surface);border:1px solid color-mix(in srgb,var(--q) 36%,var(--line));color:var(--q)}
+.amal-box .am-body{padding:12px 16px 14px;font-size:.96em;line-height:1.7}
+.amal-box ol.am-list{margin:0;padding-left:1.35em}
+.amal-box ol.am-list li{margin:.48em 0}
+.amal-box .am-muh{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--gold-soft) 52%,var(--surface));border-left:3px solid var(--gold);font-size:.94em}
+.amal-box .am-muh b{color:var(--gold)}
+.ulama-box{margin:1.15em 0;border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:13px;background:var(--surface);overflow:hidden}
+.ulama-box .ul-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 16px;background:color-mix(in srgb,var(--accent-soft) 68%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--accent) 22%,var(--line));font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--accent)}
+.ulama-box .ul-body{padding:12px 16px 14px;font-size:.96em;line-height:1.7}
+.ulama-box .ul-body p{margin:0 0 .58em}.ulama-box .ul-body p:last-child{margin:0}
+.qa-box.muhasabah details.qa .ans::before{content:"Cermin & Panduan Imam al-Haddad"}
+@media (max-width:600px){
+  .amal-box .am-h,.amal-box .am-body,.ulama-box .ul-h,.ulama-box .ul-body{padding-left:13px;padding-right:13px}
+}
+
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}
+
 
 

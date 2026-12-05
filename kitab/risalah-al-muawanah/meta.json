@@ -1,0 +1,56 @@
+{
+  "slug": "risalah-al-muawanah",
+  "disiplin": "akhlak-tasawuf",
+  "defaultJn": "adab",
+  "maxArChunk": 450,
+  "outFile": "Risalah al-Mu'awanah.html",
+  "brandAr": "رِسَالَةُ الْمُعَاوَنَةِ",
+  "brandLat": "Risalah al-Mu'awanah",
+  "brandSub": "Imam 'Abdullah bin 'Alawi al-Haddad · matan, terjemah, syarah, takhrij & muhasabah",
+  "desc": "Risalah al-Mu'awanah wal-Muzhaharah wal-Mu'azarah karya Imam 'Abdullah bin 'Alawi al-Haddad (1044–1132 H, Tarim, Hadramaut) disajikan utuh dalam satu kitab dari akar (Yakin) hingga buah (Ridha) dan Khatimah Wasiat Ilahiyah. Dilengkapi matan Arab berharakat lengkap cetakan Dar al-Hawi dan terjemah selang-seling 1-ke-1, kosakata istilah suluk bertashrif, ringkasan inti, takhrij riwayat jujur dan beradab, penjelasan mendalam bervisual kreatif, peta adab dan amal praktis, dalil wahyu dan pandangan ulama salaf, penerapan kekinian beserta panduan amalan harian, pelurusan miskonsepsi, muhasabah situasi nyata, serta catatan tahqiq dan tashih naskah.",
+  "searchPh": "Cari kata Arab, maqam hati, wirid, adab, hadits, atau tokoh...",
+  "storageKey": "risalah-al-muawanah",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Risalah al-Mu'awanah wal-Muzhaharah wal-Mu'azarah lir-Raghibin minal-Mu'minin fi Suluki Thariqil-Akhirah karya Imam 'Abdullah bin 'Alawi al-Haddad al-Husaini al-Hadhrami asy-Syafi'i (1044–1132 H), selesai ditulis pada 1069 H di Tarim, Hadramaut. Matan Arab mengikuti cetakan Dar al-Hawi (cet. kedua, 1414 H) berharakat lengkap. Ayat Al-Qur'an di syarah mengikuti rasm Utsmani beserta terjemahnya; riwayat hadits, atsar, dan wasiat terdahulu diperiksa dengan jujur beserta adab keilmuan dalam fadha'il al-a'mal. Dilengkapi peta amal dan adab, pandangan ulama salaf, penerapan kekinian dan panduan amalan harian, pelurusan miskonsepsi, muhasabah situasi nyata, serta catatan tahqiq naskah. Buku digital ini adalah alat bantu belajar dan bermuhasabah, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#7D3244",
+      "--accent-soft": "#F4E5E9",
+      "--gold": "#9A6216",
+      "--gold-soft": "#F7EAD2",
+      "--q": "#1F5C42"
+    },
+    "dark": {
+      "--accent": "#E098A9",
+      "--accent-soft": "#351A22",
+      "--gold": "#E4AD55",
+      "--gold-soft": "#2C2414",
+      "--q": "#93DBB4"
+    }
+  },
+  "labels": {
+    "mt": "Matan Risalah al-Mu'awanah",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata dan Istilah Suluk",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Adab, Amal, dan Tingkatan",
+    "ah": "Dalil Wahyu, Perkataan Salaf, dan Pandangan Ulama",
+    "is": "Penerapan Kekinian, Amalan Praktis, dan Muhasabah",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Muhasabah dan Situasi Nyata",
+    "kr": "Catatan Tahqiq, Naskah, dan Rujukan",
+    "babKartu": "Identitas Fasal",
+    "babPohon": "Peta Fasal",
+    "babBanding": "Benang Merah dengan Kitab Tasawuf dan Fikih"
+  },
+  "jnLabels": {
+    "adab": "Adab & Tazkiyah",
+    "hukum": "Ibadah & Wirid",
+    "akidah": "Fondasi Iman & Yakin",
+    "bayan": "Pengantar & Wasiat",
+    "kisah": "Teladan & Hikmah"
+  }
+}
