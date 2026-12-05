@@ -207,7 +207,7 @@ let filt={};try{filt=JSON.parse(store.get(SK+'filter')||'{}')}catch(e){filt={}}
 function syncMttrHead(){
   const mh=$('mttrHead');if(!mh)return;
   const arOn=filt.ar!==false,trOn=filt.tr!==false;
-  mh.textContent=(arOn&&trOn)?'Matan dan Terjemah':(arOn?'Matan':'Terjemah');
+  mh.textContent=(arOn&&trOn)?(LB.mttr||'Matan dan Terjemah'):(arOn?(LB.mt||'Matan'):'Terjemah');
 }
 function applyFilt(){
   F.forEach(f=>{const on=filt[f]!==false;document.body.classList.toggle('hide-'+f,!on);const c=document.querySelector(`.chip[data-f="${f}"]`);if(c)c.setAttribute('aria-pressed',on);});
@@ -260,14 +260,14 @@ function splitParas(html){
 }
 function renderMatanTr(u){
   if(!u.mt&&!u.tr)return '';
-  if(!u.tr)return part('p-ar','Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`);
+  if(!u.tr)return part('p-ar',LB.mt||'Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`);
   if(!u.mt)return part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`);
   const arPs=splitParas(u.mt),trPs=splitParas(u.tr);
   if(arPs.length&&arPs.length===trPs.length){
     const body=arPs.map((a,idx)=>`<div class="pair"><div class="pair-ar matan ihya" lang="ar" dir="rtl">${a}</div><div class="pair-tr prose tr">${trPs[idx]}</div></div>`).join('');
-    return part('p-mttr','Matan dan Terjemah',`<div class="pairs">${body}</div>`,'mttrHead');
+    return part('p-mttr',LB.mttr||'Matan dan Terjemah',`<div class="pairs">${body}</div>`,'mttrHead');
   }
-  return part('p-ar','Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`)+part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`);
+  return part('p-ar',LB.mt||'Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`)+part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`);
 }
 function render(i,push){
   cur=Math.max(0,Math.min(UNITS.length-1,i));
@@ -298,14 +298,13 @@ function render(i,push){
     const mfH=u.mf?part('p-mf',LB.mf,`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'';
     const rkH=u.rk?part('p-rk',LB.rk,u.rk):'';
     const tkH=u.tk&&u.tk.length?part('p-tkr',LB.tkr,`<details class="tkd"><summary>${u.tk.length} riwayat diperiksa</summary><ul class="tkl">${u.tk.map(t=>`<li>${djBadge(t.d)}<span class="tk-r">${t.r}<span class="tk-s">${esc(t.s)}</span></span></li>`).join('')}</ul></details>`):'';
+    const btH=u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'';
+    const mtH=renderMatanTr(u);
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)}</p>`+
       (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar||'')}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
-      (u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'')+
-      (u.bt?spH:'')+
-      renderMatanTr(u)+
-      (!u.bt?spH:'')+
+      btH+(u.bt?spH:'')+mtH+(!u.bt?spH:'')+
       (META.mfBeforeRk?(mfH+rkH+tkH):(rkH+tkH+mfH))+
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+

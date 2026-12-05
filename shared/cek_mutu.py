@@ -319,7 +319,9 @@ class Checker:
             bad('JN ERR', '%s (pilih %s)' % (jn, '/'.join(AMBANG)))
             return iss, {}
 
-        req = ('title', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'kr', 'is', 'nt')
+        req = ['title', 'tr', 'rk', 'mf', 'mfn', 'ex', 'ah', 'kr', 'is', 'nt']
+        if not self.meta.get('skipPp'):
+            req.append('pp')
         for f in req:
             if not S.get(f):
                 bad('FIELD MISSING', f)
