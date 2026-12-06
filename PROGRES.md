@@ -241,7 +241,14 @@
   - `bab/07/bab.json` (SVG `pohon`) + `07-001.json` (*Definisi Istihsan, Dua Jenisnya, dan Contoh Jenis Pertama*, SVG `timbangan`).
   - `04-006.json` (*Pembagian Sunah dari Sisi Sanad: Mutawatir, Masyhur, dan Ahad*, dengan perbandingan mendalam sumber-sumber ilmu hadis vs Hanafiyah, SVG `piramida`).
   - `19-004.json` (*Perselisihan Jumhur dan Hanafiyah tentang Mafhum Mukhalafah*, hasil pecahan kedua `mafhum-p3`, SVG `cermin`).
-  - Preview build: `dist/Ilmu Ushul Fikih.html` (**1,29 MB**, menunggu review Bos sebelum eksekusi penuh Bab 0–29).
+- [x] **Gelombang 1 — Bab 0–5 (47/47 bahasan + 6 `bab.json`, 187 tokoh — `TOTAL ISSUES: 0`)**:
+  - **Bab 0** (*Pembuka: Biografi Penulis dan Pengantar Kitab*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 1** (*Mukadimah: Fikih, Ushul Fikih, dan Sejarahnya*, 10/10 bahasan + `bab.json` + 11 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 2** (*Pengantar Dalil-Dalil Syariat*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 3** (*Dalil Pertama: Al-Qur'an*, 12/12 bahasan + `bab.json` + 13 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 4** (*Dalil Kedua: Sunah*, 8/8 bahasan + `bab.json` + 9 SVG unik, diperkaya perbandingan luas ilmu hadis) — `TOTAL ISSUES: 0`
+  - **Bab 5** (*Dalil Ketiga: Ijma'*, 8/8 bahasan + `bab.json` + 9 SVG unik) — `TOTAL ISSUES: 0`
+  - Gelombang 2–4 (Bab 6–29) sedang berjalan paralel.
 
 ## Progres *Ta'lim al-Muta'allim* (Syekh Burhanuddin az-Zarnuji) — 1 Jilid Utuh, 15 Bab, 78 Bahasan (SELESAI 100%)
 - [x] **Tahap 1 — Kerangka, Ekstraksi Matan Utuh & Infrastruktur Khusus Adab/Pedagogi**:
