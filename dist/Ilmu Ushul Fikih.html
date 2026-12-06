@@ -120,14 +120,19 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
 .dalil cite{display:block;font-style:normal;font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);margin-top:4px}
 .tbl{overflow-x:auto;margin:1em 0 1.3em;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 .tbl table{border-collapse:collapse;width:100%;font-size:.9em;line-height:1.5}
-.tbl th{font-family:var(--f-ui);font-size:12.5px;font-weight:700;text-align:left;background:var(--surface-2);color:var(--ink-2);padding:9px 12px;border-bottom:1px solid var(--line)}
-.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+.tbl table:has(tr>:nth-child(5)){min-width:640px}
+.tbl table:has(tr>:nth-child(6)){min-width:740px}
+.tbl table:has(tr>:nth-child(7)){min-width:860px}
+.tbl th{font-family:var(--f-ui);font-size:12.5px;font-weight:700;text-align:left;background:var(--surface-2);color:var(--ink-2);padding:9px 12px;border-bottom:1px solid var(--line);line-height:1.35;text-wrap:balance}
+.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;line-height:1.58;-webkit-hyphens:none;hyphens:none;overflow-wrap:break-word;text-wrap:pretty}
+.tbl td.nw{white-space:nowrap}
 .tbl tr:first-child td{border-top:0}
 .faidah{margin:1.3em 0;padding:14px 18px;background:var(--gold-soft);border-radius:10px}
 .faidah>b{display:block;font-family:var(--f-ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
 .faidah p{margin:0}
 .notes{display:grid;gap:14px}
 .nb{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.nb.nb-k:has(>.kr:first-child){background:transparent;border:0;padding:0}
 .nb h5{font-family:var(--f-ui);font-size:14px;font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px}
 .nb h5::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
 .nb-p h5{color:var(--accent)} .nb-k h5{color:var(--bad)} .nb-m h5{color:var(--gold)} .nb-t h5{color:var(--ink-2)}
@@ -142,7 +147,7 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
 .kr>.k-b{background:color-mix(in srgb,var(--good-soft) 38%,var(--surface));border-left:4px solid var(--good);border-top:1px solid var(--line);padding:13px 18px 15px}
 .k-x{background:var(--bad-soft)} .k-b{background:var(--good-soft)}
 .kr p{margin:0 0 .7em;font-size:.97em;line-height:1.72}
-.kr p:last-child{margin-bottom:0}
+.kr p:last-child,.kr>p{margin-bottom:0}
 .kr>.k-x p{font-size:.96em;line-height:1.6;color:var(--ink)}
 .kr>.k-x p strong{font-weight:600}
 .kr ul,.kr ol{margin:.4em 0 .7em;padding-left:1.3em}.kr ul:last-child,.kr ol:last-child{margin-bottom:0}
@@ -194,10 +199,9 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
   .matan p{font-size:calc(1.6rem * var(--scale));text-align:right}
   .kr{grid-template-columns:1fr}
   .tbl table:has(tr>:nth-child(4)){min-width:580px}
-  .tbl table:has(tr>:nth-child(4)) td:first-child{min-width:110px}
   .navbtn span{display:none}
   .navbtn{max-width:none}
-  .nb{padding:14px 16px}
+  .nb:not(.nb-k:has(>.kr:first-child)){padding:14px 16px}
   h1.ttl{font-size:calc(1.45rem * var(--scale))}
 }
 .close-nav{display:none!important}
@@ -239,10 +243,12 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .viz svg{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;cursor:zoom-in}
 .vzwrap{position:relative}
 .vzbtn{display:none;margin:8px 0 0 auto;font-family:var(--f-ui);font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
-dialog.vzdlg{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--surface);color:var(--ink)}
+dialog.vzdlg{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--surface);color:var(--ink);overflow:hidden}
+dialog.vzdlg[open]{display:flex;flex-direction:column}
 dialog.vzdlg::backdrop{background:rgba(0,0,0,.5)}
-.vzdlg-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--surface);font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--ink-2)}
-.vzdlg-body{overflow:auto;height:calc(100dvh - 52px);padding:12px}
+.vzdlg-head{flex:none;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:max(8px,env(safe-area-inset-top)) 12px 8px;border-bottom:1px solid var(--line);background:var(--surface);font-family:var(--f-ui);font-size:13px;font-weight:700;color:var(--ink-2)}
+.vzdlg-head .vz-close{display:inline-flex;align-items:center;gap:5px;width:auto;height:34px;padding:0 11px;font-family:var(--f-ui);font-size:12.5px;font-weight:700;flex:none}
+.vzdlg-body{flex:1;min-height:0;overflow:auto;padding:12px;-webkit-overflow-scrolling:touch}
 .vzdlg-body svg{display:block;width:max(100%,860px);height:auto;margin:0 auto;max-width:1200px}
 .sv-box{fill:var(--surface-2);stroke:var(--line);stroke-width:1.2}
 .sv-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.4}
@@ -307,7 +313,6 @@ dialog.vzdlg::backdrop{background:rgba(0,0,0,.5)}
 .tbl td.ar .ai,.tbl td[lang="ar"] .ai{font-size:1em}
 .tbl.cmp td:first-child{font-weight:600;font-family:var(--f-ui);font-size:13px;min-width:6.5em;max-width:14em;overflow-wrap:break-word}
 .tbl td .pill{white-space:normal;border-radius:8px}
-.tbl td{-webkit-hyphens:auto;hyphens:auto}
 @media (max-width:480px){.tbl th,.tbl td{padding:8px 8px}.tbl td.ar,.tbl td[lang="ar"]{font-size:1.35em}.tbl.cmp td:first-child{min-width:5em}.tbl.cmp table{font-size:.84em}.tbl.cmp td:first-child{font-size:12px}}
 .ksl{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:8px;counter-reset:ks}
 .ksl li{counter-increment:ks;position:relative;padding:10px 14px 10px 46px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
@@ -1142,11 +1147,9 @@ body.hafalan .tashrif-t .form.shown,body.hafalan .ish-i .val.shown,body.hafalan 
         <h1 id="fnDlgTitle">Catatan</h1>
         <span id="fnDlgBadge"></span>
       </div>
-      <form method="dialog">
-        <button type="submit" class="icon-btn" aria-label="Tutup catatan" autofocus>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </form>
+      <button type="button" class="icon-btn" data-close aria-label="Tutup catatan" autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
     </div>
     <p class="fndlg-ar" id="fnDlgAr" lang="ar" dir="rtl"></p>
     <div class="prose" id="fnDlgId"></div>
@@ -1154,14 +1157,14 @@ body.hafalan .tashrif-t .form.shown,body.hafalan .ish-i .val.shown,body.hafalan 
   </div>
 </dialog>
 <dialog id="vzDlg" class="vzdlg" closedby="any" aria-label="Visual diperbesar">
-  <div class="vzdlg-head"><span id="vzDlgT"></span><form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div>
+  <div class="vzdlg-head"><span id="vzDlgT"></span><button type="button" class="icon-btn vz-close" data-close aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tutup</span></button></div>
   <div class="vzdlg-body" id="vzDlgB"></div>
 </dialog>
 <dialog id="tkDlg" class="fndlg tkdlg" closedby="any" aria-labelledby="tkDlgTitle">
   <div class="fndlg-in">
     <div class="fndlg-head">
       <div class="fndlg-meta"><h1 id="tkDlgTitle">Tokoh</h1><span class="tk-w" id="tkDlgW"></span></div>
-      <form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+      <button type="button" class="icon-btn" data-close aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <p class="tk-ar" id="tkDlgAr" lang="ar" dir="rtl"></p>
     <div class="prose" id="tkDlgK"></div>
@@ -1334,12 +1337,25 @@ const part=(cls,label,html,hid)=>`<section class="part ${cls}"><h2 class="part-h
 const pr=(cls,lab,v)=>v?part(cls,lab,`<div class="prose">${v}</div>`):'';
 const clock='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 const djBadge=d=>`<span class="dj dj-${d==='mqt'?'mq':d}">${esc(DJ[d]||d)}</span>`;
-const fnDlg=$('fnDlg');
-if(fnDlg&&!('closedBy' in HTMLDialogElement.prototype)){
-  const outside=(e,d)=>{const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;};
-  let pressedOut=false;
-  fnDlg.addEventListener('pointerdown',e=>{pressedOut=outside(e,fnDlg);});
-  fnDlg.addEventListener('pointerup',e=>{if(pressedOut&&outside(e,fnDlg))fnDlg.close();});
+const fnDlg=$('fnDlg'),tkDlg=$('tkDlg'),vzDlg=$('vzDlg');
+function wireDlg(d,backdrop){
+  if(!d)return;
+  d.querySelectorAll('[data-close]').forEach(btn=>btn.addEventListener('click',()=>d.close()));
+  if(backdrop&&!('closedBy' in HTMLDialogElement.prototype)){
+    const outside=e=>{const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;};
+    let pressedOut=false;
+    d.addEventListener('pointerdown',e=>{pressedOut=outside(e);});
+    d.addEventListener('pointerup',e=>{if(pressedOut&&outside(e))d.close();});
+  }
+}
+wireDlg(fnDlg,true);
+wireDlg(tkDlg,true);
+wireDlg(vzDlg,false);
+if(vzDlg){
+  const vzB=$('vzDlgB');
+  let vx=0,vy=0,vt=false;
+  vzB.addEventListener('pointerdown',e=>{vt=(e.target===vzB);vx=e.clientX;vy=e.clientY;});
+  vzB.addEventListener('pointerup',e=>{if(vt&&e.target===vzB&&Math.hypot(e.clientX-vx,e.clientY-vy)<8)vzDlg.close();vt=false;});
 }
 function openFn(num){
   const n=curFnMap[String(num)];if(!n||!fnDlg)return;
@@ -1351,10 +1367,8 @@ function openFn(num){
   $('fnDlgSrc').textContent=n.src||'Catatan.';
   fnDlg.showModal();
 }
-const tkDlg=$('tkDlg');
 function openTk(key){const t=TOKOH[key];if(!t||!tkDlg)return;$('tkDlgTitle').textContent=key;$('tkDlgW').textContent=t.w||'';$('tkDlgAr').textContent=t.ar||'';$('tkDlgK').innerHTML=t.ket||'';tkDlg.showModal();}
-const vzDlg=$('vzDlg');
-function openViz(fig){if(!vzDlg)return;const t=fig.querySelector('.vt');$('vzDlgT').textContent=t?t.textContent:'';const b=$('vzDlgB');b.innerHTML='';const s=fig.querySelector('svg').cloneNode(true);b.appendChild(s);vzDlg.showModal();b.scrollLeft=0;}
+function openViz(fig){if(!vzDlg)return;const t=fig.querySelector('.vt');$('vzDlgT').textContent=t?t.textContent:'';const b=$('vzDlgB');b.innerHTML='';const s=fig.querySelector('svg').cloneNode(true);b.appendChild(s);vzDlg.showModal();b.scrollLeft=0;b.scrollTop=0;}
 function splitParas(html){
   const m=String(html||'').match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);
   return m||[];
@@ -1697,9 +1711,9 @@ function search(v){
 hitsEl.addEventListener('click',e=>{const a=e.target.closest('a[data-key]');if(a){e.preventDefault();go(KEYIDX[a.dataset.key]);closeNav();}});
 
 // ---------- keyboard & geser ----------
-document.addEventListener('keydown',e=>{if((fnDlg&&fnDlg.open)||(tkDlg&&tkDlg.open)||(vzDlg&&vzDlg.open)||/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')closeNav();});
+document.addEventListener('keydown',e=>{const openDlg=(vzDlg&&vzDlg.open)?vzDlg:(fnDlg&&fnDlg.open)?fnDlg:(tkDlg&&tkDlg.open)?tkDlg:null;if(openDlg){if(e.key==='Escape'){e.preventDefault();openDlg.close();}return;}if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')closeNav();});
 let sx=0,sy=0,st=0,ok=false;
-document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||e.target.closest('.tbl,.nav,input,.viz-x,.vzwrap,.tashrif-t,.lug')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
+document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||(fnDlg&&fnDlg.open)||(tkDlg&&tkDlg.open)||(vzDlg&&vzDlg.open)||e.target.closest('dialog,.tbl,.nav,input,.viz-x,.vzwrap,.tashrif-t,.lug')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
 document.addEventListener('touchend',e=>{if(!ok)return;ok=false;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy,dt=Date.now()-st;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*2&&dt<600){go(dx<0?cur+1:cur-1);}},{passive:true});
 
 // ---------- kembali ke Maktabah ----------
