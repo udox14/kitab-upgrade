@@ -146,7 +146,7 @@ def render(meta, J, sub, BK, TK, jilid_nama=None):
         .replace('{{BRAND_SUB}}', meta.get('brandSub', ''))
         .replace('{{SEARCH_PH}}', meta.get('searchPh', 'Cari kata Arab, istilah, atau bahasan...'))
         .replace('{{FOOT}}', meta.get('foot', ''))
-        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'jnLabels', 'modes', 'krBottom', 'mfBeforeRk', 'spBeforeMt', 'tashrifMode')}))
+        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'chipLabels', 'jnLabels', 'modes', 'krBottom', 'mfBeforeRk', 'spBeforeMt', 'tashrifMode')}))
         .replace('{{BAGIAN}}', js(J.get('BAGIAN', [])))
         .replace('{{BAB}}', js([slim(m) for m in sub]))
         .replace('{{BUKU}}', js(BK))

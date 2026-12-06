@@ -929,6 +929,19 @@ details.qa .ans p:last-child{margin:0}
   .pr-box{padding:10px 13px}
   .lintas-box .ln-h,.lintas-box .ln-ar,.lintas-box .ln-tr,.rpp-card .rp-h,.rpp-card .rp-body{padding-left:13px;padding-right:13px}
   .lintas-box .ln-ar{font-size:calc(1.42rem * var(--scale))}
+}
+
+/* lipatan opsi mode baca & filter di sidebar agar daftar isi selalu lapang */
+.nav-head{max-height:52vh;overflow-y:auto;overscroll-behavior:contain}
+.nav-opts{margin-top:9px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.nav-opts>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--ink-2);user-select:none}
+.nav-opts>summary::-webkit-details-marker{display:none}
+.nav-opts>summary::after{content:"▾";font-size:12px;color:var(--ink-3);transition:transform .15s}
+.nav-opts[open]>summary::after{transform:rotate(180deg)}
+.nav-opts[open]>summary{border-bottom:1px solid var(--line);color:var(--accent)}
+.nav-opts-body{padding:8px 10px 10px}
+.nav-opts-body .modes{margin-top:0}
+.nav-opts-body .filters{margin-top:8px}
 
 /* komponen khas Sharaf & Panduan Mengajar (At-Tashrif al-'Izzi) */
 .kaidah-box{margin:1.1em 0;padding:12px 16px;border:1px solid color-mix(in srgb,var(--good,#2A6A46) 34%,var(--line));border-left:4px solid var(--good,#2A6A46);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--good-soft,#E0EFE6) 55%,var(--surface))}

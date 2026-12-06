@@ -51,6 +51,19 @@
     "babPohon": "Peta Alur Bab",
     "babBanding": "Catatan Perbandingan Madrasah Sharaf"
   },
+  "chipLabels": {
+    "ar": "Teks Arab",
+    "tr": "Terjemah",
+    "mf": "Kosakata",
+    "rk": "Ringkasan",
+    "tkr": "Takhrij",
+    "ex": "Penjelasan",
+    "pp": "Peta Wazan",
+    "ah": "Tashrif & I'lal",
+    "nt": "Miskonsepsi",
+    "lt": "Latihan",
+    "kr": "Tahqiq"
+  },
   "jnLabels": {
     "kaidah": "Kaidah Sharaf",
     "adab": "Muqaddimah & Adab",

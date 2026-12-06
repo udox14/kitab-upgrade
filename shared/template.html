@@ -22,10 +22,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="{{SEARCH_PH}}" aria-label="Cari di seluruh kitab" autocomplete="off">
     </div>
-    <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
-    <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters">
-      <span class="filters-label">Tampilkan</span>
-    </div>
+    <details class="nav-opts" id="navOpts">
+      <summary><span>Mode baca &amp; Tampilkan bagian</span></summary>
+      <div class="nav-opts-body">
+        <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
+        <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters">
+          <span class="filters-label">Tampilkan</span>
+        </div>
+      </div>
+    </details>
   </div>
   <div class="toc" id="toc"><div class="hits" id="hits"></div></div>
 </nav>
@@ -214,8 +219,9 @@ const FDEF=[
   ['lt',LB.lt,u=>u.lt],
   ['aj',LB.aj,u=>u.aj]
 ];
+const CL=META.chipLabels||{};
 const F=FDEF.filter(f=>ALLU.some(f[2])).map(f=>f[0]);
-$('filters').insertAdjacentHTML('beforeend',FDEF.filter(f=>F.includes(f[0])).map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="true">${esc(f[1])}</button>`).join(''));
+$('filters').insertAdjacentHTML('beforeend',FDEF.filter(f=>F.includes(f[0])).map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="true">${esc(CL[f[0]]||f[1])}</button>`).join(''));
 const MODES=(META.modes&&META.modes.length)?META.modes:[['matan','Matan',['ar']],['mt','Matan + Terjemah',['ar','tr']],['ringkas','Ringkas',['tr','rk']],['lengkap','Lengkap',null]];
 $('modes').insertAdjacentHTML('beforeend',MODES.map(m=>`<button data-m="${m[0]}" aria-pressed="false">${m[1]}</button>`).join(''));
 let filt={};try{filt=JSON.parse(store.get(SK+'filter')||'{}')}catch(e){filt={}}
@@ -304,7 +310,7 @@ function revealAllHafalan(){
   els.forEach(e=>e.classList.toggle('shown',!any));
 }
 if(META.tashrifMode){
-  $('filters').insertAdjacentHTML('afterend',`<div class="hf-nav"><button type="button" class="hf-btn" data-hf-toggle aria-pressed="false">◐ Mode Hafalan</button><button type="button" class="hf-btn" data-hf-reveal>Buka Semua</button></div>`);
+  ($('navOpts')||$('filters')).insertAdjacentHTML('afterend',`<div class="hf-nav"><button type="button" class="hf-btn" data-hf-toggle aria-pressed="false">◐ Mode Hafalan</button><button type="button" class="hf-btn" data-hf-reveal>Buka Semua</button></div>`);
 }
 document.addEventListener('click',e=>{
   const tg=e.target.closest('[data-hf-toggle]');
