@@ -248,7 +248,16 @@
   - **Bab 3** (*Dalil Pertama: Al-Qur'an*, 12/12 bahasan + `bab.json` + 13 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 4** (*Dalil Kedua: Sunah*, 8/8 bahasan + `bab.json` + 9 SVG unik, diperkaya perbandingan luas ilmu hadis) — `TOTAL ISSUES: 0`
   - **Bab 5** (*Dalil Ketiga: Ijma'*, 8/8 bahasan + `bab.json` + 9 SVG unik) — `TOTAL ISSUES: 0`
-  - Gelombang 2–4 (Bab 6–29) sedang berjalan paralel.
+- [x] **Gelombang 2 — Bab 6–13 (33/33 bahasan + 8 `bab.json`, total 229 tokoh — `TOTAL ISSUES: 0`; Bagian 1 Dalil-Dalil Syariat TUNTAS 100%)**:
+  - **Bab 6** (*Dalil Keempat: Qiyas*, 17/17 bahasan + `bab.json` + 18 SVG beragam) — `TOTAL ISSUES: 0`
+  - **Bab 7** (*Dalil Kelima: Istihsan*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 8** (*Dalil Keenam: Maslahah Mursalah*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 9** (*Dalil Ketujuh: 'Urf*, 2/2 bahasan + `bab.json` + 3 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 10** (*Dalil Kedelapan: Istishhab*, 2/2 bahasan + `bab.json` + 3 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 11** (*Dalil Kesembilan: Syariat Umat Sebelum Kita*, 1/1 bahasan + `bab.json` + 2 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 12** (*Dalil Kesepuluh: Mazhab Sahabat*, 1/1 bahasan + `bab.json` + 2 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 13** (*Pengantar Hukum Syar'i dan Al-Hakim*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
+  - Gelombang 3–4 (Bab 14–29) sedang berjalan paralel.
 
 ## Progres *Ta'lim al-Muta'allim* (Syekh Burhanuddin az-Zarnuji) — 1 Jilid Utuh, 15 Bab, 78 Bahasan (SELESAI 100%)
 - [x] **Tahap 1 — Kerangka, Ekstraksi Matan Utuh & Infrastruktur Khusus Adab/Pedagogi**:
