@@ -1021,7 +1021,7 @@ details.qa .ans p:last-child{margin:0}
 .tashrif-t td{width:33.33%;padding:6px 8px;border:1px solid var(--line);text-align:center;vertical-align:middle}
 .tashrif-t td.empty{background:var(--surface-2)}
 .tashrif-t .dh{display:block;font-family:var(--f-ar);direction:rtl;font-size:.86em;color:var(--ink-3);line-height:1.45}
-.tashrif-t .dh i{font-family:var(--f-ui);font-style:normal;font-size:9.5px;margin-right:5px;letter-spacing:.02em}
+.tashrif-t .dh i{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:var(--f-ui);font-style:normal;font-size:9.5px;margin-right:5px;letter-spacing:.02em}
 .tashrif-t .form{display:block;font-family:var(--f-ar);direction:rtl;font-size:calc(1.4rem * var(--scale));line-height:1.72;color:var(--ink);transition:filter .18s,opacity .18s}
 details.lug-more{margin-top:8px;border:1px dashed color-mix(in srgb,var(--accent) 42%,var(--line));border-radius:11px;background:color-mix(in srgb,var(--accent-soft) 35%,var(--surface))}
 details.lug-more>summary{cursor:pointer;padding:8px 13px;font-family:var(--f-ui);font-size:12.5px;font-weight:700;color:var(--accent);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
