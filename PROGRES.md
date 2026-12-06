@@ -350,4 +350,11 @@
   - Audit Chromium `shared/cek_svg_render.py`: **89 SVG dari 20 ragam bentuk** (0 `alur`); 8 SVG dengan puncak poligon sempit/lintasan panah (`01-001`, `02-001`, `02-010`, `03-012`, `03-014`, `07-007`, `09-017`, `10-001`) diperbaiki dan diverifikasi ulang hingga **`0 / 89` SVG bermasalah**.
   - Gerbang mutu final: `python3 shared/cek_mutu.py sullam-at-taufiq --semua --lengkap` → **`TOTAL ISSUES: 0`**; audit kelas CSS lintas seluruh berkas → 0 pelanggaran.
   - Build final 1 jilid utuh: `dist/Sullam at-Taufiq.html` (**3,04 MB**, < 10 MB; 11 bab, 77/77 bahasan, 124 pasangan matan–terjemah 1-ke-1, 150 kutipan verbatim *Is'ad ar-Rafiq*, 223 ayat Al-Qur'an rasm Utsmani terverifikasi, 308 takhrij riwayat jujur, 231 latihan uji kasus interaktif, 100 tokoh, 89 SVG dari 20 ragam bentuk).
-
+- [x] **Audit Mata SVG & Tabel (Des 2026)** — seluruh 89 SVG dirender dan ditinjau satu per satu:
+  - **14 SVG dibuat ulang** (bentuk janggal/konsep keliru): `00-001` tangga kini tangga *sullam* sungguhan; `01-002`, `03-007`, `07-006` jembatan berpilar/bergantung; `02-006`, `03-005`, `06-004` timbangan utuh (tiang, poros, piringan); `03-002`, `06-005`, `09-017` tangga anak tangga padat; `04-002` → `kartu` nisab unta/sapi/kambing; `06-006` lingkaran Madinah-mengelilingi-Makkah (keliru) → `peta` dua tanah haram terpisah; `09-007` → `cermin` lancang bicara vs bungkam; `09-010` venn → `radial` telapak tangan.
+  - **5 pohon bab seragam diganti** ragam baru: Bab 1 `kosmos` (tauhid sebagai pusat edar), Bab 5 `timeline` sehari puasa, Bab 8 `lingkaran` hati tiga lapis, Bab 9 `peta` tubuh sembilan anggota + taubat, Bab 10 `tangga` penutup.
+  - **2 SVG ditambah**: `07-002` pohon riba (2 rumpun, 5 cabang), `09-017` venn hak Allah vs hak sesama.
+  - Semua SVG baru memuat label Arab `sv-ar` berharakat (sebelumnya 0 SVG ber-Arab).
+  - Perbaikan kecil `02-004` (teks "QARINAH" tumpah 1px).
+  - **Tabel**: `06-002` + tabel Rukun/Wajib/Sunah haji (akibat bila ditinggalkan & bisa-tidaknya diganti dam); `09-010` peta hukum + 2 baris (memukul/menyiksa hewan; alat musik haram & gambar bernyawa) agar seluruh isi matan tercakup.
+  - Hasil: **91 SVG**, render Chromium **0/91 bermasalah**, `cek_mutu --semua --lengkap` → `TOTAL ISSUES: 0`, `dist/Sullam at-Taufiq.html` 3,06 MB.
