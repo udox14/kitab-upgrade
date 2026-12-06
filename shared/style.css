@@ -176,6 +176,8 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
   .matan{padding:14px 16px}
   .matan p{font-size:calc(1.6rem * var(--scale));text-align:right}
   .kr{grid-template-columns:1fr}
+  .tbl table:has(tr>:nth-child(4)){min-width:580px}
+  .tbl table:has(tr>:nth-child(4)) td:first-child{min-width:110px}
   .navbtn span{display:none}
   .navbtn{max-width:none}
   .nb{padding:14px 16px}
