@@ -448,6 +448,13 @@
     - `dist/Khulashah Nuril Yaqin - Jilid 2.html` (**2,85 MB**)
     - `dist/Khulashah Nuril Yaqin - Jilid 3.html` (**2,06 MB**)
   - Total trilogi: **22 bab · 159 bahasan · 985 pasang matan–terjemah · 191 popup hasyiyah · 1.419 kosakata bertashrif · 451 ayat Al-Qur'an rasm Utsmani · 662 takhrij jujur · 548 esai miskonsepsi lebar penuh `.nt-sirah` · 757 soal *As'ilah* interaktif · 159 kotak guru `.guru-box` · 457 tokoh · 183 SVG (`0 / 183` bermasalah)**.
+- [x] **Audit & perbaikan SVG + tabel (Des 2026)** — 183 SVG dirender di Chrome dan ditinjau mata satu per satu; ±75% sudah layak, sisanya diperbaiki/dibuat ulang:
+  - *Peta geografi nyata* (12 dibuat ulang): garis pantai Laut Merah, Laut Tengah, Teluk Persia, serta Sungai Nil, Efrat, dan Dijlah diproyeksikan dari koordinat sebenarnya — 01-006 (safar Syam), 03-001 (Habasyah), 04-008 (Gua Tsur & jalur pesisir), 10-001, 11-001 (Khaibar), 12-001 (Mu'tah), 13-001 (Tabuk), 18-005 (Usamah), 18-008 (Khalid di Irak), 19-004 (Mesir–Tripoli), 19-009 (Mada'in, Kufah, Bashrah), 21-005 (Shiffin); 20-003 menjadi peta arah & jarak dari Madinah (azimut sejati); 07-002 bagan medan Uhud ditata ulang.
+  - *Timbangan* (7): sisi yang benar kini turun (07-004, 12-007, 19-008, 21-004 sebelumnya terbalik); 02-008, 03-002, 18-010 ditata ulang tanpa teks menabrak piringan.
+  - *Tangga* (8: 04-010, 08-002, 11-003, 12-008, 16-005, 18-011, 20-005, 21-001): anak tangga tidak lagi bertumpuk. *Garis waktu/sungai* (8: 04-005, 12-009, 13-004, 14-004, 18-007, pohon Bab 4, 19, 21): titik kini bertangkai ke kartunya. *Jembatan* (4: 08-001, 09-005, 13-003, 18-004), *gunung* (03-011, 12-006 lembah Hunain, 19-010), 03-009, 07-003, 16-001 (pohon keluarga baru).
+  - *SVG baru* (5): pohon nasab jalur ayah–ibu (01-002), peta wilayah Badar (06-002; bagan lama menjadi `cermin`), peta manasik Haji Wada' (14-002), garis waktu pernikahan Ummahatul Mukminin (16-002), pohon titik temu nasab Khulafaur Rasyidin (17-002).
+  - *Tabel*: 8 tabel *Data Ringkas* perbandingan pasukan di Penjelasan (Badar, Uhud, Khandaq, Khaibar, Mu'tah, Fathu Makkah, Hunain, Tabuk) + 2 Peta Kronologi tipis dilengkapi (11-002, 14-003).
+  - Hasil: **188 SVG, `0 / 188` bermasalah** di render Chromium; `cek_mutu --semua --lengkap` → `TOTAL ISSUES: 0`; build: Jilid 1 **2,28 MB**, Jilid 2 **2,89 MB**, Jilid 3 **2,08 MB**.
 
 
 ## Progres *Al-Ajurrumiyah* (Imam Ibnu Ajurrum) — 1 Jilid Utuh, 2 Bagian, 7 Bab, 35 Bahasan (SELESAI 100%)
