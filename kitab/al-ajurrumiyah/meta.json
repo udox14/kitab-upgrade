@@ -6,7 +6,7 @@
   "outFile": "Al-Ajurrumiyah.html",
   "brandAr": "الْمُقَدِّمَةُ الْآجُرُّومِيَّةُ",
   "brandLat": "Al-Ajurrumiyah",
-  "brandSub": "Imam Ibnu Ajurrum · panduan belajar santri & mengajar guru (Ibtidaiyah 1–2)",
+  "brandSub": "Imam Ibnu Ajurrum · Santri & Guru (Ibtidaiyah 1–2)",
   "desc": "Al-Muqaddimah al-Ajurrumiyyah karya Imam Abu 'Abdillah Muhammad bin Dawud ash-Shanhaji (Ibnu Ajurrum, w. 723 H): panduan lengkap belajar santri dan mengajar guru untuk tingkat Ibtidaiyah 1 dan 2. Memuat matan berharakat penuh dan terjemah selang-seling 1-ke-1, prasyarat belajar, bab penunjang golongan isim dan fi'il, kosakata bertashrif, ringkasan poin kunci, penjelasan mendalam bervisual kreatif, peta kaidah cepat, contoh semua golongan kata berformat baku 6 kolom, contoh lintas bab dan bedah i'rab ayat Al-Qur'an, jembatan Bahasa Indonesia, pelurusan kesalahan umum santri, latihan tathbiq 4 tingkat interaktif, panduan mengajar guru per pertemuan, serta catatan tahqiq syarah dan perbandingan Bashrah–Kufah.",
   "searchPh": "Cari kata Arab, kaidah nahwu, tanda i'rab, contoh, atau tokoh...",
   "storageKey": "al-ajurrumiyah",
@@ -56,6 +56,21 @@
     "babKartu": "Identitas Bab",
     "babPohon": "Peta Alur Bab",
     "babBanding": "Catatan Syarah dan Perbandingan Bashrah–Kufah"
+  },
+  "chipLabels": {
+    "pr": "Prasyarat",
+    "ar": "Matan Arab",
+    "tr": "Terjemah",
+    "mf": "Kosakata",
+    "rk": "Ringkasan",
+    "tkr": "Takhrij",
+    "ex": "Penjelasan",
+    "pp": "Peta Kaidah",
+    "ah": "Contoh & I'rab",
+    "nt": "Kesalahan Umum",
+    "lt": "Latihan Tathbiq",
+    "aj": "Panduan Guru",
+    "kr": "Tahqiq & Mazhab"
   },
   "jnLabels": {
     "kaidah": "Kaidah Nahwu",

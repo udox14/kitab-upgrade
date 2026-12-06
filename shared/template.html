@@ -23,7 +23,7 @@
       <input id="q" type="search" placeholder="{{SEARCH_PH}}" aria-label="Cari di seluruh kitab" autocomplete="off">
     </div>
     <details class="nav-opts" id="navOpts">
-      <summary><span>Mode baca &amp; Tampilkan bagian</span></summary>
+      <summary><span>Mode baca &amp; Tampilkan bagian</span><span class="flt-cnt" id="fltCnt"></span></summary>
       <div class="nav-opts-body">
         <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
         <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters">
@@ -204,20 +204,26 @@ toc.addEventListener('click',e=>{
 
 // ---------- filter & mode baca ----------
 const ALLU=[];KITAB.forEach(k=>k.u.forEach(u=>ALLU.push(u)));
+const CLB=Object.assign({
+  pr:'Prasyarat',ar:'Teks Arab',tr:'Terjemah',sp:'Susunan Prosa',mf:'Kosakata',rk:'Ringkasan',
+  tkr:'Takhrij',ex:'Penjelasan',pp:'Peta Konsep',ah:'Pendalaman',kr:'Tahqiq',nt:'Miskonsepsi',lt:'Latihan',aj:'Panduan Guru'
+},META.chipLabels||{});
+const chipTxt=k=>(META.chipLabels&&META.chipLabels[k])?META.chipLabels[k]:(LB[k]&&LB[k].length<=22?LB[k]:(CLB[k]||LB[k]||k));
 const FDEF=[
-  ['pr',LB.pr,u=>u.pr],
-  ['ar','Teks Arab',u=>u.mt],
-  ['tr','Terjemah',u=>u.tr],
-  ['sp',LB.sp||'Susunan Prosa',u=>u.sp],
-  ...(META.mfBeforeRk?[['mf',LB.mf,u=>u.mf],['rk',LB.rk,u=>u.rk]]:[['rk',LB.rk,u=>u.rk],['mf',LB.mf,u=>u.mf]]),
-  ['tkr',LB.tkr,u=>u.tk&&u.tk.length],
-  ['ex',LB.ex,u=>u.ex||u.is],
-  ['pp',LB.pp,u=>u.pp],
-  ['ah',LB.ah,u=>u.ah],
-  ['kr',LB.kr,u=>u.kr],
-  ['nt',LB.nt,u=>u.nt],
-  ['lt',LB.lt,u=>u.lt],
-  ['aj',LB.aj,u=>u.aj]
+  ['pr',chipTxt('pr'),u=>u.pr],
+  ['ar',chipTxt('ar'),u=>u.mt],
+  ['tr',chipTxt('tr'),u=>u.tr],
+  ['sp',chipTxt('sp'),u=>u.sp],
+  ...(META.mfBeforeRk?[['mf',chipTxt('mf'),u=>u.mf],['rk',chipTxt('rk'),u=>u.rk]]:[['rk',chipTxt('rk'),u=>u.rk],['mf',chipTxt('mf'),u=>u.mf]]),
+  ['tkr',chipTxt('tkr'),u=>u.tk&&u.tk.length],
+  ['ex',chipTxt('ex'),u=>u.ex||u.is],
+  ['pp',chipTxt('pp'),u=>u.pp],
+  ['ah',chipTxt('ah'),u=>u.ah],
+  ...(META.krBottom?[]:[['kr',chipTxt('kr'),u=>u.kr]]),
+  ['nt',chipTxt('nt'),u=>u.nt],
+  ['lt',chipTxt('lt'),u=>u.lt],
+  ['aj',chipTxt('aj'),u=>u.aj],
+  ...(META.krBottom?[['kr',chipTxt('kr'),u=>u.kr]]:[])
 ];
 const CL=META.chipLabels||{};
 const F=FDEF.filter(f=>ALLU.some(f[2])).map(f=>f[0]);
@@ -231,7 +237,9 @@ function syncMttrHead(){
   mh.textContent=(arOn&&trOn)?(LB.mttr||'Matan dan Terjemah'):(arOn?(LB.mt||'Matan'):'Terjemah');
 }
 function applyFilt(){
-  F.forEach(f=>{const on=filt[f]!==false;document.body.classList.toggle('hide-'+f,!on);const c=document.querySelector(`.chip[data-f="${f}"]`);if(c)c.setAttribute('aria-pressed',on);});
+  let onN=0;
+  F.forEach(f=>{const on=filt[f]!==false;if(on)onN++;document.body.classList.toggle('hide-'+f,!on);const c=document.querySelector(`.chip[data-f="${f}"]`);if(c)c.setAttribute('aria-pressed',on);});
+  const fc=$('fltCnt');if(fc)fc.textContent=`${onN}/${F.length}`;
   syncMttrHead();
   MODES.forEach(m=>{const on=F.every(f=>(m[2]?m[2].includes(f):true)===(filt[f]!==false));const b=document.querySelector(`.modes button[data-m="${m[0]}"]`);if(b)b.setAttribute('aria-pressed',on);});
 }
