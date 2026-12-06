@@ -867,8 +867,44 @@ details.qa .ans p:last-child{margin:0}
   .amal-box .am-h,.amal-box .am-body,.ulama-box .ul-h,.ulama-box .ul-body{padding-left:13px;padding-right:13px}
 }
 
+/* komponen khas Sirah & Tarikh (Khulashah Nuril Yaqin): miskonsepsi lebar penuh (.nt-sirah), khulashah hafalan (.kh-box), catatan guru (.guru-box), nomor butir matan (.mt-num), dan as'ilah pengarang (.qa-box.asilah) */
+.mt-num{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;height:1.55em;padding:0 .35em;margin-inline-end:.42em;border-radius:999px;background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 34%,var(--line));color:var(--accent);font-family:var(--f-ui);font-size:.66em;font-weight:700;vertical-align:.12em;line-height:1}
+.pair-tr .mt-num{font-size:.78em;vertical-align:.06em}
+.nt-sirah{display:flex;flex-direction:column;gap:16px}
+.nt-sirah .nb.nb-k{padding:16px 20px 18px;border:1px solid color-mix(in srgb,var(--bad) 22%,var(--line));border-radius:14px;background:var(--surface)}
+.nt-sirah .nb.nb-k h5{font-size:15px;line-height:1.45;margin:0 0 12px;color:var(--ink)}
+.nt-sirah .nb.nb-k h5::before{background:var(--bad)}
+.nt-sirah .kr{display:grid;grid-template-columns:1fr;gap:0;margin-top:0;border-radius:11px;overflow:hidden;border:1px solid var(--line)}
+.nt-sirah .kr>.k-x{border-radius:0;border-left:4px solid var(--bad);padding:12px 16px;background:var(--bad-soft)}
+.nt-sirah .kr>.k-b{border-radius:0;border-left:4px solid var(--good);border-top:1px solid var(--line);padding:15px 18px 16px;background:color-mix(in srgb,var(--good-soft) 24%,var(--surface))}
+.nt-sirah .kr .tag{display:inline-block;font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:6px}
+.nt-sirah .kr p{font-size:.98em;line-height:1.74;margin:0 0 .72em}
+.nt-sirah .kr p:last-child{margin-bottom:0}
+.nt-sirah .kr ul,.nt-sirah .kr ol{margin:.45em 0 .75em;padding-left:1.35em}
+.nt-sirah .kr ul:last-child,.nt-sirah .kr ol:last-child{margin-bottom:0}
+.nt-sirah .kr li{margin:.38em 0;line-height:1.7}
+.kh-box{margin:1.1em 0 0;border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-radius:13px;background:color-mix(in srgb,var(--gold-soft) 42%,var(--surface));overflow:hidden}
+.kh-box .kh-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;background:color-mix(in srgb,var(--gold-soft) 85%,var(--surface));border-bottom:1px solid color-mix(in srgb,var(--gold) 28%,var(--line));font-family:var(--f-ui);font-size:12.5px;font-weight:700;color:var(--gold);letter-spacing:.03em}
+.kh-box .kh-h .ar{font-family:var(--f-ar);font-size:1.15rem;font-weight:700;letter-spacing:0}
+.kh-box .kh-ar{padding:12px 18px 8px;margin:0;font-family:var(--f-ar);font-size:calc(1.42rem * var(--scale));line-height:2.05;direction:rtl;text-align:right;color:var(--ink)}
+.kh-box .kh-tr{padding:8px 18px 13px;margin:0;border-top:1px dashed color-mix(in srgb,var(--gold) 32%,var(--line));font-size:.96em;line-height:1.7;color:var(--ink-2)}
+.guru-box{margin:1.2em 0;border:1px solid color-mix(in srgb,var(--accent) 34%,var(--line));border-left:4px solid var(--accent);border-radius:0 13px 13px 0;background:color-mix(in srgb,var(--accent-soft) 52%,var(--surface));padding:13px 18px 14px}
+.guru-box .gb-h{display:flex;align-items:center;gap:8px;font-family:var(--f-ui);font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.guru-box p{margin:0 0 .6em;font-size:.96em;line-height:1.72}.guru-box p:last-child{margin-bottom:0}
+.guru-box ul,.guru-box ol{margin:.4em 0 0;padding-left:1.3em}.guru-box li{margin:.35em 0;line-height:1.68}
+.qa-box.asilah details.qa>summary .as-ar{display:block;font-family:var(--f-ar);font-size:calc(1.28rem * var(--scale));font-weight:400;line-height:1.95;direction:rtl;text-align:right;color:var(--ink);margin-bottom:4px}
+.qa-box.asilah details.qa>summary .as-id{display:block;font-family:var(--f-body);font-size:.96em;font-weight:600;line-height:1.58;color:var(--ink-2)}
+.qa-box.asilah details.qa .ans::before{content:"Jawaban & Rujukan Matan"}
+@media (max-width:600px){
+  .nt-sirah .nb.nb-k{padding:13px 13px 15px}
+  .nt-sirah .kr>.k-x,.nt-sirah .kr>.k-b{padding:11px 13px 13px}
+  .kh-box .kh-ar,.kh-box .kh-tr{padding-left:13px;padding-right:13px}
+  .guru-box{padding:11px 13px 12px}
+}
+
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}
+
 
 
 

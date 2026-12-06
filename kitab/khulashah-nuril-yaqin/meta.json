@@ -1,0 +1,76 @@
+{
+  "slug": "khulashah-nuril-yaqin",
+  "disiplin": "sirah-tarikh",
+  "defaultJn": "kisah",
+  "maxArChunk": 450,
+  "brandAr": "خُلَاصَةُ نُورِ الْيَقِينِ",
+  "brandLat": "Khulashah Nuril Yaqin",
+  "brandSub": "Syekh Umar Abdul Jabbar · matan, terjemah, hasyiyah, peta kronologi & sikap Ahlussunnah",
+  "desc": "Khulashah Nuril Yaqin karya Syekh Umar Abdul Jabbar (3 jilid: Sirah Makkah, Sirah Madinah, dan Sirah al-Khulafa' ar-Rasyidin) disajikan lengkap dengan matan Arab berharakat penuh dan terjemah selang-seling 1-ke-1, popup hasyiyah asli pengarang, kosakata sirah bertashrif, ringkasan inti beserta al-Khulashah hafalan, takhrij riwayat yang jujur, penjelasan mendalam bervisual kreatif, peta kronologi-lokasi-tokoh, sikap Ahlussunnah wal Jama'ah, pesan moral-penerapan-catatan pengajaran, pelurusan miskonsepsi dan salah baca sejarah secara tajam, as'ilah asli pengarang interaktif, serta catatan tahqiq dan geografi modern.",
+  "searchPh": "Cari kata Arab, peristiwa sirah, sahabat, tempat, istilah, atau tokoh...",
+  "storageKey": "khulashah-nuril-yaqin",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Khulashah Nuril Yaqin karya Syekh Umar bin Abdul Jabbar (w. 1411 H / 1991 M) — ringkasan dari Nurul Yaqin fi Sirah Sayyid al-Mursalin karya Syekh Muhammad al-Khudhari Bek (w. 1345 H / 1927 M) beserta Sirah al-Khulafa' ar-Rasyidin — disajikan utuh dalam tiga jilid. Teks ayat Al-Qur'an memakai rasm Utsmani; riwayat hadits dan sirah diperiksa secara jujur; catatan kaki asli pengarang (hasyiyah) disajikan lewat tautan angka di dalam matan. Buku digital ini adalah alat bantu belajar dan mengajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#2B6141",
+      "--accent-soft": "#E4EFE8",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#82C99D",
+      "--accent-soft": "#1B3225",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "mt": "Matan Khulashah Nuril Yaqin",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata & Istilah Sirah",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Kronologi, Lokasi & Tokoh",
+    "ah": "Sikap Ahlussunnah & Dalil",
+    "is": "Pesan Moral, Penerapan & Pengajaran",
+    "nt": "Miskonsepsi & Salah Baca Sejarah",
+    "lt": "As'ilah Pengarang & Uji Pemahaman",
+    "kr": "Catatan Tahqiq, Geografi & Rujukan",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Kaidah Membaca & Garis Besar Bab"
+  },
+  "jnLabels": {
+    "kisah": "Sirah & Peristiwa",
+    "bayan": "Mukadimah & Ringkasan",
+    "akidah": "Akidah & Kenabian",
+    "hukum": "Syariat & Siyasah",
+    "adab": "Akhlak & Keteladanan",
+    "dalil": "Dalil & Mukjizat"
+  },
+  "jilid": [
+    {
+      "nama": "Jilid 1",
+      "file": "Khulashah Nuril Yaqin - Jilid 1.html",
+      "dari": 0,
+      "sampai": 4
+    },
+    {
+      "nama": "Jilid 2",
+      "file": "Khulashah Nuril Yaqin - Jilid 2.html",
+      "dari": 5,
+      "sampai": 16
+    },
+    {
+      "nama": "Jilid 3",
+      "file": "Khulashah Nuril Yaqin - Jilid 3.html",
+      "dari": 17,
+      "sampai": 21
+    }
+  ]
+}
