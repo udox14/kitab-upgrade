@@ -123,6 +123,8 @@ KITAB.forEach((k,ki)=>{
   k.u.forEach((u,ui)=>UNITS.push({t:'u',k:ki,u:ui,key:u.id}));
 });
 if(BUKU&&BUKU.glosarium)UNITS.push({t:'g',k:0,key:'glosarium'});
+const LAMP=(BUKU&&Array.isArray(BUKU.lampiran))?BUKU.lampiran:[];
+LAMP.forEach((L,li)=>UNITS.push({t:'l',k:0,li:li,key:L.key}));
 UNITS.forEach((x,i)=>KEYIDX[x.key]=i);
 const hasSyarah=u=>!!(u.tr||u.ex);
 function headPath(k,hp){
@@ -132,7 +134,7 @@ function headPath(k,hp){
   return out;
 }
 const uTitle=u=>u.title||('Bagian '+u.id.slice(3));
-function unitName(x){if(!x)return'';if(x.t==='b')return'Pengantar Kitab';if(x.t==='g')return LB.glosarium||'Glosarium Istilah';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Bagian '+u.id.slice(3);}
+function unitName(x){if(!x)return'';if(x.t==='b')return'Pengantar Kitab';if(x.t==='g')return LB.glosarium||'Glosarium Istilah';if(x.t==='l')return (LAMP[x.li]&&LAMP[x.li].title)||'Lampiran';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Bagian '+u.id.slice(3);}
 
 // ---------- daftar isi ----------
 const toc=$('toc'),hitsEl=$('hits');
@@ -149,6 +151,12 @@ KITAB.forEach((k,ki)=>{
 });
 if(BUKU&&BUKU.glosarium){
   th+=`<div class="rubu-h"><span>Lampiran</span><span class="ar" lang="ar">${esc(BUKU.glosariumAr||'مُعْجَمُ الْمُصْطَلَحَاتِ')}</span></div><div class="kit"><div class="kit-h"><a href="#glosarium" data-key="glosarium"><span class="kid">${esc(LB.glosarium||'Glosarium Istilah')}</span><span class="kn">${esc(BUKU.glosariumSub||'Daftar istilah & sesat pikir')}</span></a></div></div>`;
+}
+if(LAMP.length){
+  th+=`<div class="rubu-h"><span>Lampiran</span><span class="ar" lang="ar">${esc(BUKU.lampiranAr||'مَلَاحِقُ الكِتَابِ')}</span></div>`;
+  LAMP.forEach(L=>{
+    th+=`<div class="kit"><div class="kit-h"><a href="#${esc(L.key)}" data-key="${esc(L.key)}">${L.ar?`<span class="kar" lang="ar">${esc(L.ar)}</span>`:''}<span class="kid">${esc(L.title)}</span><span class="kn">${esc(L.sub||'')}</span></a></div></div>`;
+  });
 }
 toc.insertAdjacentHTML('beforeend',th);
 const built={};
@@ -276,6 +284,199 @@ function renderMatanTr(u){
   }
   return part('p-ar',LB.mt||'Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`)+part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`);
 }
+// ---------- tashrif & mode hafalan (khusus kitab sharaf) ----------
+const NORM=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[’‘`]/g,"'");
+const TDB=BUKU&&BUKU.tashrifDb?BUKU.tashrifDb:null;
+const TMAP={};if(TDB&&TDB.verbs)TDB.verbs.forEach(v=>{TMAP[v.id]=v;});
+function syncHafalanUI(){
+  const on=document.body.classList.contains('hafalan');
+  document.querySelectorAll('[data-hf-toggle]').forEach(b=>{b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});
+}
+function setHafalan(on){
+  document.body.classList.toggle('hafalan',on);
+  if(!on)document.querySelectorAll('.shown').forEach(e=>e.classList.remove('shown'));
+  syncHafalanUI();
+}
+function revealAllHafalan(){
+  if(!document.body.classList.contains('hafalan'))setHafalan(true);
+  const els=view.querySelectorAll('.tashrif-t .form, .ish-i .val, .kamus-t .hf-hide');
+  const any=[...els].some(e=>e.classList.contains('shown'));
+  els.forEach(e=>e.classList.toggle('shown',!any));
+}
+if(META.tashrifMode){
+  $('filters').insertAdjacentHTML('afterend',`<div class="hf-nav"><button type="button" class="hf-btn" data-hf-toggle aria-pressed="false">◐ Mode Hafalan</button><button type="button" class="hf-btn" data-hf-reveal>Buka Semua</button></div>`);
+}
+document.addEventListener('click',e=>{
+  const tg=e.target.closest('[data-hf-toggle]');
+  if(tg){setHafalan(!document.body.classList.contains('hafalan'));return;}
+  const rv=e.target.closest('[data-hf-reveal]');
+  if(rv){revealAllHafalan();return;}
+  if(document.body.classList.contains('hafalan')){
+    const cell=e.target.closest('.tashrif-t .form, .ish-i .val, .kamus-t .hf-hide');
+    if(cell){cell.classList.toggle('shown');return;}
+  }
+});
+function hfBarHtml(msg){
+  return `<div class="hf-bar"><span class="hf-bar-lbl">${esc(msg||'Mode Hafalan: aktifkan lalu klik kotak yang buram untuk menguji hafalan.')}</span><div class="hf-btns"><button type="button" class="hf-btn" data-hf-toggle aria-pressed="${document.body.classList.contains('hafalan')}">◐ Mode Hafalan</button><button type="button" class="hf-btn" data-hf-reveal>Buka Semua</button></div></div>`;
+}
+function renderLugTable(head,forms){
+  if(!TDB||!forms||!forms.length)return '';
+  const dhs=forms.length<=6?(TDB.dhAmr||TDB.dh.slice(6,12)):TDB.dh;
+  let rows='';
+  for(let r=0;r<forms.length;r+=3){
+    rows+='<tr>';
+    for(let c=0;c<3;c++){
+      const idx=r+c;
+      if(idx<forms.length&&forms[idx]!=null){
+        const d=dhs[idx]||['',''];
+        rows+=`<td><span class="dh">${esc(d[0])}<i>${esc(d[1])}</i></span><span class="form">${esc(forms[idx])}</span></td>`;
+      }else{rows+='<td class="empty"></td>';}
+    }
+    rows+='</tr>';
+  }
+  return `<div class="lug"><div class="lug-h"><b>${esc(head[0])}</b><span class="ar" lang="ar">${esc(head[1]||'')}</span></div><table class="tashrif-t">${rows}</table></div>`;
+}
+function renderVerbCard(vid,openList,withId){
+  const v=TMAP[vid];if(!v||!TDB)return '';
+  const ishHtml=(v.ish||[]).map((val,i)=>{
+    const lb=(TDB.ishLabels&&TDB.ishLabels[i])||['',''];
+    return `<div class="ish-i"><span class="lab">${esc(lb[0])}<i>${esc(lb[1])}</i></span><span class="val">${esc(val||'—')}</span></div>`;
+  }).join('');
+  const allLugs=[];
+  (v.lugs||[]).forEach((forms,i)=>{
+    if(forms&&forms.length)allLugs.push({i,head:(TDB.lugHeads&&TDB.lugHeads[i])||['',''],html:renderLugTable((TDB.lugHeads&&TDB.lugHeads[i])||['',''],forms)});
+  });
+  let lugsHtml='';
+  if(openList&&openList.length){
+    const main=allLugs.filter(x=>openList.includes(x.i));
+    const rest=allLugs.filter(x=>!openList.includes(x.i));
+    lugsHtml=main.map(x=>x.html).join('');
+    if(rest.length){
+      const names=rest.map(x=>x.head[0]).join(', ');
+      lugsHtml+=`<details class="lug-more"><summary><span>Tampilkan ${rest.length} tabel lughowy lainnya (${esc(names)})</span></summary><div class="lug-more-body">${rest.map(x=>x.html).join('')}</div></details>`;
+    }
+  }else{
+    lugsHtml=allLugs.map(x=>x.html).join('');
+  }
+  return `<div class="verb" data-verb="${esc(v.id)}" data-grp="${esc(v.grp||'')}"${withId?` id="v-${esc(v.id)}"`:''}><header class="verb-h"><span class="verb-ar" lang="ar">${esc(v.ar)}</span><span class="verb-lt"><b>${esc(v.lt)}</b> · ${esc(v.arti)}</span><span class="verb-wz" lang="ar" dir="rtl">${esc(v.wz)}</span></header><div class="ish"><h5>Tashrif Ishtilahy</h5><div class="ish-g">${ishHtml}</div></div><div class="lugs"><h5>Tashrif Lughowy</h5>${lugsHtml}</div></div>`;
+}
+function hydrateTashrif(){
+  if(!META.tashrifMode)return;
+  view.querySelectorAll('.verb-ref[data-verb]').forEach(el=>{
+    const op=el.dataset.open?el.dataset.open.split(',').map(x=>parseInt(x,10)).filter(x=>!isNaN(x)):null;
+    el.outerHTML=renderVerbCard(el.dataset.verb,op,false);
+  });
+  if(view.querySelector('.verb, .tashrif-t')&&!view.querySelector('.hf-bar')){
+    const first=view.querySelector('.verb, .lug');
+    if(first)first.insertAdjacentHTML('beforebegin',hfBarHtml());
+  }
+  syncHafalanUI();
+}
+function renderLampiranTashrif(L){
+  const grps=(TDB&&TDB.groups)||[];
+  const vs=(TDB&&TDB.verbs)||[];
+  const fbtns=`<button type="button" class="fbtn on" data-tgrp="all">Semua (${vs.length})</button>`+grps.map(g=>{
+    const n=vs.filter(v=>v.grp===g.id).length;
+    return `<button type="button" class="fbtn" data-tgrp="${esc(g.id)}">${esc(g.label)} (${n})</button>`;
+  }).join('');
+  return `<article class="page"><p class="eyebrow">Lampiran</p>${L.ar?`<p class="babttl" lang="ar">${esc(L.ar)}</p>`:''}<h1 class="ttl">${esc(L.title)}</h1>`+
+    (L.intro?pr('p-ex','Panduan & Urutan Hafalan',L.intro):'')+
+    `<section class="part p-ex"><h2 class="part-h">Daftar Tashrif Ishtilahy &amp; 58 Kartu Lengkap</h2>`+
+    hfBarHtml('Mode Hafalan aktif untuk seluruh 58 fi\'il (Ishtilahy & Lughowy).')+
+    `<div class="lamp-ctrl"><div class="lamp-row"><span class="lamp-lbl">Kelompok</span>${fbtns}</div><div class="lamp-row"><input type="search" class="lamp-search" id="tsfSearch" placeholder="Cari fi'il (Arab tanpa harakat, Latin, atau arti)..."></div></div>`+
+    `<p class="lamp-stat" id="tsfStat"></p><div id="tsfIdx"></div><div id="tsfCards"></div></section></article>`;
+}
+function bindLampiranTashrif(){
+  if(!TDB)return;
+  let curGrp='all',curQ='';
+  const grps=TDB.groups||[],vs=TDB.verbs||[];
+  const idxBox=$('tsfIdx'),cardBox=$('tsfCards'),stat=$('tsfStat');
+  function draw(){
+    const q=NORM(curQ.trim());
+    const fil=vs.filter(v=>{
+      if(curGrp!=='all'&&v.grp!==curGrp)return false;
+      if(!q)return true;
+      return NORM([v.ar,v.lt,v.arti,v.wz,...(v.ish||[])].join(' ')).includes(q);
+    });
+    stat.textContent=`Menampilkan ${fil.length} dari ${vs.length} fi'il Matan al-'Izzi. Klik nama fi'il di tabel untuk langsung melompat ke kartu tashrif lengkapnya.`;
+    let ih='';
+    grps.forEach(g=>{
+      const sub=fil.filter(v=>v.grp===g.id);if(!sub.length)return;
+      ih+=`<h4 class="kamus-grp-h"><span>${esc(g.label)} (${sub.length})</span><span class="ar" lang="ar">${esc(g.ar||'')}</span></h4><div class="tbl"><table class="idx"><tr><th>Fi'il</th><th>Madhi</th><th>Mudhari'</th><th>Mashdar</th><th>Isim Fa'il</th><th>Isim Maf'ul</th><th>Amr</th><th>Nahy</th></tr>`+
+        sub.map(v=>`<tr><td class="lnk"><button type="button" class="vjump" data-vjump="${esc(v.id)}">${esc(v.lt)}</button><i>${esc(v.arti)}</i></td>${[0,1,2,3,4,5,6].map(i=>`<td class="ar" lang="ar">${esc((v.ish&&v.ish[i])||'—')}</td>`).join('')}</tr>`).join('')+`</table></div>`;
+    });
+    idxBox.innerHTML=ih||'<p>Tidak ada fi\'il yang cocok dengan pencarian ini.</p>';
+    cardBox.innerHTML=fil.map(v=>renderVerbCard(v.id,null,true)).join('');
+    idxBox.querySelectorAll('[data-vjump]').forEach(b=>b.addEventListener('click',()=>{
+      const t=$('v-'+b.dataset.vjump);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+    syncHafalanUI();
+  }
+  view.querySelectorAll('[data-tgrp]').forEach(b=>b.addEventListener('click',()=>{
+    curGrp=b.dataset.tgrp;
+    view.querySelectorAll('[data-tgrp]').forEach(x=>x.classList.toggle('on',x===b));
+    draw();
+  }));
+  const inp=$('tsfSearch');if(inp)inp.addEventListener('input',()=>{curQ=inp.value;draw();});
+  draw();
+}
+function renderLampiranKamus(L){
+  const KF=BUKU&&BUKU.kamusFiil;
+  const grps=(KF&&KF.groups)||[];
+  const items=(KF&&KF.items)||[];
+  const gbtns=`<button type="button" class="fbtn on" data-kgrp="all">Semua (${items.length})</button>`+grps.map(g=>{
+    const n=items.filter(it=>it[0]===g.id).length;
+    return `<button type="button" class="fbtn" data-kgrp="${esc(g.id)}">${esc(g.label)} (${n})</button>`;
+  }).join('');
+  const babs=[['all','Semua Bab'],['1','Bab 1 (فَعَلَ–يَفْعُلُ)'],['2','Bab 2 (فَعَلَ–يَفْعِلُ)'],['3','Bab 3 (فَعَلَ–يَفْعَلُ)'],['4','Bab 4 (فَعِلَ–يَفْعَلُ)'],['5','Bab 5 (فَعُلَ–يَفْعُلُ)'],['6','Bab 6 (فَعِلَ–يَفْعِلُ)'],['R',"Ruba'i"]];
+  const bbtns=babs.map((b,i)=>`<button type="button" class="fbtn${i===0?' on':''}" data-kbab="${b[0]}">${esc(b[1])}</button>`).join('');
+  return `<article class="page"><p class="eyebrow">Lampiran</p>${L.ar?`<p class="babttl" lang="ar">${esc(L.ar)}</p>`:''}<h1 class="ttl">${esc(L.title)}</h1>`+
+    (L.intro?pr('p-ex','Pengantar Kamus Fi\'il Mujarrad',L.intro):'')+
+    `<section class="part p-ex"><h2 class="part-h">Tabel Fi'il Mujarrad Menurut Jenis Bina'</h2>`+
+    hfBarHtml('Mode Hafalan menyembunyikan Mudhari\', Mashdar, dan Arti untuk latihan tebak bab & hafalan.')+
+    `<div class="lamp-ctrl"><div class="lamp-row"><span class="lamp-lbl">Jenis Bina'</span>${gbtns}</div><div class="lamp-row"><span class="lamp-lbl">Bab</span>${bbtns}</div><div class="lamp-row"><input type="search" class="lamp-search" id="kfSearch" placeholder="Cari fi'il (Arab tanpa harakat) atau arti Indonesia..."></div></div>`+
+    `<p class="lamp-stat" id="kfStat"></p><div id="kfBody"></div></section></article>`;
+}
+function bindLampiranKamus(){
+  const KF=BUKU&&BUKU.kamusFiil;if(!KF)return;
+  let curGrp='all',curBab='all',curQ='';
+  const grps=KF.groups||[],items=KF.items||[];
+  const box=$('kfBody'),stat=$('kfStat');
+  const babLbl=b=>b==='R'?"Ruba'i":('Bab '+b);
+  function draw(){
+    const q=NORM(curQ.trim());
+    const fil=items.filter(it=>{
+      if(curGrp!=='all'&&it[0]!==curGrp)return false;
+      if(curBab!=='all'&&String(it[2])!==curBab)return false;
+      if(!q)return true;
+      return NORM([it[1],it[3],it[4],it[5],it[6]].join(' ')).includes(q);
+    });
+    stat.textContent=`Menampilkan ${fil.length} dari ${items.length} fi'il mujarrad.`;
+    let out='';
+    grps.forEach(g=>{
+      const sub=fil.filter(it=>it[0]===g.id);if(!sub.length)return;
+      out+=`<h4 class="kamus-grp-h"><span>${esc(g.label)} (${sub.length} fi'il)</span><span class="ar" lang="ar">${esc(g.ar||'')}</span></h4>`+
+        (g.ket?`<p>${esc(g.ket)}</p>`:'')+
+        `<div class="tbl"><table class="kamus-t"><tr><th>Madhi</th><th>Mudhari'</th><th>Mashdar</th><th>Bina' &amp; Bab</th><th>Arti Indonesia</th></tr>`+
+        sub.map(it=>`<tr><td class="ar-c" lang="ar">${esc(it[3])}</td><td class="ar-c" lang="ar"><span class="hf-hide">${esc(it[4])}</span></td><td class="ar-c" lang="ar"><span class="hf-hide">${esc(it[5])}</span></td><td><span class="bina-badge">${esc(it[1])}</span> <span class="bab-badge">${esc(babLbl(it[2]))}</span></td><td><span class="hf-hide">${esc(it[6])}</span></td></tr>`).join('')+`</table></div>`;
+    });
+    box.innerHTML=out||'<p>Tidak ada fi\'il yang cocok dengan saringan atau pencarian ini.</p>';
+    syncHafalanUI();
+  }
+  view.querySelectorAll('[data-kgrp]').forEach(b=>b.addEventListener('click',()=>{
+    curGrp=b.dataset.kgrp;
+    view.querySelectorAll('[data-kgrp]').forEach(x=>x.classList.toggle('on',x===b));
+    draw();
+  }));
+  view.querySelectorAll('[data-kbab]').forEach(b=>b.addEventListener('click',()=>{
+    curBab=b.dataset.kbab;
+    view.querySelectorAll('[data-kbab]').forEach(x=>x.classList.toggle('on',x===b));
+    draw();
+  }));
+  const inp=$('kfSearch');if(inp)inp.addEventListener('input',()=>{curQ=inp.value;draw();});
+  draw();
+}
+
 function render(i,push){
   cur=Math.max(0,Math.min(UNITS.length-1,i));
   const x=UNITS[cur],k=KITAB[x.k];let h='',crumb='';curFnMap={};
@@ -287,6 +488,12 @@ function render(i,push){
     const gt=LB.glosarium||'Glosarium Istilah';
     h=`<article class="page"><p class="eyebrow">Lampiran</p>${BUKU.glosariumAr?`<p class="babttl" lang="ar">${esc(BUKU.glosariumAr)}</p>`:''}<h1 class="ttl">${esc(gt)}</h1>`+pr('p-ex',gt,BUKU.glosarium)+`</article>`;
     crumb=`<b>${esc(gt)}</b>`;
+  }else if(x.t==='l'){
+    const L=LAMP[x.li];
+    if(L.type==='tashrif')h=renderLampiranTashrif(L);
+    else if(L.type==='kamus-fiil')h=renderLampiranKamus(L);
+    else h=`<article class="page"><p class="eyebrow">Lampiran</p>${L.ar?`<p class="babttl" lang="ar">${esc(L.ar)}</p>`:''}<h1 class="ttl">${esc(L.title)}</h1>`+pr('p-ex',L.title,L.html||'')+`</article>`;
+    crumb=`<b>${esc(L.title)}</b>`;
   }else if(x.t==='k'){
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id):esc(META.brandLat||'')}</p>${k.ar?`<p class="babttl" lang="ar">${esc(k.ar)}</p>`:''}<h1 class="ttl">${esc(k.id)}</h1>`+
       (k.intro?pr('p-ex','Pengantar Bab',k.intro):`<div class="pending">${clock}<div><b>Pengantar bab menyusul.</b></div></div>`)+
@@ -333,6 +540,8 @@ function render(i,push){
     crumb=`<b>${esc(k.id)}</b> · ${esc(unitName(x))}`;
   }
   view.innerHTML=h;$('crumb').innerHTML=crumb;syncMttrHead();
+  if(x.t==='l'){const L=LAMP[x.li];if(L.type==='tashrif')bindLampiranTashrif();else if(L.type==='kamus-fiil')bindLampiranKamus();}
+  else hydrateTashrif();
   view.querySelectorAll('a[data-key]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(KEYIDX[a.dataset.key]);}));
   view.querySelectorAll('sup.fn').forEach(s=>{
     const num=s.textContent.trim();
@@ -346,7 +555,7 @@ function render(i,push){
   $('prevBtn').disabled=!pv;$('nextBtn').disabled=!nx;$('prevT').textContent=unitName(pv);$('nextT').textContent=unitName(nx);
   $('pos').textContent=(cur+1)+' / '+UNITS.length;$('bar').style.width=((cur+1)/UNITS.length*100)+'%';
   toc.querySelectorAll('.cur').forEach(a=>a.classList.remove('cur'));
-  if(x.t!=='b'&&x.t!=='g')openKit(x.k);
+  if(x.t!=='b'&&x.t!=='g'&&x.t!=='l')openKit(x.k);
   if(x.t==='u'){const u=k.u[x.u];const g=$('kg'+x.k+'-'+(u.hp==null?'x':u.hp));if(g)g.classList.add('open');}
   const link=toc.querySelector(`a[data-key="${x.key}"][data-own]`)||toc.querySelector(`a[data-key="${x.key}"]`);
   if(link){link.classList.add('cur');const rr=link.getBoundingClientRect(),tr=toc.getBoundingClientRect();if(rr.top<tr.top+40||rr.bottom>tr.bottom-20)toc.scrollTop+=rr.top-tr.top-tr.height/3;}
@@ -363,12 +572,18 @@ function closeNav(){document.body.classList.remove('nav-open');}
 $('menuBtn').onclick=openNav;$('closeNav').onclick=closeNav;$('scrim').onclick=closeNav;
 
 // ---------- pencarian ----------
-const NORM=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[’‘`]/g,"'");
 const IDX=[];
 UNITS.forEach((x,i)=>{
   const k=KITAB[x.k];
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
   else if(x.t==='g')IDX.push([i,strip(BUKU.glosarium)]);
+  else if(x.t==='l'){
+    const L=LAMP[x.li];
+    let t=L.title+' '+strip(L.intro||L.html||'');
+    if(L.type==='tashrif'&&TDB&&TDB.verbs)t+=' '+TDB.verbs.map(v=>[v.ar,v.lt,v.arti,v.wz,...(v.ish||[])].join(' ')).join(' ');
+    if(L.type==='kamus-fiil'&&BUKU.kamusFiil&&BUKU.kamusFiil.items)t+=' '+BUKU.kamusFiil.items.map(it=>it.slice(1).join(' ')).join(' ');
+    IDX.push([i,t]);
+  }
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
   else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['pr','bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt','aj'].map(f=>strip(u[f]))].join(' ')]);}
 });
@@ -398,7 +613,7 @@ hitsEl.addEventListener('click',e=>{const a=e.target.closest('a[data-key]');if(a
 // ---------- keyboard & geser ----------
 document.addEventListener('keydown',e=>{if((fnDlg&&fnDlg.open)||(tkDlg&&tkDlg.open)||(vzDlg&&vzDlg.open)||/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')closeNav();});
 let sx=0,sy=0,st=0,ok=false;
-document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||e.target.closest('.tbl,.nav,input,.viz-x,.vzwrap')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
+document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||e.target.closest('.tbl,.nav,input,.viz-x,.vzwrap,.tashrif-t,.lug')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
 document.addEventListener('touchend',e=>{if(!ok)return;ok=false;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy,dt=Date.now()-st;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*2&&dt<600){go(dx<0?cur+1:cur-1);}},{passive:true});
 
 // ---------- kembali ke Maktabah ----------

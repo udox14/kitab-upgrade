@@ -1,0 +1,60 @@
+{
+  "slug": "tashrif-al-izzi",
+  "disiplin": "sharaf",
+  "defaultJn": "kaidah",
+  "maxArChunk": 450,
+  "outFile": "Tashrif al-Izzi.html",
+  "brandAr": "التَّصْرِيفُ العِزِّيُّ",
+  "brandLat": "At-Tashrif al-'Izzi",
+  "brandSub": "Imam 'Izzuddin az-Zanjani · Matan, syarah klasik, panduan mengajar, 58 kartu tashrif, mode hafalan, dan kamus fi'il mujarrad",
+  "desc": "Matan At-Tashrif al-'Izzi karya al-Imam 'Izzuddin 'Abdul Wahhab bin Ibrahim az-Zanjani (w. 655 H) edisi lengkap syarah dan panduan mengajar: matan dan terjemah selang-seling 1-ke-1 berharakat penuh, kosakata bertashrif, ringkasan dan rumus kaidah inti, penjelasan mendalam merujuk Syarh at-Taftazani dan Syarh al-Kailani bervisual kreatif, peta wazan dan kaidah, bedah langkah i'lal, kartu tashrif ishtilahy-lughowy 14 dhamir bermode hafalan, syawahid Al-Qur'an, langkah mengajar di kelas, miskonsepsi santri, latihan interaktif, catatan tahqiq Bashrah-Kufah, Lampiran 58 Fi'il lengkap, serta Kamus Fi'il Mujarrad Bahasa Arab menurut jenis bina'nya.",
+  "searchPh": "Cari kata Arab (tanpa harakat), wazan, istilah sharaf, arti fi'il, atau tokoh...",
+  "storageKey": "tashrif-al-izzi",
+  "tashrifMode": true,
+  "krBottom": true,
+  "mfBeforeRk": true,
+  "foot": "Matan At-Tashrif al-'Izzi karya al-Imam 'Izzuddin 'Abdul Wahhab bin Ibrahim az-Zanjani (w. 655 H), disusun dengan syarah dan panduan mengajar merujuk Syarh at-Taftazani (Sa'duddin at-Taftazani), Syarh al-Kailani ('Ali bin Hisyam al-Kailani), Syadza al-'Arf fi Fann ash-Sharf (Syekh Ahmad al-Hamalawi), Lamiyyat al-Af'al (Ibnu Malik), serta al-Amtsilah at-Tashrifiyyah (KH. Ma'shum bin 'Ali). Teks ayat memakai rasm Utsmani beserta terjemahnya. Dilengkapi Mode Hafalan interaktif, 58 kartu tashrif lengkap, dan Kamus Fi'il Mujarrad Bahasa Arab menurut jenis bina'nya. Buku digital ini adalah alat bantu belajar dan mengajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#7A3E20",
+      "--accent-soft": "#F4EAE4",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59",
+      "--plum": "#5B4A8B",
+      "--plum-bg": "#ECE8F6"
+    },
+    "dark": {
+      "--accent": "#DFA080",
+      "--accent-soft": "#362218",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE",
+      "--plum": "#C3B5F0",
+      "--plum-bg": "#242038"
+    }
+  },
+  "labels": {
+    "mt": "Matan At-Tashrif al-'Izzi",
+    "mttr": "Matan dan Terjemah",
+    "rk": "Ringkasan dan Rumus Kaidah",
+    "tkr": "Takhrij Riwayat",
+    "mf": "Kosakata dan Istilah Sharaf",
+    "ex": "Penjelasan dan Syarah",
+    "pp": "Peta Wazan dan Kaidah",
+    "ah": "Bedah Tashrif, I'lal, dan Syawahid Al-Qur'an",
+    "is": "Panduan Mengajar dan Penerapan di Kelas",
+    "nt": "Miskonsepsi dan Kesalahan Umum Santri",
+    "lt": "Latihan Tashrif dan Uji Paham",
+    "kr": "Catatan Tahqiq, Khilaf Ulama, dan Rujukan",
+    "babKartu": "Identitas dan Ringkasan Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Madrasah Sharaf"
+  },
+  "jnLabels": {
+    "kaidah": "Kaidah Sharaf",
+    "adab": "Muqaddimah & Adab",
+    "bayan": "Pengantar & Pembagian",
+    "dalil": "Syawahid & Kaidah"
+  }
+}
