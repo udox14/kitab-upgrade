@@ -129,12 +129,23 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
 .nb ul,.nb ol{margin:0;padding-left:1.25em}
 .nb li{margin:.35em 0}
 .nb p{margin:0 0 .6em}.nb p:last-child{margin:0}
-.kr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+/* miskonsepsi: pita "Keliru" ringkas di atas, pelurusan lebar penuh di bawahnya (tanpa kotak kosong) */
+.kr{display:flex;flex-direction:column;margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
 .kr:first-of-type{margin-top:0}
-.kr>div,.kr>p{border-radius:8px;padding:10px 12px;min-width:0}
+.kr>div,.kr>p{min-width:0;margin:0}
+.kr>.k-x{background:var(--bad-soft);border-left:4px solid var(--bad);padding:11px 16px 12px}
+.kr>.k-b{background:color-mix(in srgb,var(--good-soft) 38%,var(--surface));border-left:4px solid var(--good);border-top:1px solid var(--line);padding:13px 18px 15px}
 .k-x{background:var(--bad-soft)} .k-b{background:var(--good-soft)}
-.kr p{margin:0;font-size:.95em;line-height:1.55}
+.kr p{margin:0 0 .7em;font-size:.97em;line-height:1.72}
+.kr p:last-child{margin-bottom:0}
+.kr>.k-x p{font-size:.96em;line-height:1.6;color:var(--ink)}
+.kr>.k-x p strong{font-weight:600}
+.kr ul,.kr ol{margin:.4em 0 .7em;padding-left:1.3em}.kr ul:last-child,.kr ol:last-child{margin-bottom:0}
+.kr .ayb{margin:.5em 0 .3em}
 .tag{display:inline-block;font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:3px}
+.kr .tag{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.kr .tag::before{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;font-size:10px;letter-spacing:0;color:var(--surface)}
+.k-x .tag::before{content:"✕";background:var(--bad)} .k-b .tag::before{content:"✓";background:var(--good)}
 .k-x .tag{color:var(--bad)} .k-b .tag{color:var(--good)}
 .hide-ar .p-ar,.hide-tr .p-tr,.hide-mf .p-mf,.hide-ex .p-ex,.hide-nt .p-nt{display:none}
 .allhidden{padding:28px;border:1px dashed var(--line);border-radius:12px;color:var(--ink-3);font-family:var(--f-ui);text-align:center;display:none}
