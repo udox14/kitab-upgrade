@@ -1,0 +1,1165 @@
+{
+  "00-001": {
+    "title": "Mukadimah, Tujuan Kitab, dan Makna Wajib",
+    "isad_pg": "Juz 1, hlm. 4–14",
+    "isad_start": 6919,
+    "isad_end": 35040,
+    "isad_len": 28121,
+    "awal_refs": [
+      [
+        "f-4",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "01-001": {
+    "title": "Kewajiban Setiap Mukallaf Masuk dan Teguh dalam Islam",
+    "isad_pg": "Juz 1, hlm. 15–16",
+    "isad_start": 35040,
+    "isad_end": 37076,
+    "isad_len": 2036,
+    "awal_refs": [
+      [
+        "f-1-5",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "01-002": {
+    "title": "Dua Kalimat Syahadat dan Kewajiban Mengucapkannya",
+    "isad_pg": "Juz 1, hlm. 16–18",
+    "isad_start": 37076,
+    "isad_end": 39876,
+    "isad_len": 2800,
+    "awal_refs": [
+      [
+        "f-2-5",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "01-003": {
+    "title": "Makna Syahadat Tauhid, Sifat Kesempurnaan, dan Kesucian Allah",
+    "isad_pg": "Juz 1, hlm. 18–22",
+    "isad_start": 39876,
+    "isad_end": 54894,
+    "isad_len": 15018,
+    "awal_refs": [
+      [
+        "f-2-5",
+        1,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": [
+      "f-4-5",
+      "f-5-5",
+      "f-6-5"
+    ]
+  },
+  "01-004": {
+    "title": "Makna Syahadat Rasul dan Mengenal Para Nabi",
+    "isad_pg": "Juz 1, hlm. 22–28",
+    "isad_start": 54894,
+    "isad_end": 71556,
+    "isad_len": 16662,
+    "awal_refs": [
+      [
+        "f-2-5",
+        2,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": [
+      "f-7-5"
+    ]
+  },
+  "01-005": {
+    "title": "Perkara Sam'iyyat yang Wajib Diimani",
+    "isad_pg": "Juz 1, hlm. 28–48",
+    "isad_start": 71556,
+    "isad_end": 125719,
+    "isad_len": 54163,
+    "awal_refs": [
+      [
+        "f-3-5",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-001": {
+    "title": "Kewajiban Menjaga Islam dan Tiga Pintu Riddah",
+    "isad_pg": "Juz 1, hlm. 49–50",
+    "isad_start": 125719,
+    "isad_end": 129568,
+    "isad_len": 3849,
+    "awal_refs": [
+      [
+        "f-1-6",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-002": {
+    "title": "Riddah Keyakinan I: Keraguan, Penyangkalan Sifat, dan Menghalalkan yang Haram",
+    "isad_pg": "Juz 1, hlm. 50–52",
+    "isad_start": 129568,
+    "isad_end": 135004,
+    "isad_len": 5436,
+    "awal_refs": [
+      [
+        "f-1-6",
+        1,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-003": {
+    "title": "Riddah Keyakinan II: Mengingkari Wajib, Al-Qur'an, Sahabat, dan Khatamun Nubuwwah",
+    "isad_pg": "Juz 1, hlm. 52–54",
+    "isad_start": 135004,
+    "isad_end": 143649,
+    "isad_len": 8645,
+    "awal_refs": [
+      [
+        "f-1-6",
+        1,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-004": {
+    "title": "Riddah Perbuatan: Sujud kepada Berhala dan Perbuatan Kufur",
+    "isad_pg": "Juz 1, hlm. 54–55",
+    "isad_start": 143649,
+    "isad_end": 146190,
+    "isad_len": 2541,
+    "awal_refs": [
+      [
+        "f-1-6",
+        2,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-005": {
+    "title": "Riddah Ucapan I: Menuduh Kafir, Menghina Agama, dan Mengingkari Perintah Allah",
+    "isad_pg": "Juz 1, hlm. 55–57",
+    "isad_start": 146190,
+    "isad_end": 150080,
+    "isad_len": 3890,
+    "awal_refs": [
+      [
+        "f-1-6",
+        3,
+        0.34
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-006": {
+    "title": "Riddah Ucapan II: Mengolok Sunah, Mencela Ulama, dan Mengingkari Hukum Syariat",
+    "isad_pg": "Juz 1, hlm. 57–59",
+    "isad_start": 150080,
+    "isad_end": 153217,
+    "isad_len": 3137,
+    "awal_refs": [
+      [
+        "f-1-6",
+        3,
+        0.33
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-007": {
+    "title": "Riddah Ucapan III: Ketentuan Niat, Peringatan Para Ulama, dan Kehati-hatian",
+    "isad_pg": "Juz 1, hlm. 59–61",
+    "isad_start": 153217,
+    "isad_end": 159148,
+    "isad_len": 5931,
+    "awal_refs": [
+      [
+        "f-1-6",
+        3,
+        0.33
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-008": {
+    "title": "Kaidah Induk Mengenal Ucapan Kufur dan Rambu Takfir",
+    "isad_pg": "Juz 1, hlm. 61–62",
+    "isad_start": 159148,
+    "isad_end": 163283,
+    "isad_len": 4135,
+    "awal_refs": [
+      [
+        "f-1-6",
+        4,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-009": {
+    "title": "Kewajiban Kembali ke Islam dan Hukum Orang Murtad",
+    "isad_pg": "Juz 1, hlm. 62–64",
+    "isad_start": 163283,
+    "isad_end": 168812,
+    "isad_len": 5529,
+    "awal_refs": [
+      [
+        "f-2-6",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "02-010": {
+    "title": "Kewajiban Mukallaf Menjalankan Fardhu, Meninggalkan Haram, dan Amar Ma'ruf",
+    "isad_pg": "Juz 1, hlm. 64–68",
+    "isad_start": 168812,
+    "isad_end": 182010,
+    "isad_len": 13198,
+    "awal_refs": [
+      [
+        "f-3-6",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-001": {
+    "title": "Waktu-Waktu Shalat Fardhu yang Lima",
+    "isad_pg": "Juz 1, hlm. 69–72",
+    "isad_start": 182010,
+    "isad_end": 190505,
+    "isad_len": 8495,
+    "awal_refs": [
+      [
+        "f-1-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-002": {
+    "title": "Kewajiban Wali Mendidik Anak Shalat dan Wewenang Penguasa",
+    "isad_pg": "Juz 1, hlm. 72–74",
+    "isad_start": 190505,
+    "isad_end": 193655,
+    "isad_len": 3150,
+    "awal_refs": [
+      [
+        "f-2-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-003": {
+    "title": "Fardhu-Fardhu Wudhu yang Enam",
+    "isad_pg": "Juz 1, hlm. 74–76",
+    "isad_start": 193655,
+    "isad_end": 201689,
+    "isad_len": 8034,
+    "awal_refs": [
+      [
+        "f-3-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-004": {
+    "title": "Pembatal-Pembatal Wudhu",
+    "isad_pg": "Juz 1, hlm. 77",
+    "isad_start": 201689,
+    "isad_end": 203536,
+    "isad_len": 1847,
+    "awal_refs": [
+      [
+        "f-4-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-005": {
+    "title": "Istinja dengan Air dan Batu serta Syaratnya",
+    "isad_pg": "Juz 1, hlm. 77–78",
+    "isad_start": 203536,
+    "isad_end": 206829,
+    "isad_len": 3293,
+    "awal_refs": [
+      [
+        "f-5-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-006": {
+    "title": "Sebab-Sebab dan Fardhu Mandi Besar",
+    "isad_pg": "Juz 1, hlm. 78–80",
+    "isad_start": 206829,
+    "isad_end": 210496,
+    "isad_len": 3667,
+    "awal_refs": [
+      [
+        "f-6-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-007": {
+    "title": "Syarat-Syarat Bersuci dan Rukun Tayamum",
+    "isad_pg": "Juz 1, hlm. 81–82",
+    "isad_start": 210496,
+    "isad_end": 215479,
+    "isad_len": 4983,
+    "awal_refs": [
+      [
+        "f-7-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-008": {
+    "title": "Larangan bagi Orang Berhadas Kecil, Junub, dan Haid",
+    "isad_pg": "Juz 1, hlm. 82–83",
+    "isad_start": 215479,
+    "isad_end": 217865,
+    "isad_len": 2386,
+    "awal_refs": [
+      [
+        "f-8-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-009": {
+    "title": "Najis dan Cara Menghilangkannya",
+    "isad_pg": "Juz 1, hlm. 83–84",
+    "isad_start": 217865,
+    "isad_end": 221656,
+    "isad_len": 3791,
+    "awal_refs": [
+      [
+        "f-9-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-010": {
+    "title": "Syarat-Syarat Sah Shalat Lainnya",
+    "isad_pg": "Juz 1, hlm. 84–85",
+    "isad_start": 221656,
+    "isad_end": 223983,
+    "isad_len": 2327,
+    "awal_refs": [
+      [
+        "f-10-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-011": {
+    "title": "Pembatal-Pembatal Shalat",
+    "isad_pg": "Juz 1, hlm. 85–86",
+    "isad_start": 223983,
+    "isad_end": 226592,
+    "isad_len": 2609,
+    "awal_refs": [
+      [
+        "f-11-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-012": {
+    "title": "Syarat-Syarat Diterimanya Shalat di Sisi Allah",
+    "isad_pg": "Juz 1, hlm. 86–88",
+    "isad_start": 226592,
+    "isad_end": 235011,
+    "isad_len": 8419,
+    "awal_refs": [
+      [
+        "f-12-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-013": {
+    "title": "Rukun-Rukun Shalat I: Niat hingga Sujud dengan Thuma'ninah",
+    "isad_pg": "Juz 1, hlm. 89–94",
+    "isad_start": 235011,
+    "isad_end": 245838,
+    "isad_len": 10827,
+    "awal_refs": [
+      [
+        "f-13-7",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-014": {
+    "title": "Rukun-Rukun Shalat II: Duduk di Antara Dua Sujud hingga Tertib",
+    "isad_pg": "Juz 1, hlm. 94–97",
+    "isad_start": 245838,
+    "isad_end": 259358,
+    "isad_len": 13520,
+    "awal_refs": [
+      [
+        "f-13-7",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-015": {
+    "title": "Shalat Berjamaah dan Shalat Jumat",
+    "isad_pg": "Juz 1, hlm. 98–101",
+    "isad_start": 259358,
+    "isad_end": 267160,
+    "isad_len": 7802,
+    "awal_refs": [
+      [
+        "f-14-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-016": {
+    "title": "Syarat-Syarat Bermakmum dalam Shalat Berjamaah",
+    "isad_pg": "Juz 1, hlm. 101–104",
+    "isad_start": 267160,
+    "isad_end": 279029,
+    "isad_len": 11869,
+    "awal_refs": [
+      [
+        "f-15-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "03-017": {
+    "title": "Pengurusan Jenazah: Memandikan, Mengafani, Menyalati, dan Menguburkan",
+    "isad_pg": "Juz 1, hlm. 104–107",
+    "isad_start": 279029,
+    "isad_end": 286643,
+    "isad_len": 7614,
+    "awal_refs": [
+      [
+        "f-16-7",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-001": {
+    "title": "Harta yang Wajib Dizakati dan Syarat Umumnya",
+    "isad_pg": "Juz 1, hlm. 107–108",
+    "isad_start": 286643,
+    "isad_end": 287805,
+    "isad_len": 1162,
+    "awal_refs": [
+      [
+        "f-1-8",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-002": {
+    "title": "Zakat Hewan Ternak: Unta, Sapi, dan Kambing",
+    "isad_pg": "Juz 1, hlm. 108–109",
+    "isad_start": 287805,
+    "isad_end": 290014,
+    "isad_len": 2209,
+    "awal_refs": [
+      [
+        "f-2-8",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-003": {
+    "title": "Zakat Tanaman, Buah-Buahan, dan Kadarnya",
+    "isad_pg": "Juz 1, hlm. 109–110",
+    "isad_start": 290014,
+    "isad_end": 291786,
+    "isad_len": 1772,
+    "awal_refs": [
+      [
+        "f-3-8",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-004": {
+    "title": "Zakat Emas, Perak, Tambang, Rikaz, Dagang, dan Khulthah",
+    "isad_pg": "Juz 1, hlm. 110–111",
+    "isad_start": 291786,
+    "isad_end": 295235,
+    "isad_len": 3449,
+    "awal_refs": [
+      [
+        "f-3-8",
+        1,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-005": {
+    "title": "Zakat Fitrah: Waktu Wajib, Syarat, dan Kadarnya",
+    "isad_pg": "Juz 1, hlm. 111–112",
+    "isad_start": 295235,
+    "isad_end": 297966,
+    "isad_len": 2731,
+    "awal_refs": [
+      [
+        "f-4-8",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "04-006": {
+    "title": "Delapan Golongan Penerima Zakat dan Larangan Penyalurannya",
+    "isad_pg": "Juz 1, hlm. 112–113",
+    "isad_start": 297966,
+    "isad_end": 304708,
+    "isad_len": 6742,
+    "awal_refs": [
+      [
+        "f-5-8",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "05-001": {
+    "title": "Kewajiban Puasa Ramadhan dan Orang yang Boleh Berbuka",
+    "isad_pg": "Juz 1, hlm. 114–115",
+    "isad_start": 304708,
+    "isad_end": 306604,
+    "isad_len": 1896,
+    "awal_refs": [
+      [
+        "f-1-9",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "05-002": {
+    "title": "Rukun, Syarat Sah, dan Pembatal-Pembatal Puasa",
+    "isad_pg": "Juz 1, hlm. 115–116",
+    "isad_start": 306604,
+    "isad_end": 309871,
+    "isad_len": 3267,
+    "awal_refs": [
+      [
+        "f-2-9",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "05-003": {
+    "title": "Hari-Hari yang Haram dan Tidak Sah Berpuasa",
+    "isad_pg": "Juz 1, hlm. 116",
+    "isad_start": 309871,
+    "isad_end": 310883,
+    "isad_len": 1012,
+    "awal_refs": [
+      [
+        "f-3-9",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "05-004": {
+    "title": "Kafarah Merusak Puasa Ramadhan dengan Jimak",
+    "isad_pg": "Juz 1, hlm. 116–117",
+    "isad_start": 310883,
+    "isad_end": 314536,
+    "isad_len": 3653,
+    "awal_refs": [
+      [
+        "f-4-9",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-001": {
+    "title": "Syarat Wajib Haji dan Umrah serta Hakikat Istitha'ah",
+    "isad_pg": "Juz 1, hlm. 117–119",
+    "isad_start": 314536,
+    "isad_end": 318121,
+    "isad_len": 3585,
+    "awal_refs": [
+      [
+        "f-1-10",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-002": {
+    "title": "Rukun-Rukun Haji dan Umrah",
+    "isad_pg": "Juz 1, hlm. 119–120",
+    "isad_start": 318121,
+    "isad_end": 324513,
+    "isad_len": 6392,
+    "awal_refs": [
+      [
+        "f-1-10",
+        1,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-003": {
+    "title": "Larangan-Larangan bagi Orang yang Berihram",
+    "isad_pg": "Juz 1, hlm. 120–122",
+    "isad_start": 324513,
+    "isad_end": 329046,
+    "isad_len": 4533,
+    "awal_refs": [
+      [
+        "f-2-10",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-004": {
+    "title": "Konsekuensi Melanggar Larangan Ihram dan Fidyah",
+    "isad_pg": "Juz 1, hlm. 122–123",
+    "isad_start": 329046,
+    "isad_end": 330044,
+    "isad_len": 998,
+    "awal_refs": [
+      [
+        "f-3-10",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-005": {
+    "title": "Wajib-Wajib Haji dan Umrah",
+    "isad_pg": "Juz 1, hlm. 123–124",
+    "isad_start": 330044,
+    "isad_end": 332923,
+    "isad_len": 2879,
+    "awal_refs": [
+      [
+        "f-4-10",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "06-006": {
+    "title": "Hukum Berburu dan Memotong Tumbuhan di Tanah Haram",
+    "isad_pg": "Juz 1, hlm. 124–125",
+    "isad_start": 332923,
+    "isad_end": 337355,
+    "isad_len": 4432,
+    "awal_refs": [
+      [
+        "f-5-10",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-001": {
+    "title": "Kewajiban Mempelajari Hukum Muamalah dan Pernikahan Sebelum Bertransaksi",
+    "isad_pg": "Juz 1, hlm. 126–132",
+    "isad_start": 337355,
+    "isad_end": 354319,
+    "isad_len": 16964,
+    "awal_refs": [
+      [
+        "f-1-11",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-002": {
+    "title": "Haramnya Riba dan Kaidah Pertukaran Barang Ribawi",
+    "isad_pg": "Juz 1, hlm. 132–135",
+    "isad_start": 354319,
+    "isad_end": 361783,
+    "isad_len": 7464,
+    "awal_refs": [
+      [
+        "f-2-11",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-003": {
+    "title": "Larangan dalam Jual Beli: Barang Belum Diterima, Najis, dan Menyembunyikan Cacat",
+    "isad_pg": "Juz 1, hlm. 135–139",
+    "isad_start": 361783,
+    "isad_end": 374705,
+    "isad_len": 12922,
+    "awal_refs": [
+      [
+        "f-2-11",
+        1,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-004": {
+    "title": "Kejahatan Pasar: Merusak Transaksi, Ihtikar, Najsy, dan Curang Takaran",
+    "isad_pg": "Juz 1, hlm. 139–142",
+    "isad_start": 374705,
+    "isad_end": 382778,
+    "isad_len": 8073,
+    "awal_refs": [
+      [
+        "f-2-11",
+        2,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-005": {
+    "title": "Rabthah, Ijon, dan Larangan Memanfaatkan Kesempitan Orang",
+    "isad_pg": "Juz 1, hlm. 142–144",
+    "isad_start": 382778,
+    "isad_end": 387605,
+    "isad_len": 4827,
+    "awal_refs": [
+      [
+        "f-2-11",
+        3,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-006": {
+    "title": "Kewajiban Mencari Ilmu Halal-Haram kepada Ulama yang Wara'",
+    "isad_pg": "Juz 1, hlm. 144–145",
+    "isad_start": 387605,
+    "isad_end": 390398,
+    "isad_len": 2793,
+    "awal_refs": [
+      [
+        "f-2-11",
+        4,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "07-007": {
+    "title": "Nafkah yang Wajib kepada Keluarga, Orang Tua, dan Tanggungan",
+    "isad_pg": "Juz 1, hlm. 145–148",
+    "isad_start": 390398,
+    "isad_end": 406963,
+    "isad_len": 16565,
+    "awal_refs": [
+      [
+        "f-3-11",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "08-001": {
+    "title": "Kewajiban-Kewajiban Hati I: Iman, Ikhlas, Tawakal, Rida, dan Syukur",
+    "isad_pg": "Juz 2, hlm. 2–13",
+    "isad_start": 406963,
+    "isad_end": 438264,
+    "isad_len": 31301,
+    "awal_refs": [
+      [
+        "f-1-12",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "08-002": {
+    "title": "Kewajiban-Kewajiban Hati II: Sabar, Tsiqah, Muhasabah, dan Cinta Allah serta Rasul",
+    "isad_pg": "Juz 2, hlm. 14–25",
+    "isad_start": 438264,
+    "isad_end": 466822,
+    "isad_len": 28558,
+    "awal_refs": [
+      [
+        "f-1-12",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "08-003": {
+    "title": "Nasihat Berharga Imam 'Abdullah bin 'Alawi al-Haddad tentang Sifat Mukmin",
+    "isad_pg": "Juz 2, hlm. 25–32",
+    "isad_start": 466822,
+    "isad_end": 485111,
+    "isad_len": 18289,
+    "awal_refs": [
+      [
+        "f-2-12",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-001": {
+    "title": "Maksiat-Maksiat Hati I: Riya, Ujub, Syak, Putus Asa, Takabur, dan Hasad",
+    "isad_pg": "Juz 2, hlm. 32–45",
+    "isad_start": 485111,
+    "isad_end": 525279,
+    "isad_len": 40168,
+    "awal_refs": [
+      [
+        "f-1-13",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-002": {
+    "title": "Maksiat-Maksiat Hati II: Mengungkit Sedekah, Berburuk Sangka, Kikir, dan Meremehkan Syariat",
+    "isad_pg": "Juz 2, hlm. 46–56",
+    "isad_start": 525279,
+    "isad_end": 552026,
+    "isad_len": 26747,
+    "awal_refs": [
+      [
+        "f-1-13",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-003": {
+    "title": "Maksiat-Maksiat Perut: Harta Haram, Khamar, dan Makanan Najis",
+    "isad_pg": "Juz 2, hlm. 56–64",
+    "isad_start": 552026,
+    "isad_end": 573568,
+    "isad_len": 21542,
+    "awal_refs": [
+      [
+        "f-2-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-004": {
+    "title": "Maksiat-Maksiat Mata: Menjaga Pandangan dan Batas Aurat",
+    "isad_pg": "Juz 2, hlm. 65–68",
+    "isad_start": 573568,
+    "isad_end": 587804,
+    "isad_len": 14236,
+    "awal_refs": [
+      [
+        "f-3-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-005": {
+    "title": "Maksiat-Maksiat Lisan I: Ghibah, Namimah, Dusta, Sumpah Palsu, dan Qadzaf",
+    "isad_pg": "Juz 2, hlm. 69–82",
+    "isad_start": 587804,
+    "isad_end": 618968,
+    "isad_len": 31164,
+    "awal_refs": [
+      [
+        "f-4-13",
+        0,
+        0.34
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-006": {
+    "title": "Maksiat-Maksiat Lisan II: Ingkar Janji, Menunda Utang, Talak Bid'i, dan Zhihar",
+    "isad_pg": "Juz 2, hlm. 82–90",
+    "isad_start": 618968,
+    "isad_end": 640827,
+    "isad_len": 21859,
+    "awal_refs": [
+      [
+        "f-4-13",
+        0,
+        0.33
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-007": {
+    "title": "Maksiat-Maksiat Lisan III: Fatwa Tanpa Ilmu, Niyahah, dan Menyembunyikan Ilmu",
+    "isad_pg": "Juz 2, hlm. 90–95",
+    "isad_start": 640827,
+    "isad_end": 656804,
+    "isad_len": 15977,
+    "awal_refs": [
+      [
+        "f-4-13",
+        0,
+        0.33
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-008": {
+    "title": "Maksiat-Maksiat Telinga: Menguping Rahasia dan Mendengar yang Haram",
+    "isad_pg": "Juz 2, hlm. 96",
+    "isad_start": 656804,
+    "isad_end": 658479,
+    "isad_len": 1675,
+    "awal_refs": [
+      [
+        "f-5-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-009": {
+    "title": "Maksiat-Maksiat Tangan I: Curang Takaran, Mencuri, Merampas, dan Membunuh",
+    "isad_pg": "Juz 2, hlm. 96–101",
+    "isad_start": 658479,
+    "isad_end": 666363,
+    "isad_len": 7884,
+    "awal_refs": [
+      [
+        "f-6-13",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-010": {
+    "title": "Maksiat-Maksiat Tangan II: Suap, Judi, Menyentuh Bukan Mahram, dan Menahan Hak",
+    "isad_pg": "Juz 2, hlm. 101–106",
+    "isad_start": 666363,
+    "isad_end": 684971,
+    "isad_len": 18608,
+    "awal_refs": [
+      [
+        "f-6-13",
+        0,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-011": {
+    "title": "Maksiat-Maksiat Kemaluan: Zina, Liwath, dan Menjaga Kehormatan",
+    "isad_pg": "Juz 2, hlm. 106–112",
+    "isad_start": 684971,
+    "isad_end": 700093,
+    "isad_len": 15122,
+    "awal_refs": [
+      [
+        "f-7-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-012": {
+    "title": "Maksiat-Maksiat Kaki: Melangkah ke Kezaliman dan Melanggar Adab Pergaulan",
+    "isad_pg": "Juz 2, hlm. 112–114",
+    "isad_start": 700093,
+    "isad_end": 706827,
+    "isad_len": 6734,
+    "awal_refs": [
+      [
+        "f-8-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-013": {
+    "title": "Maksiat-Maksiat Badan I: Durhaka, Memutus Silaturahim, Tetangga, dan Tasyabbuh",
+    "isad_pg": "Juz 2, hlm. 114–124",
+    "isad_start": 706827,
+    "isad_end": 732429,
+    "isad_len": 25602,
+    "awal_refs": [
+      [
+        "f-9-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-014": {
+    "title": "Maksiat-Maksiat Badan II: Emas-Sutra, Khalwat, Memusuhi Wali, dan Melalaikan Wajib",
+    "isad_pg": "Juz 2, hlm. 124–131",
+    "isad_start": 732429,
+    "isad_end": 751407,
+    "isad_len": 18978,
+    "awal_refs": [
+      [
+        "f-9-13",
+        1,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-015": {
+    "title": "Maksiat-Maksiat Badan III: Mengotori Masjid, Utang Tanpa Niat Bayar, dan Memonopoli Fasilitas Umum",
+    "isad_pg": "Juz 2, hlm. 131–135",
+    "isad_start": 751407,
+    "isad_end": 760962,
+    "isad_len": 9555,
+    "awal_refs": [
+      [
+        "f-9-13",
+        2,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-016": {
+    "title": "Maksiat-Maksiat Badan IV: Sihir, Memberontak, Menampung Kezaliman, dan Merampas Hak Orang",
+    "isad_pg": "Juz 2, hlm. 135–140",
+    "isad_start": 760962,
+    "isad_end": 777785,
+    "isad_len": 16823,
+    "awal_refs": [
+      [
+        "f-9-13",
+        2,
+        0.5
+      ]
+    ],
+    "extra_awal_refs": []
+  },
+  "09-017": {
+    "title": "Fashal Taubat: Syarat, Kaidah Pengembalian Hak, dan Harapan Ampunan",
+    "isad_pg": "Juz 2, hlm. 141–146",
+    "isad_start": 777785,
+    "isad_end": 794037,
+    "isad_len": 16252,
+    "awal_refs": [
+      [
+        "f-10-13",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": [
+      "bab-13"
+    ]
+  },
+  "10-001": {
+    "title": "Khatimah: Kerendahan Hati Penulis, Terbuka pada Koreksi, Doa, dan Keutamaan Zikir",
+    "isad_pg": "Juz 2, hlm. 146–156",
+    "isad_start": 794037,
+    "isad_end": 820345,
+    "isad_len": 26308,
+    "awal_refs": [
+      [
+        "f-14",
+        0,
+        1.0
+      ]
+    ],
+    "extra_awal_refs": []
+  }
+}

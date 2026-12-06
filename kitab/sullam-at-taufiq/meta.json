@@ -1,0 +1,55 @@
+{
+  "slug": "sullam-at-taufiq",
+  "disiplin": "fikih-akidah-tasawuf",
+  "defaultJn": "hukum",
+  "maxArChunk": 450,
+  "outFile": "Sullam at-Taufiq.html",
+  "brandAr": "سُلَّمُ التَّوْفِيقِ إِلَى مَحَبَّةِ اللّٰهِ عَلَى التَّحْقِيقِ",
+  "brandLat": "Sullam at-Taufiq",
+  "brandSub": "al-Habib 'Abdullah bin Husain bin Thahir · matan, terjemah, penjelasan Is'ad ar-Rafiq, kasus & latihan",
+  "desc": "Sullam at-Taufiq ila Mahabbatillah 'ala at-Tahqiq karya al-Imam al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi al-Hadhrami (w. 1272 H / 1855 M): kurikulum fardhu 'ain tiga serangkai yang menghimpun akidah Ahlussunnah Asy'ariyah, fikih ibadah dan muamalah Mazhab Syafi'i, serta tasawuf amali dan penyucian jiwa. Disajikan dengan matan asli sesuai redaksi syarah Is'ad ar-Rafiq karya Syekh Muhammad bin Salim Babashil berharakat lengkap dan terjemah selang-seling 1-ke-1, kosakata bertashrif, ringkasan inti, takhrij riwayat yang jujur, penjelasan mendalam bervisual kreatif beserta kutipan verbatim Is'ad ar-Rafiq, peta hukum dan syarat, dalil serta perbandingan Mirqat Shu'ud at-Tashdiq dan khilaf mu'tabar, studi kasus sehari-hari masa kini, pelurusan miskonsepsi, latihan uji kasus interaktif, serta catatan tahqiq.",
+  "searchPh": "Cari kata Arab, hukum fikih, akidah, maksiat, kasus, atau tokoh...",
+  "storageKey": "sullam-at-taufiq",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Sullam at-Taufiq ila Mahabbatillah 'ala at-Tahqiq karya al-Imam al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi al-Hadhrami (1191–1272 H / 1777–1855 M), disajikan dengan redaksi matan asli sebagaimana disyarahi Syekh Muhammad bin Salim Babashil (w. 1330 H) dalam Is'ad ar-Rafiq wa Bughyat ash-Shadiq, disertai perbandingan Mirqat Shu'ud at-Tashdiq karya Syekh Muhammad Nawawi al-Bantani (w. 1316 H) dan kitab-kitab mu'tamad Mazhab Syafi'i. Teks ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya; riwayat hadis dan atsar diperiksa dengan jujur. Bab riddah dan hukum had bersifat keilmuan untuk menjaga diri sendiri—vonis atas individu dan pelaksanaan hukum had adalah wewenang hakim syar'i dan negara, bukan perorangan. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#24614B",
+      "--accent-soft": "#E4F1EB",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#7EC9AC",
+      "--accent-soft": "#1B332A",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "mt": "Matan Sullam at-Taufiq",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata dan Istilah Kunci",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Hukum, Rukun, Syarat, dan Batasan",
+    "ah": "Dalil, Rujukan Mazhab Syafi'i, dan Khilaf Mu'tabar",
+    "is": "Penerapan Sehari-hari dan Studi Kasus Masa Kini",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Latihan Uji Kasus Singkat",
+    "kr": "Catatan Tahqiq dan Rujukan",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Perbandingan Mazhab dan Syarah"
+  },
+  "jnLabels": {
+    "bayan": "Pengantar & Penutup",
+    "akidah": "Akidah & Penjaga Iman",
+    "hukum": "Fikih & Hukum",
+    "adab": "Tasawuf & Tazkiyah"
+  }
+}
