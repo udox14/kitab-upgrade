@@ -223,6 +223,12 @@
 - [x] **Bab 12** (*Daftar Sumber, Rujukan Pengarang, dan Penutup Kitab*, 1/1 bahasan + `bab.json` + 2 SVG) — `TOTAL ISSUES: 0`
 - [x] **Audit Render Nyata SVG & Build Final 100%**: seluruh **144 SVG** (dari 20 ragam bentuk, termasuk **43 bagan rantai sanad vertikal `.sv-sn-*`**) diaudit dengan `shared/cek_svg_render.py` (Chromium headless) — 10 temuan minor diperbaiki tuntas hingga **`0 / 144` SVG bermasalah**; `cek_mutu.py taisir-mushthalah --semua --lengkap` → **`TOTAL ISSUES: 0`**; build final `dist/Taisir Mushthalah al-Hadits.html` (**3,95 MB**, 1.804 pasangan matan–terjemah 1-ke-1, 274 popup hamisy asli `fn`, 93 kutipan ayat rasm Utsmani, 137 takhrij riwayat, 105 `.hcard`, 26 `.uji`, 424 soal latihan `.qa`, 418 tokoh).
 
+- [x] **Audit Ulang SVG & Tabel (Des 2026)**: seluruh 144 SVG ditinjau mata satu per satu (bukan hanya skrip) + isi 265 tabel (`pp`, `ah`, tabel `ex`) dibaca untuk akurasi.
+  - **SVG dirombak/diperbaiki (8)**: 04-011 tangga kesamaran keterputusan (dibuat ulang: anak tangga berjenjang + cara deteksi tiap jenjang), 10-002 tangga keutamaan sahabat (dibuat ulang, tak lagi tumpang-tindih), 08-001 jembatan tahammul–dhabth–ada' (dibuat ulang jadi jembatan Guru → Umat dengan 3 tiang), 09-005 (kurva "sama' langsung" tak lagi menembus kotak), 05-003 (panah tak lagi menabrak teks), 04-006 venn (dua warna berbeda + transparan), 09-003 (kurung sanad dirapikan), 07-003 (lingkaran "4" tanpa makna dibuang).
+  - **SVG baru (+5)**: 05-002 `sungai` rantai kitab maudhu'at & anak sungainya, 06-003 `kartu` enam pintu marfu' hukmi, 06-008 `pohon` i'tibar → mutabi' (tammah/qashirah) & syahid (lafzhi/ma'nawi), 07-002 `cermin` ta'dil global vs jarh mufassar, 08-008 `naskah` bahaya lahn (QS. Fathir: 28, rasm Utsmani).
+  - **Tabel**: 04-002 baris salah tempat (silsilah emas vs dusta, sudah ada di penjelasan) diganti baris akar sikap salaf (Ibnu Mahdi–Ahmad–Ibnu al-Mubarak, *al-Kifayah*); 00-001 sel "Nama Lain" yang berisi perumpamaan diluruskan.
+  - Hasil: **149 SVG, `0 / 149` bermasalah** di `cek_svg_render.py`; `cek_mutu.py taisir-mushthalah --semua --lengkap` → **`TOTAL ISSUES: 0`**; `dist/Taisir Mushthalah al-Hadits.html` 3,97 MB.
+
 ## Progres *Ilmu Ushul Fikih* (Syekh 'Abdul Wahhab Khallaf) — 1 Jilid Utuh, 30 Bab, 154 Bahasan
 - [x] **Tahap 1 — Kerangka, Pemecahan Presisi & Infrastruktur CSS**:
   - `shared/style.css` — tambahan gaya kartu `.munazharah` (munazharah mazhab & perbandingan sistem hukum modern) dan `.qaidah-box`, serta penyesuaian `.p-ah .ahs:has(.qayd,.munazharah)`.
