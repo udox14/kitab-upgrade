@@ -107,9 +107,9 @@ const SK=(META.storageKey||'kitab')+'-';
 const DJ={sh:'Shahih',hs:'Hasan',df:"Dha'if",mw:"Maudhu'",la:'Tidak ditemukan asalnya',mq:'Mauquf',mqt:"Maqthu'",tq:'Sumber saja'};
 const JN=META.jnLabels||{kaidah:'Kaidah',hukum:'Hukum & Amal',akidah:'Akidah',dalil:'Dalil & Istinbath',kisah:'Sirah & Peristiwa',adab:'Adab & Tazkiyah',bayan:'Uraian',nazham:'Nazham & Syarah'};
 const LB=Object.assign({
-  rk:'Ringkasan Inti',tkr:'Takhrij Riwayat',mf:'Kosakata',ex:'Penjelasan',
+  pr:'Prasyarat Belajar',rk:'Ringkasan Inti',tkr:'Takhrij Riwayat',mf:'Kosakata',ex:'Penjelasan',
   pp:'Peta Konsep',ah:'Pendalaman & Dalil',kr:'Catatan Tahqiq',
-  is:'Pelajaran dan Pengajaran',nt:'Miskonsepsi dan Pelurusannya',lt:'Latihan Singkat',
+  is:'Pelajaran dan Pengajaran',nt:'Miskonsepsi dan Pelurusannya',lt:'Latihan Singkat',aj:'Panduan Mengajar Guru',
   babKartu:'Ringkasan Bab',babPohon:'Peta Cabang Bab',babBanding:'Catatan Perbandingan'
 },META.labels||{});
 const rubuOf=k=>(BAGIAN&&BAGIAN.length&&k.bg!=null)?BAGIAN[k.bg]:null;
@@ -192,6 +192,7 @@ toc.addEventListener('click',e=>{
 // ---------- filter & mode baca ----------
 const ALLU=[];KITAB.forEach(k=>k.u.forEach(u=>ALLU.push(u)));
 const FDEF=[
+  ['pr',LB.pr,u=>u.pr],
   ['ar','Teks Arab',u=>u.mt],
   ['tr','Terjemah',u=>u.tr],
   ['sp',LB.sp||'Susunan Prosa',u=>u.sp],
@@ -202,11 +203,12 @@ const FDEF=[
   ['ah',LB.ah,u=>u.ah],
   ['kr',LB.kr,u=>u.kr],
   ['nt',LB.nt,u=>u.nt],
-  ['lt',LB.lt,u=>u.lt]
+  ['lt',LB.lt,u=>u.lt],
+  ['aj',LB.aj,u=>u.aj]
 ];
 const F=FDEF.filter(f=>ALLU.some(f[2])).map(f=>f[0]);
 $('filters').insertAdjacentHTML('beforeend',FDEF.filter(f=>F.includes(f[0])).map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="true">${esc(f[1])}</button>`).join(''));
-const MODES=[['matan','Matan',['ar']],['mt','Matan + Terjemah',['ar','tr']],['ringkas','Ringkas',['tr','rk']],['lengkap','Lengkap',null]];
+const MODES=(META.modes&&META.modes.length)?META.modes:[['matan','Matan',['ar']],['mt','Matan + Terjemah',['ar','tr']],['ringkas','Ringkas',['tr','rk']],['lengkap','Lengkap',null]];
 $('modes').insertAdjacentHTML('beforeend',MODES.map(m=>`<button data-m="${m[0]}" aria-pressed="false">${m[1]}</button>`).join(''));
 let filt={};try{filt=JSON.parse(store.get(SK+'filter')||'{}')}catch(e){filt={}}
 function syncMttrHead(){
@@ -303,17 +305,19 @@ function render(i,push){
   }else{
     const u=k.u[x.u],P=headPath(k,u.hp);
     (u.fn||[]).forEach(n=>{curFnMap[String(n.n)]=n;});
+    const prH=u.pr?part('p-pr',LB.pr,`<div class="prose pr-box">${u.pr}</div>`):'';
     const spH=u.sp?part('p-sp',LB.sp||'Susunan Kalimat Prosa',`<div class="prose">${u.sp}</div>`):'';
     const mfH=u.mf?part('p-mf',LB.mf,`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'';
     const rkH=u.rk?part('p-rk',LB.rk,u.rk):'';
     const tkH=u.tk&&u.tk.length?part('p-tkr',LB.tkr,`<details class="tkd"><summary>${u.tk.length} riwayat diperiksa</summary><ul class="tkl">${u.tk.map(t=>`<li>${djBadge(t.d)}<span class="tk-r">${t.r}<span class="tk-s">${esc(t.s)}</span></span></li>`).join('')}</ul></details>`):'';
     const btH=u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'';
     const mtH=renderMatanTr(u);
+    const ajH=u.aj?part('p-aj',LB.aj,`<div class="prose aj-box">${u.aj}</div>`):'';
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)}</p>`+
       (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar||'')}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
-      btH+(u.bt?spH:'')+mtH+(!u.bt?spH:'')+
+      prH+btH+(u.bt?spH:'')+mtH+(!u.bt?spH:'')+
       (META.mfBeforeRk?(mfH+rkH+tkH):(rkH+tkH+mfH))+
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+
@@ -322,6 +326,7 @@ function render(i,push){
       pr('p-ex p-is',LB.is,u.is)+
       (u.nt?part('p-nt',LB.nt,`<div class="notes prose">${u.nt}</div>`):'')+
       (u.lt?part('p-lt',LB.lt,`<div class="prose">${u.lt}</div>`):'')+
+      ajH+
       (META.krBottom&&u.kr?part('p-kr p-kr-foot',LB.kr,`<div class="prose fn-foot">${u.kr}</div>`):'')+
       (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Bahasan ini baru memuat matan.</div></div>`:'')+
       `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
@@ -365,7 +370,7 @@ UNITS.forEach((x,i)=>{
   if(x.t==='b')IDX.push([i,strip(BUKU.pengantar)]);
   else if(x.t==='g')IDX.push([i,strip(BUKU.glosarium)]);
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
-  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt'].map(f=>strip(u[f]))].join(' ')]);}
+  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['pr','bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt','aj'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
 const AR=/[\u0600-\u06ff]/;

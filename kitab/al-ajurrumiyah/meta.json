@@ -1,0 +1,65 @@
+{
+  "slug": "al-ajurrumiyah",
+  "disiplin": "nahwu",
+  "defaultJn": "kaidah",
+  "maxArChunk": 450,
+  "outFile": "Al-Ajurrumiyah.html",
+  "brandAr": "الْمُقَدِّمَةُ الْآجُرُّومِيَّةُ",
+  "brandLat": "Al-Ajurrumiyah",
+  "brandSub": "Imam Ibnu Ajurrum · panduan belajar santri & mengajar guru (Ibtidaiyah 1–2)",
+  "desc": "Al-Muqaddimah al-Ajurrumiyyah karya Imam Abu 'Abdillah Muhammad bin Dawud ash-Shanhaji (Ibnu Ajurrum, w. 723 H): panduan lengkap belajar santri dan mengajar guru untuk tingkat Ibtidaiyah 1 dan 2. Memuat matan berharakat penuh dan terjemah selang-seling 1-ke-1, prasyarat belajar, bab penunjang golongan isim dan fi'il, kosakata bertashrif, ringkasan poin kunci, penjelasan mendalam bervisual kreatif, peta kaidah cepat, contoh semua golongan kata berformat baku 6 kolom, contoh lintas bab dan bedah i'rab ayat Al-Qur'an, jembatan Bahasa Indonesia, pelurusan kesalahan umum santri, latihan tathbiq 4 tingkat interaktif, panduan mengajar guru per pertemuan, serta catatan tahqiq syarah dan perbandingan Bashrah–Kufah.",
+  "searchPh": "Cari kata Arab, kaidah nahwu, tanda i'rab, contoh, atau tokoh...",
+  "storageKey": "al-ajurrumiyah",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "allowNoMatan": true,
+  "modes": [
+    ["matan", "Matan", ["ar"]],
+    ["mt", "Matan + Terj", ["ar", "tr"]],
+    ["santri", "Santri", ["ar", "tr", "mf", "rk", "tkr", "ex", "pp", "ah", "nt", "lt"]],
+    ["guru", "Guru (Lengkap)", null],
+    ["ringkas", "Ringkas", ["ar", "tr", "rk", "pp"]]
+  ],
+  "foot": "Al-Muqaddimah al-Ajurrumiyyah karya al-Imam Abu 'Abdillah Muhammad bin Muhammad bin Dawud ash-Shanhaji al-Fasi yang dikenal dengan Ibnu Ajurrum (672–723 H / 1273–1323 M), disajikan bersama panduan belajar santri dan panduan mengajar guru dengan merujuk syarah-syarah utama: at-Tuhfah as-Saniyyah karya Syekh Muhammad Muhyiddin 'Abdul Hamid, Hasyiyah al-'Asymawi, Syarah al-Kafrawi, dan Mukhtashar Jiddan karya Syekh Ahmad Zaini Dahlan. Teks ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya. Buku digital ini adalah alat bantu belajar dan mengajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#96402B",
+      "--accent-soft": "#F6EAE6",
+      "--gold": "#8C5E14",
+      "--gold-soft": "#F6ECD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#E89985",
+      "--accent-soft": "#39211B",
+      "--gold": "#DEB368",
+      "--gold-soft": "#362A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "pr": "Prasyarat: Yang Harus Dipahami Lebih Dulu",
+    "mt": "Matan al-Ajurrumiyah",
+    "mttr": "Matan dan Terjemah",
+    "mf": "Kosakata dan Istilah Kunci",
+    "rk": "Ringkasan Inti dan Poin Kunci",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Kaidah dan Rumus Cepat",
+    "ah": "Contoh, Analisis I'rab, Lintas Bab, dan Ayat Al-Qur'an",
+    "is": "Pelajaran, Jembatan Bahasa Indonesia, dan Kiat Membaca Kitab",
+    "nt": "Kesalahan Umum Santri dan Pelurusannya",
+    "lt": "Latihan Tathbiq (4 Tingkat Interaktif)",
+    "aj": "Panduan Mengajar Guru (Langkah per Pertemuan)",
+    "kr": "Catatan Tahqiq, Syarah, dan Perbandingan Bashrah–Kufah",
+    "glosarium": "Tabel Induk I'rab, Glosarium Nahwu, dan Matan Lengkap",
+    "babKartu": "Identitas Bab",
+    "babPohon": "Peta Alur Bab",
+    "babBanding": "Catatan Syarah dan Perbandingan Bashrah–Kufah"
+  },
+  "jnLabels": {
+    "kaidah": "Kaidah Nahwu",
+    "bayan": "Pengantar & Evaluasi",
+    "hukum": "Hukum I'rab"
+  }
+}

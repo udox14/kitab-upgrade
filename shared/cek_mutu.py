@@ -59,7 +59,7 @@ EJAAN = [
     (re.compile(r'\btobat\b', re.I), 'taubat'),
     (re.compile(r'\bAl-?Quran\b|\bAlquran\b|\bal-Quran\b'), "Al-Qur'an"),
 ]
-READER_FIELDS = ('title', 'bt', 'sp', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
+READER_FIELDS = ('title', 'pr', 'bt', 'sp', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
 
 
 # ------------------------------------------------------------------ SVG checks (exact port from milal)
@@ -323,7 +323,10 @@ class Checker:
             bad('JN ERR', '%s (pilih %s)' % (jn, '/'.join(AMBANG)))
             return iss, {}
 
-        req = ['title', 'tr', 'rk', 'mf', 'mfn', 'ex', 'ah', 'kr', 'is', 'nt']
+        eff_mt = S.get('mt') or u.get('mt', '')
+        req = ['title', 'rk', 'mf', 'mfn', 'ex', 'ah', 'kr', 'is', 'nt']
+        if eff_mt or not self.meta.get('allowNoMatan'):
+            req.insert(1, 'tr')
         if not self.meta.get('skipPp'):
             req.append('pp')
         for f in req:
@@ -341,7 +344,6 @@ class Checker:
         self.gaya(S, bad)
 
         # Matan & pemotongan teks nyaman dibaca
-        eff_mt = S.get('mt') or u.get('mt', '')
         if S.get('mt') and u.get('mt'):
             orig_w = len(alat.words(u['mt']))
             new_w = len(alat.words(S['mt']))
@@ -449,7 +451,8 @@ class Checker:
         new_total = (
             prose + alat.text_len(S.get('pp', '')) + alat.text_len(ah)
             + alat.text_len(kr) + alat.text_len(is_) + alat.text_len(nt)
-            + alat.text_len(S.get('lt', ''))
+            + alat.text_len(S.get('lt', '')) + alat.text_len(S.get('pr', ''))
+            + alat.text_len(S.get('aj', ''))
             + alat.text_len(rk) + alat.text_len(mf) + alat.text_len(S.get('sp', ''))
         )
         if orig_len > 0 and new_total < orig_len:
@@ -467,7 +470,7 @@ class Checker:
             bad('TK LOW', '%d takhrij < %d' % (len(tk), TK_NEED(u.get('hd', 0))))
 
         # Ayat, tokoh, SVG
-        for f in ('ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'rk', 'sp'):
+        for f in ('pr', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'rk', 'sp'):
             h = S.get(f)
             if not isinstance(h, str):
                 continue
@@ -476,7 +479,7 @@ class Checker:
         self.cek_svg_all(uid, S, iss)
 
         # Anti-boilerplate
-        for p in re.findall(r'<p>(.*?)</p>', ex + is_ + nt + ah + kr, re.S):
+        for p in re.findall(r'<p>(.*?)</p>', ex + is_ + nt + ah + kr + S.get('aj', ''), re.S):
             t = re.sub(r'\s+', ' ', p).strip()
             if len(t) > 130:
                 if t in self.SEEN and self.SEEN[t] != uid:

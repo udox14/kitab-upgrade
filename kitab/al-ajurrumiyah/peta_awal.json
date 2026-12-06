@@ -1,0 +1,259 @@
+{
+  "00-001": {
+    "pid": "bekal-awal",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 7899
+  },
+  "00-002": {
+    "pid": "anwaul-kalam",
+    "slice": null,
+    "pairs": 8,
+    "len": 552,
+    "orig_ex_len": 19439
+  },
+  "00-003": {
+    "pid": "irab",
+    "slice": null,
+    "pairs": 4,
+    "len": 318,
+    "orig_ex_len": 16523
+  },
+  "01-001": {
+    "pid": "golongan-isim",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 22284
+  },
+  "01-002": {
+    "pid": "golongan-fiil",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 17856
+  },
+  "01-003": {
+    "pid": "alamat-irab",
+    "slice": [
+      0,
+      5
+    ],
+    "pairs": 5,
+    "len": 684,
+    "orig_ex_len": 5922
+  },
+  "01-004": {
+    "pid": "alamat-irab",
+    "slice": [
+      5,
+      11
+    ],
+    "pairs": 6,
+    "len": 663,
+    "orig_ex_len": 7106
+  },
+  "01-005": {
+    "pid": "alamat-irab",
+    "slice": [
+      11,
+      15
+    ],
+    "pairs": 4,
+    "len": 436,
+    "orig_ex_len": 4738
+  },
+  "01-006": {
+    "pid": "alamat-irab",
+    "slice": [
+      15,
+      18
+    ],
+    "pairs": 3,
+    "len": 285,
+    "orig_ex_len": 3553
+  },
+  "01-007": {
+    "pid": "murabat",
+    "slice": null,
+    "pairs": 9,
+    "len": 1120,
+    "orig_ex_len": 14911
+  },
+  "01-008": {
+    "pid": "bab-afal",
+    "slice": null,
+    "pairs": 5,
+    "len": 708,
+    "orig_ex_len": 20575
+  },
+  "02-001": {
+    "pid": "marfuat",
+    "slice": null,
+    "pairs": 1,
+    "len": 264,
+    "orig_ex_len": 10889
+  },
+  "02-002": {
+    "pid": "fail",
+    "slice": null,
+    "pairs": 6,
+    "len": 696,
+    "orig_ex_len": 17932
+  },
+  "02-003": {
+    "pid": "naibul-fail",
+    "slice": null,
+    "pairs": 5,
+    "len": 489,
+    "orig_ex_len": 13947
+  },
+  "02-004": {
+    "pid": "mubtada-khabar",
+    "slice": null,
+    "pairs": 6,
+    "len": 777,
+    "orig_ex_len": 19068
+  },
+  "02-005": {
+    "pid": "awamil-nawasikh",
+    "slice": null,
+    "pairs": 7,
+    "len": 1080,
+    "orig_ex_len": 22219
+  },
+  "02-006": {
+    "pid": "penutup-j1",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 8154
+  },
+  "03-001": {
+    "pid": "muqaddimah-j2",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 4713
+  },
+  "03-002": {
+    "pid": "naat",
+    "slice": null,
+    "pairs": 4,
+    "len": 615,
+    "orig_ex_len": 16164
+  },
+  "03-003": {
+    "pid": "athaf",
+    "slice": null,
+    "pairs": 3,
+    "len": 369,
+    "orig_ex_len": 15452
+  },
+  "03-004": {
+    "pid": "taukid",
+    "slice": null,
+    "pairs": 3,
+    "len": 302,
+    "orig_ex_len": 14023
+  },
+  "03-005": {
+    "pid": "badal",
+    "slice": null,
+    "pairs": 3,
+    "len": 390,
+    "orig_ex_len": 15298
+  },
+  "04-001": {
+    "pid": "manshubat",
+    "slice": null,
+    "pairs": 1,
+    "len": 375,
+    "orig_ex_len": 13724
+  },
+  "04-002": {
+    "pid": "maful-bih",
+    "slice": null,
+    "pairs": 5,
+    "len": 565,
+    "orig_ex_len": 15487
+  },
+  "04-003": {
+    "pid": "mashdar",
+    "slice": null,
+    "pairs": 4,
+    "len": 335,
+    "orig_ex_len": 12928
+  },
+  "04-004": {
+    "pid": "zharaf",
+    "slice": null,
+    "pairs": 2,
+    "len": 421,
+    "orig_ex_len": 15429
+  },
+  "04-005": {
+    "pid": "hal",
+    "slice": null,
+    "pairs": 3,
+    "len": 297,
+    "orig_ex_len": 14783
+  },
+  "04-006": {
+    "pid": "tamyiz",
+    "slice": null,
+    "pairs": 3,
+    "len": 334,
+    "orig_ex_len": 13335
+  },
+  "05-001": {
+    "pid": "istitsna",
+    "slice": null,
+    "pairs": 6,
+    "len": 735,
+    "orig_ex_len": 16537
+  },
+  "05-002": {
+    "pid": "bab-la",
+    "slice": null,
+    "pairs": 3,
+    "len": 377,
+    "orig_ex_len": 14906
+  },
+  "05-003": {
+    "pid": "munada",
+    "slice": null,
+    "pairs": 3,
+    "len": 321,
+    "orig_ex_len": 15515
+  },
+  "05-004": {
+    "pid": "maful-li-ajlih",
+    "slice": null,
+    "pairs": 2,
+    "len": 150,
+    "orig_ex_len": 11422
+  },
+  "05-005": {
+    "pid": "maful-maah",
+    "slice": null,
+    "pairs": 3,
+    "len": 299,
+    "orig_ex_len": 12685
+  },
+  "06-001": {
+    "pid": "makhfudhat",
+    "slice": null,
+    "pairs": 7,
+    "len": 578,
+    "orig_ex_len": 16877
+  },
+  "06-002": {
+    "pid": "penutup-j2",
+    "slice": null,
+    "pairs": 0,
+    "len": 0,
+    "orig_ex_len": 9888
+  }
+}

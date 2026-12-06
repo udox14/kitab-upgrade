@@ -11,9 +11,9 @@ import alat
 
 SHARED = alat.SHARED
 ROOT = alat.ROOT
-UNIT_FIELDS = {'id', 'title', 'jn', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'lt', 'fn', 'pg', 'catatan'}
+UNIT_FIELDS = {'id', 'title', 'jn', 'pr', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'lt', 'aj', 'fn', 'pg', 'catatan'}
 BAB_FIELDS = {'kn', 'id', 'ar', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan', 'hd', 'catatan'}
-HTML_FIELDS = {'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
+HTML_FIELDS = {'pr', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
 
 
 def jload(p, errors, name):
@@ -114,7 +114,7 @@ def merge(slug):
                 if fk in ('id', 'catatan'):
                     continue
                 u[fk] = v
-            if not S.get('tr'):
+            if not S.get('tr') and (u.get('mt') or S.get('mt') or not meta.get('allowNoMatan')):
                 warns.append('%s: belum ada terjemah (tr)' % name)
             done_units.append(uid)
 
@@ -146,7 +146,7 @@ def render(meta, J, sub, BK, TK, jilid_nama=None):
         .replace('{{BRAND_SUB}}', meta.get('brandSub', ''))
         .replace('{{SEARCH_PH}}', meta.get('searchPh', 'Cari kata Arab, istilah, atau bahasan...'))
         .replace('{{FOOT}}', meta.get('foot', ''))
-        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'jnLabels', 'krBottom', 'mfBeforeRk', 'spBeforeMt')}))
+        .replace('{{META}}', js({k: m_out.get(k) for k in ('brandAr', 'brandLat', 'brandSub', 'storageKey', 'labels', 'jnLabels', 'modes', 'krBottom', 'mfBeforeRk', 'spBeforeMt')}))
         .replace('{{BAGIAN}}', js(J.get('BAGIAN', [])))
         .replace('{{BAB}}', js([slim(m) for m in sub]))
         .replace('{{BUKU}}', js(BK))
