@@ -21,7 +21,7 @@
 | 8 | *Taisir Mushthalah al-Hadits* | `taisir-mushthalah` | Mushthalah Hadits | 1 file (89 hal → 13 bab, 103 bahasan) | `#8A3B2E` | **SELESAI 100% (Bab 0–12: 103/103 bahasan + 13 `bab.json`, 418 tokoh, 144 SVG dari 20 ragam bentuk termasuk 43 bagan rantai sanad vertikal `.sv-sn-*`, 26 bagan alur pemeriksaan `.uji`, 105 `.hcard`, 274 popup hamisy `fn`, 424 soal `.qa`, `TOTAL ISSUES: 0`, `dist/Taisir Mushthalah al-Hadits.html`: 3,95 MB)** |
 | 9 | *Jauhar al-Maknun* | `jauhar-al-maknun` | Balaghah (Nazham + Syarah ad-Damanhuri) | 1 file (127 hal) + OpenITI *Hilyat al-Lubb al-Mashun* (128 hal) → 22 bab, 120 bahasan | `#8B452A` | **SELESAI 100% (Bab 0–21: 120/120 bahasan + 22 `bab.json`, 131 tokoh, 143 SVG dari 20 ragam bentuk, `TOTAL ISSUES: 0`, `dist/Jauhar al-Maknun.html`: 6,48 MB)** |
 | 10 | *Khulashah Nuril Yaqin* Jilid 1–3 | `khulashah-nuril-yaqin` | Sirah & Tarikh | 3 file (176 hal → 3 jilid, 22 bab, 159 bahasan, 191 popup hasyiyah) | `#2B6141` | **Kerangka & Sampel SELESAI (3 jilid, 22 bab, 159 bahasan utuh + `buku.json` + `tokoh.json` 68 tokoh + 3 `bab.json` Bab 1, 6, 21 + 3 sampel lintas jilid `01-008`, `06-002`, `21-003`, 7 SVG 0/7 render issues, miskonsepsi lebar penuh `.nt-sirah` + `.kh-box` + `.guru-box` + `.qa-box.asilah`, `TOTAL ISSUES: 0`, preview 3 jilid di `dist/`)** |
-| 11 | *Ilmu Ushul Fikih* (1 Jilid Utuh) | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa / 147 poin → 1 jilid utuh, 30 bab, 154 bahasan) | `#8A4E16` | **Kerangka & Sampel SELESAI (30 bab, 154 bahasan utuh + `buku.json` + `tokoh.json` 54 tokoh + 3 bahasan sampel `04-006`, `07-001`, `19-004` + `bab/07/bab.json`, 5 SVG 0/5 render issues, `TOTAL ISSUES: 0`, preview `dist/Ilmu Ushul Fikih.html` 1,29 MB)** |
+| 11 | *Ilmu Ushul Fikih* (1 Jilid Utuh) | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa / 147 poin → 1 jilid utuh, 30 bab, 154 bahasan) | `#8A4E16` | **SELESAI 100% (1 jilid utuh, Bab 0–29: 154/154 bahasan + 30 `bab.json`, 328 tokoh, 562 ayat, 395 takhrij, 458 studi kasus `.qa`, 1.238 kosakata `mf`, 185 SVG dari 17 ragam bentuk `0/185` bermasalah di Chromium, `TOTAL ISSUES: 0`, `dist/Ilmu Ushul Fikih.html`: 6,51 MB)** |
 | 12 | *Syarah Jauharah Tauhid* | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file awal (236 hal → digabung 1 jilid utuh: 26 bab, 184 bahasan) | `#5B3A8E` | **SELESAI 100% (1 jilid utuh, Bab 0–25: 184/184 bahasan, 471 tokoh, 239 SVG dari 19 ragam bentuk, `TOTAL ISSUES: 0`, `dist/Syarah Jauharah Tauhid.html`: 8,77 MB)** |
 | 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal → 81 bab, 402 bahasan) | `#1B5E54` | **Sampel SELESAI: kerangka 4 jilid + `buku.json` + `tokoh.json` (25 tokoh) + Bab 0–1 tuntas (8/96 bahasan Jilid 1, 14 SVG, `TOTAL ISSUES: 0`)** |
 
@@ -229,26 +229,22 @@
   - **Tabel**: 04-002 baris salah tempat (silsilah emas vs dusta, sudah ada di penjelasan) diganti baris akar sikap salaf (Ibnu Mahdi–Ahmad–Ibnu al-Mubarak, *al-Kifayah*); 00-001 sel "Nama Lain" yang berisi perumpamaan diluruskan.
   - Hasil: **149 SVG, `0 / 149` bermasalah** di `cek_svg_render.py`; `cek_mutu.py taisir-mushthalah --semua --lengkap` → **`TOTAL ISSUES: 0`**; `dist/Taisir Mushthalah al-Hadits.html` 3,97 MB.
 
-## Progres *Ilmu Ushul Fikih* (Syekh 'Abdul Wahhab Khallaf) — 1 Jilid Utuh, 30 Bab, 154 Bahasan
+## Progres *Ilmu Ushul Fikih* (Syekh 'Abdul Wahhab Khallaf) — 1 Jilid Utuh, 30 Bab, 154 Bahasan (SELESAI 100%)
 - [x] **Tahap 1 — Kerangka, Pemecahan Presisi & Infrastruktur CSS**:
   - `shared/style.css` — tambahan gaya kartu `.munazharah` (munazharah mazhab & perbandingan sistem hukum modern) dan `.qaidah-box`, serta penyesuaian `.p-ah .ahs:has(.qayd,.munazharah)`.
   - `kitab/ilmu-ushul-fikih/meta.json` — **1 jilid utuh** (`dist/Ilmu Ushul Fikih.html`), tema cokelat-ambar hangat asli (`#8A4E16` / `#E3AD74`, `--gold: #8C5E14`, `--q: #165C59`), `mfBeforeRk: true`, `krBottom: true`, ejaan baku KBBI (`Syekh`, `mazhab`, `lafal`, `hadis`, `sunah`, `fikih`, `Al-Qur'an`, `taubat`).
   - `kitab/ilmu-ushul-fikih/data.json` + `peta_awal.json` — **5 Bagian · 30 Bab (Bab 0–29) · 154 Bahasan** utuh dari `awal/Ilmu Ushul Fikih - Jilid 1.html` & `Jilid 2.html` (**57.740 kata Arab, 0 kata hilang**, seluruh paragraf Arab ≤ 440 `alat.ar_len`, 6 poin bermatan panjang > 3.200 huruf dipecah tepat di batas gagasan ilmiah: `qiyas-p12` jadi 3 bahasan, `qiyas-p14`, `hukm-p2`, `mafhum-p3`, `haqq-p1`, `naskh-p2` masing-masing jadi 2 bahasan).
-  - `kitab/ilmu-ushul-fikih/buku.json` & `tokoh.json` (54 tokoh awal) — Pengantar Kitab 1 jilid utuh + SVG `peta` 4 bagian (`cek_mutu.py ilmu-ushul-fikih buku` → `TOTAL ISSUES: 0`).
-- [x] **Ketetapan format baku *Ilmu Ushul Fikih* (disetujui pada tahap perencanaan)**:
-  - Urutan komponen per bahasan: **Matan & Terjemah 1-ke-1 (`mt`/`tr`, harakat penuh) → Kosakata & Istilah Ushul (`mf`, default terlipat, 3 kolom + `.sr`) → Ringkasan Inti (`rk`) → Takhrij Riwayat (`tk`) → Penjelasan (`ex` + ≥ 1 SVG kreatif 23 katalog; `<p class="ayb">` bersih berterjemah `<p class="ay-tr">`) → Peta Perbandingan Mazhab & Kaidah (`pp`) → Bedah Definisi, Furu' Fikih, & Munazharah Mazhab (`ah`, memakai `.qayd`, `.qiyas`, `.hujjah`, `.munazharah`, `.tarjih`, beserta perbandingan sumber ilmu hadis bila diperlukan) → Penerapan Kekinian, Hukum Indonesia, & Faidah Belajar (`is`, terpisah tegas dari `ah` tanpa pengulangan: `.kasus`, `.munazharah` hukum modern/tradisi lain, `.cards`) → Miskonsepsi (`nt`, `.nb-k`/`.kr`) → Latihan Kasus Singkat (`lt`, `.qa-box`/`details.qa`, 2–3 kasus) → Catatan Tahqiq & Rujukan (`kr`, paling bawah)**.
-- [x] **Tahap 2 — Sampel Review (3 Bahasan + 1 `bab.json`) — SELESAI (`TOTAL ISSUES: 0` & 0/5 SVG render issues)**:
-  - `bab/07/bab.json` (SVG `pohon`) + `07-001.json` (*Definisi Istihsan, Dua Jenisnya, dan Contoh Jenis Pertama*, SVG `timbangan`).
-  - `04-006.json` (*Pembagian Sunah dari Sisi Sanad: Mutawatir, Masyhur, dan Ahad*, dengan perbandingan mendalam sumber-sumber ilmu hadis vs Hanafiyah, SVG `piramida`).
-  - `19-004.json` (*Perselisihan Jumhur dan Hanafiyah tentang Mafhum Mukhalafah*, hasil pecahan kedua `mafhum-p3`, SVG `cermin`).
-- [x] **Gelombang 1 — Bab 0–5 (47/47 bahasan + 6 `bab.json`, 187 tokoh — `TOTAL ISSUES: 0`)**:
+  - `kitab/ilmu-ushul-fikih/buku.json` & `tokoh.json` (**328 tokoh** lengkap `ar`, `w`, `ket ≥ 60` huruf lintas seluruh kitab) — Pengantar Kitab 1 jilid utuh + SVG `peta` 4 bagian (`cek_mutu.py ilmu-ushul-fikih buku` → `TOTAL ISSUES: 0`).
+- [x] **Ketetapan format baku *Ilmu Ushul Fikih* (disetujui pada tahap perencanaan & review sampel)**:
+  - Urutan komponen per bahasan: **Matan & Terjemah 1-ke-1 (`mt`/`tr`, harakat penuh) → Kosakata & Istilah Ushul (`mf`, default terlipat, 3 kolom + `.sr`) → Ringkasan Inti (`rk`) → Takhrij Riwayat (`tk`) → Penjelasan (`ex` + ≥ 1 SVG kreatif 23 katalog; `<p class="ayb">` bersih berterjemah `<p class="ay-tr">`) → Peta Perbandingan Mazhab & Kaidah (`pp`) → Bedah Definisi, Furu' Fikih, & Munazharah Mazhab (`ah`, memakai `.qayd`, `.qiyas`, `.hujjah`, `.munazharah`, `.tarjih`, beserta perbandingan sumber ilmu hadis bila diperlukan) → Penerapan Kekinian, Hukum Indonesia, & Faidah Belajar (`is`, terpisah tegas dari `ah` tanpa pengulangan: `.kasus`, `.munazharah` hukum modern/tradisi lain, `.cards`) → Miskonsepsi (`nt`, `.nb-k`/`.kr` struktur `<div class="k-x">` & `<div class="k-b">`) → Latihan Kasus Singkat (`lt`, `.qa-box`/`details.qa` bertajuk `Uji Pemahaman Kasus`, 2–3 kasus) → Catatan Tahqiq & Rujukan (`kr`, paling bawah)**.
+- [x] **Gelombang 1 — Bab 0–5 (47/47 bahasan + 6 `bab.json` — `TOTAL ISSUES: 0`)**:
   - **Bab 0** (*Pembuka: Biografi Penulis dan Pengantar Kitab*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 1** (*Mukadimah: Fikih, Ushul Fikih, dan Sejarahnya*, 10/10 bahasan + `bab.json` + 11 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 2** (*Pengantar Dalil-Dalil Syariat*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 3** (*Dalil Pertama: Al-Qur'an*, 12/12 bahasan + `bab.json` + 13 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 4** (*Dalil Kedua: Sunah*, 8/8 bahasan + `bab.json` + 9 SVG unik, diperkaya perbandingan luas ilmu hadis) — `TOTAL ISSUES: 0`
   - **Bab 5** (*Dalil Ketiga: Ijma'*, 8/8 bahasan + `bab.json` + 9 SVG unik) — `TOTAL ISSUES: 0`
-- [x] **Gelombang 2 — Bab 6–13 (33/33 bahasan + 8 `bab.json`, total 229 tokoh — `TOTAL ISSUES: 0`; Bagian 1 Dalil-Dalil Syariat TUNTAS 100%)**:
+- [x] **Gelombang 2 — Bab 6–13 (33/33 bahasan + 8 `bab.json` — `TOTAL ISSUES: 0`; Bagian 1 Dalil-Dalil Syariat TUNTAS 100%)**:
   - **Bab 6** (*Dalil Keempat: Qiyas*, 17/17 bahasan + `bab.json` + 18 SVG beragam) — `TOTAL ISSUES: 0`
   - **Bab 7** (*Dalil Kelima: Istihsan*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 8** (*Dalil Keenam: Maslahah Mursalah*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
@@ -257,7 +253,25 @@
   - **Bab 11** (*Dalil Kesembilan: Syariat Umat Sebelum Kita*, 1/1 bahasan + `bab.json` + 2 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 12** (*Dalil Kesepuluh: Mazhab Sahabat*, 1/1 bahasan + `bab.json` + 2 SVG unik) — `TOTAL ISSUES: 0`
   - **Bab 13** (*Pengantar Hukum Syar'i dan Al-Hakim*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
-  - Gelombang 3–4 (Bab 14–29) sedang berjalan paralel.
+- [x] **Gelombang 3–4 — Bab 14–29 (74/74 bahasan + 16 `bab.json` — `TOTAL ISSUES: 0`; Bagian 2 Hukum Syar'i, Bagian 3 Kaidah Kebahasaan, dan Bagian 4 Kaidah Tasyri'iyyah TUNTAS 100%)**:
+  - **Bab 14** (*Al-Hukm (1): Definisi dan Hukum Taklifi*, 9/9 bahasan + `bab.json` + 10 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 15** (*Al-Hukm (2): Hukum Wadh'i*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 16** (*Al-Mahkum Fih (Perbuatan yang Dibebani Hukum)*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 17** (*Al-Mahkum 'Alaih dan Ahliyyah*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 18** (*Kaidah 1: Empat Cara Penunjukan Lafal (Dalalah)*, 6/6 bahasan + `bab.json` + 7 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 19** (*Kaidah 2: Mafhum Muwafaqah dan Mafhum Mukhalafah*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 20** (*Kaidah 3: Lafal yang Jelas dan Tingkatannya*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 21** (*Kaidah 4: Lafal yang Samar dan Tingkatannya*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 22** (*Kaidah 5: Lafal Musytarak (Bermakna Ganda)*, 3/3 bahasan + `bab.json` + 4 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 23** (*Kaidah 6: Lafal 'Am (Umum) dan Takhshish*, 5/5 bahasan + `bab.json` + 6 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 24** (*Kaidah 7: Lafal Khash, Mutlak-Muqayyad, Amr, dan Nahy*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 25** (*Kaidah 1: Tujuan Umum Pensyariatan (Maqashid Syariah)*, 7/7 bahasan + `bab.json` + 8 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 26** (*Kaidah 2: Hak Allah dan Hak Mukallaf*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 27** (*Kaidah 3: Ruang Ijtihad dan Syarat Mujtahid*, 4/4 bahasan + `bab.json` + 5 SVG unik) — `TOTAL ISSUES: 0`
+  - **Bab 28** (*Kaidah 4: Nasakh (Penghapusan Hukum)*, 4/4 bahasan + `bab.json` + 5 SVG unik, diperkaya ilmu *nasikh-mansukh al-hadits*) — `TOTAL ISSUES: 0`
+  - **Bab 29** (*Kaidah 5: Ta'arudh, Tarjih, dan Penutup Kitab*, 3/3 bahasan + `bab.json` + 4 SVG unik, diperkaya ilmu *mukhtalif al-hadits*) — `TOTAL ISSUES: 0`
+- [x] **Audit Render Nyata SVG (Chromium `shared/cek_svg_render.py`)**: seluruh **185 SVG** (dari **17 ragam bentuk unik, 0% `alur`**) diaudit render nyata di Chromium + font asli Figtree/Scheherazade New; 15 temuan minor (`02-003`, `03-010`, `06-007`, `08-003`, `14-004`, `14-008`, `15-003`, `18-001`, `19-005`, `20-004`, `21-004`, `23-004`, `23-005`, `25-005`, `28-002`) diperbaiki tuntas hingga **`0 / 185` SVG bermasalah**.
+- [x] **Build final 100% (1 Jilid Utuh, Bab 0–29)**: `dist/Ilmu Ushul Fikih.html` (**6,51 MB**, < 10 MB; 5 bagian, 30/30 bab, **154/154 bahasan**, 57.740 kata Arab matan utuh 100%, 562 kutipan ayat rasm Utsmani terverifikasi [292 ayat unik], 395 takhrij riwayat jujur + perbandingan sumber ilmu hadis, 458 studi kasus interaktif `.qa`, 1.238 entri kosakata `mf`, 328 tokoh, 185 SVG kreatif dari 17 ragam bentuk `0/185` bermasalah, `cek_mutu.py ilmu-ushul-fikih --semua --lengkap` → **`TOTAL ISSUES: 0`**).
 
 ## Progres *Ta'lim al-Muta'allim* (Syekh Burhanuddin az-Zarnuji) — 1 Jilid Utuh, 15 Bab, 78 Bahasan (SELESAI 100%)
 - [x] **Tahap 1 — Kerangka, Ekstraksi Matan Utuh & Infrastruktur Khusus Adab/Pedagogi**:
