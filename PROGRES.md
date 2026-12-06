@@ -317,6 +317,13 @@
   - **Bab 15** (*Pembagian Hujjah, Shina'at Khams, dan Enam Yaqiniyyat Burhan*, Bait 113–119, 3/3 bahasan + 6 SVG)
   - **Bab 16** (*Khatimah: Kesalahan dalam Burhan / Mughalathah*, Bait 120–125, 2/2 bahasan + 5 SVG, puncak bedah sesat pikir lafzhi, ma'nawi, & bentuk)
   - **Bab 17** (*Penutup Nazham: Doa, Adab Mengkritik, Tahun 941 H, dan Penutup Syarah*, Bait 126–142, 3/3 bahasan + 6 SVG)
+- [x] **Audit SVG & Tabel (Des 2026)** — tinjauan mata atas 93 SVG + seluruh tabel:
+  - **Dibuat ulang (5 SVG)**: 12-004 (sungai rusak/teks tumpuk → `pohon` berakar dharuriyyat), pohon Bab 14 (garis menembus kotak → `sungai` 4 mata air), 00-004 (pita kosong tanpa makna → `spektrum` meteran niat), 05-002 (timbangan kurang bermakna → `kartu` uji khabar/thalab), 08-001 (timbangan berulang → `spektrum` li-dzatihi).
+  - **Diperbaiki**: 00-002 (jari-jari radial menembus tulisan), 03-001 (panah iltizam melayang), 15-001 (4 label melayang → 2 panah arah premis), 16-002 (penanda bulat menabrak nomor).
+  - **Label SVG dibersihkan dari istilah Inggris/Latin** (Modus Ponens/Tollens, Affirming/Denying, Valid/Sound, Begging Q., Equiv., False Analogy, Cesare… → *wadh'/raf' muqaddam–tali*, istilah Indonesia/Arab); tabel tetap memuat padanan Barat sebagai rujukan (kolom 13-001 dilabeli ulang "Padanan Istilah Barat").
+  - **Susunan Prosa & I'rab Bab 3–17 (31 bahasan)** diseragamkan dengan Bab 0–2: kotak *taqdir* (kata perkiraan disorot `tq-add`) + kartu i'rab `.irab-card` (ramah layar HP), isi tidak berkurang.
+  - **Ditambah 18 tabel "peta pendapat"** di Catatan Perbandingan Ulama tiap bab (diringkas dari paragraf yang ada, tanpa klaim baru).
+  - Hasil: `TOTAL ISSUES: 0`, render `0 / 93` SVG bermasalah, `dist/Sullam al-Munawroq.html` 2,06 MB.
 - [x] **Audit Final & Build 100%**: `python3 shared/cek_mutu.py sullam-al-munawroq --semua --lengkap` → **`TOTAL ISSUES: 0`**; `python3 shared/cek_svg_render.py` (Chromium headless) → **`0 / 93` SVG bermasalah** (20 ragam bentuk unik, 0% `alur`); audit kebersihan layout/konten (0 `.q-x`, 0 `.cards` sempit di `is`, 0 analogi pemrograman); build final `dist/Sullam al-Munawroq.html` (**2,03 MB**, 18/18 bab, 38/38 bahasan, 142/142 bait, 235 pasangan syarah–terjemah 1-ke-1, 75 ayat Al-Qur'an rasm Utsmani, 9 takhrij jujur, 23 `.qayd`, 64 kartu `.qiyas`/`.q-bad`, 145 soal `.qa`, 74 tokoh, + Glosarium 55 istilah & 14 sesat pikir).
 
 ## Progres *Sullam at-Taufiq* (al-Habib 'Abdullah bin Husain bin Thahir) — 1 Jilid Utuh, Bab 0–10, 77/77 Bahasan (SELESAI 100%)
