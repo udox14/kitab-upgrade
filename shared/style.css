@@ -115,14 +115,19 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
 .dalil cite{display:block;font-style:normal;font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);margin-top:4px}
 .tbl{overflow-x:auto;margin:1em 0 1.3em;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 .tbl table{border-collapse:collapse;width:100%;font-size:.9em;line-height:1.5}
-.tbl th{font-family:var(--f-ui);font-size:12.5px;font-weight:700;text-align:left;background:var(--surface-2);color:var(--ink-2);padding:9px 12px;border-bottom:1px solid var(--line)}
-.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+.tbl table:has(tr>:nth-child(5)){min-width:640px}
+.tbl table:has(tr>:nth-child(6)){min-width:740px}
+.tbl table:has(tr>:nth-child(7)){min-width:860px}
+.tbl th{font-family:var(--f-ui);font-size:12.5px;font-weight:700;text-align:left;background:var(--surface-2);color:var(--ink-2);padding:9px 12px;border-bottom:1px solid var(--line);line-height:1.35;text-wrap:balance}
+.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;line-height:1.58;-webkit-hyphens:none;hyphens:none;overflow-wrap:break-word;text-wrap:pretty}
+.tbl td.nw{white-space:nowrap}
 .tbl tr:first-child td{border-top:0}
 .faidah{margin:1.3em 0;padding:14px 18px;background:var(--gold-soft);border-radius:10px}
 .faidah>b{display:block;font-family:var(--f-ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
 .faidah p{margin:0}
 .notes{display:grid;gap:14px}
 .nb{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.nb.nb-k:has(>.kr:first-child){background:transparent;border:0;padding:0}
 .nb h5{font-family:var(--f-ui);font-size:14px;font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px}
 .nb h5::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
 .nb-p h5{color:var(--accent)} .nb-k h5{color:var(--bad)} .nb-m h5{color:var(--gold)} .nb-t h5{color:var(--ink-2)}
@@ -137,7 +142,7 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
 .kr>.k-b{background:color-mix(in srgb,var(--good-soft) 38%,var(--surface));border-left:4px solid var(--good);border-top:1px solid var(--line);padding:13px 18px 15px}
 .k-x{background:var(--bad-soft)} .k-b{background:var(--good-soft)}
 .kr p{margin:0 0 .7em;font-size:.97em;line-height:1.72}
-.kr p:last-child{margin-bottom:0}
+.kr p:last-child,.kr>p{margin-bottom:0}
 .kr>.k-x p{font-size:.96em;line-height:1.6;color:var(--ink)}
 .kr>.k-x p strong{font-weight:600}
 .kr ul,.kr ol{margin:.4em 0 .7em;padding-left:1.3em}.kr ul:last-child,.kr ol:last-child{margin-bottom:0}
@@ -189,10 +194,9 @@ h1.ttl{font-family:var(--f-body);font-weight:700;font-size:calc(1.75rem * var(--
   .matan p{font-size:calc(1.6rem * var(--scale));text-align:right}
   .kr{grid-template-columns:1fr}
   .tbl table:has(tr>:nth-child(4)){min-width:580px}
-  .tbl table:has(tr>:nth-child(4)) td:first-child{min-width:110px}
   .navbtn span{display:none}
   .navbtn{max-width:none}
-  .nb{padding:14px 16px}
+  .nb:not(.nb-k:has(>.kr:first-child)){padding:14px 16px}
   h1.ttl{font-size:calc(1.45rem * var(--scale))}
 }
 .close-nav{display:none!important}
@@ -302,7 +306,6 @@ dialog.vzdlg::backdrop{background:rgba(0,0,0,.5)}
 .tbl td.ar .ai,.tbl td[lang="ar"] .ai{font-size:1em}
 .tbl.cmp td:first-child{font-weight:600;font-family:var(--f-ui);font-size:13px;min-width:6.5em;max-width:14em;overflow-wrap:break-word}
 .tbl td .pill{white-space:normal;border-radius:8px}
-.tbl td{-webkit-hyphens:auto;hyphens:auto}
 @media (max-width:480px){.tbl th,.tbl td{padding:8px 8px}.tbl td.ar,.tbl td[lang="ar"]{font-size:1.35em}.tbl.cmp td:first-child{min-width:5em}.tbl.cmp table{font-size:.84em}.tbl.cmp td:first-child{font-size:12px}}
 .ksl{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:8px;counter-reset:ks}
 .ksl li{counter-increment:ks;position:relative;padding:10px 14px 10px 46px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
