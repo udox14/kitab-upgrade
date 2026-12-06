@@ -173,7 +173,7 @@ print('SVG:', len(items), file=sys.stderr)
 CH = 60
 allres = []
 with sync_playwright() as p:
-    br = p.chromium.launch()
+    br = p.chromium.launch(executable_path=os.environ.get("CHROME") or None)
     pg = br.new_page(viewport={'width': 820, 'height': 900}, device_scale_factor=2)
     for c0 in range(0, len(items), CH):
         chunk = items[c0:c0 + CH]
