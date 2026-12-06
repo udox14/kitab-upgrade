@@ -1,183 +1,318 @@
 {
-  "Al-Akhdari": {
-    "ar": "أَبُو زَيْدٍ عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدٍ الصَّغِيرِ الْأَخْضَرِيُّ",
-    "w": "920–953 H / 983 H",
-    "ket": "Ulama besar bermazhab Maliki asal Biskra (Aljazair), ahli mantiq, balaghah, fikih, dan tasawuf. Menyusun nazham As-Sullam al-Munawraq pada awal Muharram 941 H dalam usia 21 tahun, lalu mensyarahnya sendiri; juga pengarang Al-Jauhar al-Maknun (balaghah), Mukhtashar al-Akhdari (fikih ibadah), dan ad-Durrah al-Baidha' (faraidh). Tahun wafatnya diperselisihkan antara 953 H dan 983 H."
+  "'Ali bin Abi Thalib": {
+    "ar": "أمير المؤمنين علي بن أبي طالب رضي الله عنه",
+    "w": "w. 40 H / 661 M",
+    "ket": "Khalifah keempat kaum Muslimin sekaligus sahabat yang masyhur ketajaman putusan hukum dan kecerdasan hujahnya, termasuk penetapan qiyas hukum cambuk peminum khamar dan kaidah kehati-hatian dalam menghukumi."
   },
-  "Ad-Damanhuri": {
-    "ar": "أَبُو الْمَعَارِفِ شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْمُنْعِمِ الدَّمَنْهُورِيُّ",
-    "w": "1101–1192 H",
-    "ket": "Syaikhul Azhar ke-10 yang menguasai empat mazhab fikih sekaligus (al-Madzahibi) serta ahli mantiq, balaghah, dan kedokteran. Pengarang Idhah al-Mubham min Ma'ani as-Sullam (syarah ringkas paling populer atas As-Sullam al-Munawraq di pesantren dan al-Azhar) dan Hilyat al-Lubb al-Mashun atas Al-Jauhar al-Maknun."
+  "'Umar bin al-Khaththab": {
+    "ar": "أمير المؤمنين عمر بن الخطاب رضي الله عنه",
+    "w": "w. 23 H / 644 M",
+    "ket": "Khalifah kedua kaum Muslimin yang dikenal ketegasan keadilannya dan ketajaman penalaran hukumnya. Suratnya kepada Abu Musa al-Asy'ari menjadi kaidah emas peradilan, pembuktian, dan qiyas dalam Islam."
   },
-  "Al-Malawi": {
-    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْفَتَّاحِ الْمَلَوِيُّ",
-    "w": "1088–1181 H",
-    "ket": "Ulama besar al-Azhar bermazhab Syafi'i dan ahli mantiq terkemuka abad ke-12 H. Beliau menyusun syarah tingkat menengah dan syarah besar atas As-Sullam al-Munawraq yang menjadi rujukan utama para pengajar mantiq serta diberi hasyiyah luas oleh Imam ash-Shabban."
+  "Abu Dawud": {
+    "ar": "الإمام أبو داود سليمان بن الأشعث السجستاني",
+    "w": "202–275 H / 817–889 M",
+    "ket": "Imam ahli hadits penyusun Sunan Abi Dawud, salah satu dari Kutub as-Sittah yang secara khusus menghimpun hadits-hadits hukum dan adab ilmiah."
   },
-  "Ash-Shabban": {
-    "ar": "أَبُو الْعِرْفَانِ مُحَمَّدُ بْنُ عَلِيٍّ الصَّبَّانُ الشَّافِعِيُّ",
-    "w": "w. 1206 H",
-    "ket": "Ulama ensiklopedis al-Azhar di bidang nahwu, balaghah, mantiq, dan 'arudh. Terkenal lewat Hasyiyah ash-Shabban atas Syarh al-Malawi 'ala as-Sullam (yang memuat nazham Mabadi' 'Asyarah yang sangat masyhur) dan Hasyiyah atas Syarh al-Asymuni."
-  },
-  "Al-Bajuri": {
-    "ar": "إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْبَاجُورِيُّ",
-    "w": "1198–1276 H",
-    "ket": "Syaikhul Azhar ke-19 dan ahli tahqiq bermazhab Syafi'i. Hasyiyah beliau atas Syarh al-Akhdari 'ala as-Sullam sangat kaya dengan analisis halus, sebagaimana karya-karyanya yang mendunia di pesantren seperti Tuhfat al-Murid 'ala Jauharat at-Tauhid dan Hasyiyah atas Fath al-Qarib."
-  },
-  "Al-Quwaisini": {
-    "ar": "حَسَنُ بْنُ دَرْوِيشٍ الْقُوَيْسِنِيُّ",
-    "w": "w. 1254 H",
-    "ket": "Syaikhul Azhar ke-17 yang amat dihormati keilmuannya. Syarah beliau atas As-Sullam al-Munawraq (Syarh al-Quwaisini) sangat ringkas, jernih, dan populer dipelajari bersama Hasyiyah al-Bajuri di madrasah dan pesantren."
-  },
-  "Al-Bannani": {
-    "ar": "مُحَمَّدُ بْنُ الْحَسَنِ بْنِ مَسْعُودٍ الْبَنَّانِيُّ",
-    "w": "1133–1194 H",
-    "ket": "Ulama besar bermazhab Maliki dari Fez (Maroko), ahli ushul fikih dan mantiq. Karya beliau Hasyiyah atas Syarh al-Mahalli 'ala Jam'il Jawami' serta catatan atas As-Sullam al-Munawraq menjadi pegangan para penuntut ilmu di Afrika Utara dan Timur Tengah."
-  },
-  "Qaddurah": {
-    "ar": "سَعِيدُ بْنُ إِبْرَاهِيمَ قَدُّورَةُ الْجَزَائِرِيُّ",
-    "w": "979–1066 H",
-    "ket": "Mufti besar Aljazair bermazhab Maliki dan salah satu pensyarah paling awal serta paling otoritatif atas As-Sullam al-Munawraq. Syarah beliau menjadi rujukan utama tradisi mantiq Maghribi dan diberi taqyidat oleh Ahmad al-Lamathi."
-  },
-  "Al-Ghazali": {
-    "ar": "أَبُو حَامِدٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْغَزَالِيُّ",
-    "w": "450–505 H",
-    "ket": "Hujjatul Islam, tokoh kunci yang mengislamkan dan memasyarakatkan ilmu mantiq ke dalam ilmu ushul fikih dan ilmu kalam Ahlussunnah. Pengarang Mi'yar al-'Ilm, Mihakk an-Nazhar, al-Qisthas al-Mustaqim, dan mukadimah mantiq al-Mustashfa yang terkenal dengan ungkapan: 'Siapa yang tidak menguasai mantiq, ilmunya tidak dapat dipercaya sepenuhnya.'"
-  },
-  "Fakhruddin ar-Razi": {
-    "ar": "فَخْرُ الدِّينِ مُحَمَّدُ بْنُ عُمَرَ الرَّازِيُّ",
-    "w": "544–606 H",
-    "ket": "Ulama besar ilmu kalam, tafsir, ushul fikih, dan mantiq yang kerap dijuluki al-Imam di kitab-kitab mantiq. Beliau banyak merumuskan mazhab khas dalam mantiq—termasuk pendapat bahwa tashdiq bersifat murakkab (gabungan empat unsur)—yang selalu diperbandingkan dengan mazhab hukama."
-  },
-  "Al-Katibi": {
-    "ar": "نَجْمُ الدِّينِ عَلِيُّ بْنُ عُمَرَ الْكَاتِبِيُّ الْقَزْوِينِيُّ",
-    "w": "w. 675 H",
-    "ket": "Murid Nashiruddin ath-Thusi dan pengarang ar-Risalah asy-Syamsiyyah fi al-Qawa'id al-Manthiqiyyah, kitab mantiq menengah paling berpengaruh selama tujuh abad yang menjadi sumber perumusan kaidah banyak kitab mantiq belakangan termasuk As-Sullam al-Munawraq."
-  },
-  "Al-Abhari": {
-    "ar": "أَثِيرُ الدِّينِ الْمُفَضَّلُ بْنُ عُمَرَ الْأَبْهَرِيُّ",
-    "w": "w. 663 H",
-    "ket": "Ahli mantiq dan astronomi Muslim pengarang matan Isaghuji, ringkasan mantiq dasar yang berabad-abad menjadi kurikulum awal sebelum atau berdampingan dengan As-Sullam al-Munawraq di dunia Islam."
-  },
-  "As-Sanusi": {
-    "ar": "أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ يُوسُفَ السَّنُوسِيُّ التِّلِمْسَانِيُّ",
-    "w": "832–895 H",
-    "ket": "Ulama besar akidah dan mantiq dari Tlemcen (Aljazair), pengarang Umm al-Barahin dan Mukhtashar al-Manthiq beserta syarahnya. Pemikiran akidah dan mantiq beliau sangat kuat memengaruhi Imam al-Akhdari dan tradisi keilmuan Maghribi."
-  },
-  "Ibnu Sina": {
-    "ar": "أَبُو عَلِيٍّ الْحُسَيْنُ بْنُ عَبْدِ اللهِ بْنُ سِينَا",
-    "w": "370–428 H",
-    "ket": "Pemikir besar dunia Islam yang dijuluki asy-Syaikh ar-Ra'is. Karya mantiqnya dalam asy-Syifa' dan al-Isyarat wat-Tanbihat merumuskan ulang logika klasik secara sistematis, termasuk pengembangan logika proposisi bersyarat (syarthiyyah) dan analisis tajam atas definisi serta silogisme."
-  },
-  "Al-Farabi": {
-    "ar": "أَبُو نَصْرٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْفَارَابِيُّ",
-    "w": "259–339 H",
-    "ket": "Ilmuwan dan ahli mantiq Muslim yang dijuluki al-Mu'allim ats-Tsani (Guru Kedua setelah Aristoteles). Beliau menyusun peristilahan mantiq dalam bahasa Arab, membandingkan mantiq dengan nahwu dalam Ihsha' al-'Ulum, dan menulis syarah luas atas karya-karya logika klasik."
-  },
-  "Ibnu ash-Shalah": {
-    "ar": "أَبُو عَمْرٍو عُثْمَانُ بْنُ عَبْدِ الرَّحْمَنِ ابْنُ الصَّلَاحِ الشَّهْرَزُورِيُّ",
-    "w": "577–643 H",
-    "ket": "Imam ahli hadits dan fikih Syafi'i pengarang Muqaddimah Ibni ash-Shalah. Dalam fatwanya yang masyhur, beliau mengharamkan mempelajari ilmu mantiq karena khawatir ia menjadi pintu masuk filsafat yang merusak akidah—pendapat yang direkam Imam al-Akhdari di Bait 16."
-  },
-  "An-Nawawi": {
-    "ar": "أَبُو زَكَرِيَّا يَحْيَى بْنُ شَرَفٍ النَّوَوِيُّ",
-    "w": "631–676 H",
-    "ket": "Imam besar mazhab Syafi'i, ahli hadits dan fikih pengarang al-Majmu', Minhaj ath-Thalibin, dan Syarh Shahih Muslim. Beliau disebut di Bait 16 As-Sullam bersama Ibnu ash-Shalah dalam pendapat yang melarang mantiq yang bercampur filsafat menyimpang."
-  },
-  "Ibnu Taimiyyah": {
-    "ar": "تَقِيُّ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْحَلِيمِ ابْنُ تَيْمِيَّةَ",
-    "w": "661–728 H",
-    "ket": "Ulama besar bermazhab Hanbali yang menulis kritik mendalam terhadap batasan logika Yunani dalam ar-Radd 'ala al-Manthiqiyyin dan Naqdh al-Manthiq. Beliau menyoroti bahwa definisi hakiki (hadd tam) sangat sulit dicapai dan bahwa banyak pengetahuan diperoleh langsung lewat fitrah dan pengamatan tanpa harus selalu memakai silogisme formal."
-  },
-  "As-Suyuthi": {
-    "ar": "جَلَالُ الدِّينِ عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ السُّيُوطِيُّ",
-    "w": "849–911 H",
-    "ket": "Ulama ensiklopedis bermazhab Syafi'i yang menulis puluhan bidang ilmu. Dalam persoalan hukum mantiq, beliau mengkritik keras mantiq filsafat lewat Shaul al-Manthiq dan meringkas karya Ibnu Taimiyyah menjadi Jahd al-Qarihah."
-  },
-  "Al-Qarafi": {
-    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ إِدْرِيسَ الْقَرَافِيُّ",
-    "w": "626–684 H",
-    "ket": "Imam besar mazhab Maliki dan ahli ushul fikih pengarang al-Furuq serta Tanqih al-Fushul. Beliau amat mahir menerapkan perangkat mantiq—seperti batas definisi, perbedaan kull–kulliyyah, dan syarat qiyas—untuk membedakan kaidah-kaidah fikih yang tampak serupa."
-  },
-  "Al-Asy'ari": {
-    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ إِسْمَاعِيلَ الْأَشْعَرِيُّ",
-    "w": "260–324 H",
-    "ket": "Imam Ahlussunnah wal Jama'ah yang merumuskan hujjah akidah berdasarkan Al-Qur'an, Sunnah, dan penalaran akal sehat. Dalam bab hubungan premis dan kesimpulan (Bait 118–119), mazhab beliau menegaskan bahwa Allahlah pencipta ilmu tentang kesimpulan melalui hukum kebiasaan ('adi), bukan daya mandiri premis."
-  },
-  "Al-Maturidi": {
-    "ar": "أَبُو مَنْصُورٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْمَاتُرِيدِيُّ",
-    "w": "w. 333 H",
-    "ket": "Imam Ahlussunnah wal Jama'ah dari Samarkand pengarang Kitab at-Tauhid dan Ta'wilat Ahlis Sunnah. Beliau menekankan keselarasan antara wahyu dan akal sehat serta membedakan tegas antara sebab kebiasaan dan penciptaan hakiki yang hanya milik Allah."
-  },
-  "Al-Juwayni": {
-    "ar": "إِمَامُ الْحَرَمَيْنِ أَبُو الْمَعَالِي عَبْدُ الْمَلِكِ الْجُوَيْنِيُّ",
-    "w": "419–478 H",
-    "ket": "Ulama besar Syafi'iyyah dan Asy'ariyyah, guru Imam al-Ghazali, pengarang al-Burhan fi Ushul al-Fiqh dan al-Irsyad. Beliau turut meletakkan dasar-dasar penalaran istidlal dan pembahasan ilmu dharuri–nazhari dalam ilmu kalam dan ushul fikih."
-  },
-  "At-Taftazani": {
-    "ar": "سَعْدُ الدِّينِ مَسْعُودُ بْنُ عُمَرَ التَّفْتَازَانِيُّ",
-    "w": "722–793 H",
-    "ket": "Ulama tahqiq lintas ilmu (mantiq, balaghah, ushul fikih, dan akidah), pengarang Tahdzib al-Manthiq wal-Kalam dan Syarh asy-Syamsiyyah. Ketelitian beliau dalam membedah definisi, qadhiyyah, dan syarat syakal menjadi rujukan pokok para pensyarah As-Sullam."
-  },
-  "Asy-Syarif al-Jurjani": {
-    "ar": "عَلِيُّ بْنُ مُحَمَّدٍ الشَّرِيفُ الْجُرْجَانِيُّ",
-    "w": "740–816 H",
-    "ket": "Ulama besar ahli definisi dan mantiq pengarang at-Ta'rifat serta Hasyiyah atas Quthbuddin ar-Razi atas asy-Syamsiyyah (al-Mir). Karya beliau amat sering dirujuk para pensyarah As-Sullam dalam merumuskan batasan istilah yang presisi."
-  },
-  "Quthbuddin ar-Razi": {
-    "ar": "قُطْبُ الدِّينِ مُحَمَّدُ بْنُ مُحَمَّدٍ الرَّازِيُّ التَّحْتَانِيُّ",
-    "w": "694–766 H",
-    "ket": "Ahli mantiq terkemuka pengarang Tahrir al-Qawa'id al-Manthiqiyyah (syarah paling terkenal atas ar-Risalah asy-Syamsiyyah). Beliau dikenal dengan ketajaman membedah mazhab hukama melawan mazhab Fakhruddin ar-Razi tentang hakikat tashdiq dan qiyas."
-  },
-  "As-Sirafi": {
-    "ar": "أَبُو سَعِيدٍ الْحَسَنُ بْنُ عَبْدِ اللهِ السِّيرَافِيُّ",
-    "w": "284–368 H",
-    "ket": "Imam ahli nahwu dan bahasa Arab di Baghdad yang masyhur lewat debat terbuka melawan Matta bin Yunus (326 H) tentang hubungan logika Yunani dan tata bahasa Arab, sebagaimana direkam Abu Hayyan at-Tauhidi dalam al-Imta' wal-Mu'anasah."
-  },
-  "Matta bin Yunus": {
-    "ar": "أَبُو بِشْرٍ مَتَّى بْنُ يُونُسَ الْقُنَّائِيُّ",
-    "w": "w. 328 H",
-    "ket": "Penerjemah dan pengajar mantiq aliran Baghdad (guru al-Farabi) yang mempertahankan kedudukan logika sebagai timbangan universal akal dalam perdebatan historisnya bersama Abu Sa'id as-Sirafi."
+  "Abu Hanifah": {
+    "ar": "أَبُو حَنِيفَةَ النُّعْمَانُ بْنُ ثَابِتٍ",
+    "w": "80–150 H",
+    "ket": "Imam besar pendiri mazhab Hanafi yang masyhur dengan ketajaman qiyas, istihsan, dan perincian dalalah lafaz (*'ibarah, isyarah, dalalah, iqtidha'*) yang sering dijadikan teladan ketelitian nalar oleh para ahli ushul dan mantiq."
   },
   "Abu Hayyan at-Tauhidi": {
     "ar": "أَبُو حَيَّانَ عَلِيُّ بْنُ مُحَمَّدٍ التَّوْحِيدِيُّ",
     "w": "w. 414 H",
     "ket": "Sastrawan dan cendekiawan Muslim abad ke-4 H pengarang al-Imta' wal-Mu'anasah yang mendokumentasikan secara utuh perdebatan terkenal antara Abu Sa'id as-Sirafi (nahwu) dan Matta bin Yunus (mantiq)."
   },
+  "Abu Hurairah": {
+    "ar": "الصحابي الجليل أبو هريرة عبد الرحمن بن صخر الدوسي",
+    "w": "w. 59 H / 679 M",
+    "ket": "Sahabat Nabi Muhammad ﷺ yang paling banyak meriwayatkan hadits berkat ketekunannya menyertai majelis Rasulullah ﷺ dan doa beliau agar hafalannya kuat dan terjaga."
+  },
+  "Ad-Damanhuri": {
+    "ar": "أَبُو الْمَعَارِفِ شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْمُنْعِمِ الدَّمَنْهُورِيُّ",
+    "w": "1101–1192 H",
+    "ket": "Syaikhul Azhar ke-10 yang menguasai empat mazhab fikih sekaligus (al-Madzahibi) serta ahli mantiq, balaghah, dan kedokteran. Pengarang Idhah al-Mubham min Ma'ani as-Sullam (syarah ringkas paling populer atas As-Sullam al-Munawraq di pesantren dan al-Azhar) dan Hilyat al-Lubb al-Mashun atas Al-Jauhar al-Maknun."
+  },
+  "Al-Abhari": {
+    "ar": "أَثِيرُ الدِّينِ الْمُفَضَّلُ بْنُ عُمَرَ الْأَبْهَرِيُّ",
+    "w": "w. 663 H",
+    "ket": "Ahli mantiq dan astronomi Muslim pengarang matan Isaghuji, ringkasan mantiq dasar yang berabad-abad menjadi kurikulum awal sebelum atau berdampingan dengan As-Sullam al-Munawraq di dunia Islam."
+  },
+  "Al-Akhdari": {
+    "ar": "أَبُو زَيْدٍ عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدٍ الصَّغِيرِ الْأَخْضَرِيُّ",
+    "w": "920–953 H / 983 H",
+    "ket": "Ulama besar bermazhab Maliki asal Biskra (Aljazair), ahli mantiq, balaghah, fikih, dan tasawuf. Menyusun nazham As-Sullam al-Munawraq pada awal Muharram 941 H dalam usia 21 tahun, lalu mensyarahnya sendiri; juga pengarang Al-Jauhar al-Maknun (balaghah), Mukhtashar al-Akhdari (fikih ibadah), dan ad-Durrah al-Baidha' (faraidh). Tahun wafatnya diperselisihkan antara 953 H dan 983 H."
+  },
+  "Al-Amidi": {
+    "ar": "الإمام سيف الدين علي بن محمد الآمدي",
+    "w": "551–631 H / 1156–1233 M",
+    "ket": "Ulama besar mazhab Syafi'i dalam ushul fikih, ilmu kalam, dan mantiq, pengarang al-Ihkam fi Ushul al-Ahkam dan Abkar al-Afkar. Terkenal amat sistematis dalam menyusun dalil dan membedah kesalahan argumen."
+  },
+  "Al-Asy'ari": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ إِسْمَاعِيلَ الْأَشْعَرِيُّ",
+    "w": "260–324 H",
+    "ket": "Imam Ahlussunnah wal Jama'ah yang merumuskan hujjah akidah berdasarkan Al-Qur'an, Sunnah, dan penalaran akal sehat. Dalam bab hubungan premis dan kesimpulan (Bait 118–119), mazhab beliau menegaskan bahwa Allahlah pencipta ilmu tentang kesimpulan melalui hukum kebiasaan ('adi), bukan daya mandiri premis."
+  },
+  "Al-Baidhawi": {
+    "ar": "الإمام ناصر الدين عبد الله بن عمر البيضاوي",
+    "w": "w. 685 H / 1286 M",
+    "ket": "Ulama besar mazhab Syafi'i dalam tafsir, ushul fikih, dan ilmu kalam asal Persia, pengarang Anwar at-Tanzil, Minhaj al-Wushul, dan Thawali' al-Anwar. Dirujuk Imam ad-Damanhuri dalam pembahasan mantiq dan istilah ilmu kalam."
+  },
+  "Al-Bajuri": {
+    "ar": "إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْبَاجُورِيُّ",
+    "w": "1198–1276 H",
+    "ket": "Syaikhul Azhar ke-19 dan ahli tahqiq bermazhab Syafi'i. Hasyiyah beliau atas Syarh al-Akhdari 'ala as-Sullam sangat kaya dengan analisis halus, sebagaimana karya-karyanya yang mendunia di pesantren seperti Tuhfat al-Murid 'ala Jauharat at-Tauhid dan Hasyiyah atas Fath al-Qarib."
+  },
+  "Al-Bannani": {
+    "ar": "مُحَمَّدُ بْنُ الْحَسَنِ بْنِ مَسْعُودٍ الْبَنَّانِيُّ",
+    "w": "1133–1194 H",
+    "ket": "Ulama besar bermazhab Maliki dari Fez (Maroko), ahli ushul fikih dan mantiq. Karya beliau Hasyiyah atas Syarh al-Mahalli 'ala Jam'il Jawami' serta catatan atas As-Sullam al-Munawraq menjadi pegangan para penuntut ilmu di Afrika Utara dan Timur Tengah."
+  },
+  "Al-Baqillani": {
+    "ar": "القاضي أبو بكر محمد بن الطيب الباقلاني",
+    "w": "338–403 H / 950–1013 M",
+    "ket": "Qadhi dan ulama besar mazhab Maliki sekaligus pengembang utama ilmu kalam Asy'ariyyah serta ushul fikih. Karyanya at-Tamhid dan at-Taqrib wal-Irsyad menjadi rujukan penting tentang dalil akal, definisi, dan pembatalan argumen keliru."
+  },
+  "Al-Farabi": {
+    "ar": "أَبُو نَصْرٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْفَارَابِيُّ",
+    "w": "259–339 H",
+    "ket": "Ilmuwan dan ahli mantiq Muslim yang dijuluki al-Mu'allim ats-Tsani (Guru Kedua setelah Aristoteles). Beliau menyusun peristilahan mantiq dalam bahasa Arab, membandingkan mantiq dengan nahwu dalam Ihsha' al-'Ulum, dan menulis syarah luas atas karya-karya logika klasik."
+  },
+  "Al-Ghazali": {
+    "ar": "أَبُو حَامِدٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْغَزَالِيُّ",
+    "w": "450–505 H",
+    "ket": "Hujjatul Islam, tokoh kunci yang mengislamkan dan memasyarakatkan ilmu mantiq ke dalam ilmu ushul fikih dan ilmu kalam Ahlussunnah. Pengarang Mi'yar al-'Ilm, Mihakk an-Nazhar, al-Qisthas al-Mustaqim, dan mukadimah mantiq al-Mustashfa yang terkenal dengan ungkapan: 'Siapa yang tidak menguasai mantiq, ilmunya tidak dapat dipercaya sepenuhnya.'"
+  },
+  "Al-Juwayni": {
+    "ar": "إِمَامُ الْحَرَمَيْنِ أَبُو الْمَعَالِي عَبْدُ الْمَلِكِ الْجُوَيْنِيُّ",
+    "w": "419–478 H",
+    "ket": "Ulama besar Syafi'iyyah dan Asy'ariyyah, guru Imam al-Ghazali, pengarang al-Burhan fi Ushul al-Fiqh dan al-Irsyad. Beliau turut meletakkan dasar-dasar penalaran istidlal dan pembahasan ilmu dharuri–nazhari dalam ilmu kalam dan ushul fikih."
+  },
+  "Al-Katibi": {
+    "ar": "نَجْمُ الدِّينِ عَلِيُّ بْنُ عُمَرَ الْكَاتِبِيُّ الْقَزْوِينِيُّ",
+    "w": "w. 675 H",
+    "ket": "Murid Nashiruddin ath-Thusi dan pengarang ar-Risalah asy-Syamsiyyah fi al-Qawa'id al-Manthiqiyyah, kitab mantiq menengah paling berpengaruh selama tujuh abad yang menjadi sumber perumusan kaidah banyak kitab mantiq belakangan termasuk As-Sullam al-Munawraq."
+  },
+  "Al-Khabishi": {
+    "ar": "العلامة عبيد الله بن فضل الله الخبيصي",
+    "w": "w. sekitar 950 H / 1543 M",
+    "ket": "Ulama mantiq terkemuka pengarang at-Tadzhib syarah atas Tahdzib al-Manthiq karya at-Taftazani, yang dipelajari luas di pesantren dan madrasah Islam sejajar dengan syarah-syarah As-Sullam."
+  },
+  "Al-Khunaji": {
+    "ar": "القاضي أفضل الدين محمد بن ناماور الخونجي",
+    "w": "590–646 H / 1194–1248 M",
+    "ket": "Tokoh pembaru ilmu mantiq muta'akhkhirin yang pernah menjabat Qadhi al-Qudhat di Mesir, pengarang Kasyf al-Asrar dan al-Jumal. Rumusannya tentang qadhiyyah muwajjahah, 'aks, dan syakal qiyas memengaruhi al-Katibi hingga al-Akhdari."
+  },
+  "Al-Kindi": {
+    "ar": "أبو يوسف يعقوب بن إسحاق الكندي",
+    "w": "185–256 H / 801–873 M",
+    "ket": "Ilmuwan Muslim awal di Baghdad yang berperan merintis penerjemahan dan perumusan istilah Arab bagi cabang-cabang ilmu akal, matematika, dan mantiq pada masa Abbasiyah."
+  },
+  "Al-Malawi": {
+    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْفَتَّاحِ الْمَلَوِيُّ",
+    "w": "1088–1181 H",
+    "ket": "Ulama besar al-Azhar bermazhab Syafi'i dan ahli mantiq terkemuka abad ke-12 H. Beliau menyusun syarah tingkat menengah dan syarah besar atas As-Sullam al-Munawraq yang menjadi rujukan utama para pengajar mantiq serta diberi hasyiyah luas oleh Imam ash-Shabban."
+  },
+  "Al-Maturidi": {
+    "ar": "أَبُو مَنْصُورٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْمَاتُرِيدِيُّ",
+    "w": "w. 333 H",
+    "ket": "Imam Ahlussunnah wal Jama'ah dari Samarkand pengarang Kitab at-Tauhid dan Ta'wilat Ahlis Sunnah. Beliau menekankan keselarasan antara wahyu dan akal sehat serta membedakan tegas antara sebab kebiasaan dan penciptaan hakiki yang hanya milik Allah."
+  },
+  "Al-Qarafi": {
+    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ إِدْرِيسَ الْقَرَافِيُّ",
+    "w": "626–684 H",
+    "ket": "Imam besar mazhab Maliki dan ahli ushul fikih pengarang al-Furuq serta Tanqih al-Fushul. Beliau amat mahir menerapkan perangkat mantiq—seperti batas definisi, perbedaan kull–kulliyyah, dan syarat qiyas—untuk membedakan kaidah-kaidah fikih yang tampak serupa."
+  },
+  "Al-Qazwini": {
+    "ar": "جَلَالُ الدِّينِ مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ الْخَطِيبُ الْقَزْوِينِيُّ",
+    "w": "666–739 H",
+    "ket": "Imam besar ilmu balaghah pengarang Talkhish al-Miftah dan al-Idhah. Pembahasan beliau tentang khabar–insya' serta bara'at al-istihlal menjadi rujukan ketika membedah sisi keindahan bahasa bait-bait As-Sullam."
+  },
+  "Al-Quwaisini": {
+    "ar": "حَسَنُ بْنُ دَرْوِيشٍ الْقُوَيْسِنِيُّ",
+    "w": "w. 1254 H",
+    "ket": "Syaikhul Azhar ke-17 yang amat dihormati keilmuannya. Syarah beliau atas As-Sullam al-Munawraq (Syarh al-Quwaisini) sangat ringkas, jernih, dan populer dipelajari bersama Hasyiyah al-Bajuri di madrasah dan pesantren."
+  },
+  "Al-Urmawi": {
+    "ar": "القاضي سراج الدين محمود بن أبي بكر الأرموي",
+    "w": "594–682 H / 1198–1283 M",
+    "ket": "Ulama mantiq, ushul fikih, dan qadhi besar mazhab Syafi'i asal Urmia, pengarang Mathali' al-Anwar dalam ilmu mantiq yang banyak disyarah dan menjadi bahan perbandingan para pensyarah As-Sullam."
+  },
+  "An-Nasa'i": {
+    "ar": "الإمام أبو عبد الرحمن أحمد بن شعيب النسائي",
+    "w": "215–303 H / 830–915 M",
+    "ket": "Imam ahli hadits yang sangat teliti dalam kritik perawi, penyusun as-Sunan al-Kubra dan as-Sunan ash-Shughra (al-Mujtaba) yang termasuk Kutub as-Sittah."
+  },
+  "An-Nawawi": {
+    "ar": "أَبُو زَكَرِيَّا يَحْيَى بْنُ شَرَفٍ النَّوَوِيُّ",
+    "w": "631–676 H",
+    "ket": "Imam besar mazhab Syafi'i, ahli hadits dan fikih pengarang al-Majmu', Minhaj ath-Thalibin, dan Syarh Shahih Muslim. Beliau disebut di Bait 16 As-Sullam bersama Ibnu ash-Shalah dalam pendapat yang melarang mantiq yang bercampur filsafat menyimpang."
+  },
   "Aristoteles": {
     "ar": "أَرِسْطُوطَالِيسُ (الْمُعَلِّمُ الْأَوَّلُ)",
     "w": "384–322 SM",
     "ket": "Filsuf Yunani yang dijuluki al-Mu'allim al-Awwal karena menjadi perumus sistematis pertama ilmu mantiq (Organon: Kategori, Penafsiran, Analitika Prior & Posterior, Topika, dan Sanggahan Sofis). Ia bukan pencipta akal sehat, melainkan penyusun kaidahnya menjadi disiplin ilmu."
   },
-  "Porphyry": {
-    "ar": "فُرْفُورْيُوسُ الصُّورِيُّ",
-    "w": "234–305 M",
-    "ket": "Pemikir asal Tirus yang menulis Eisagoge (Pengantar atas Kategori Aristoteles), kitab yang membakukan pembahasan lima kulliyyat (jins, nau', fashl, khashshah, 'aradh 'amm) yang kemudian diadaptasi dalam tradisi mantiq Islam."
+  "As-Saja'i": {
+    "ar": "العلامة شهاب الدين أحمد بن أحمد السجاعي",
+    "w": "w. 1197 H / 1783 M",
+    "ket": "Ulama terkemuka al-Azhar mazhab Syafi'i, penulis banyak syarah dan hasyiyah ilmu alat di Mesir abad ke-12 H, termasuk syarah dan catatan penting atas kitab-kitab mantiq dan nahwu."
   },
-  "Galen": {
-    "ar": "جَالِينُوسُ",
-    "w": "129–216 M",
-    "ket": "Dokter dan pemikir logika klasik (disebut Jalinus dalam literatur Arab) yang secara tradisional sering dinisbati perumusan syakal keempat silogisme di luar tiga syakal yang dibahas Aristoteles."
+  "As-Sanusi": {
+    "ar": "أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ يُوسُفَ السَّنُوسِيُّ التِّلِمْسَانِيُّ",
+    "w": "832–895 H",
+    "ket": "Ulama besar akidah dan mantiq dari Tlemcen (Aljazair), pengarang Umm al-Barahin dan Mukhtashar al-Manthiq beserta syarahnya. Pemikiran akidah dan mantiq beliau sangat kuat memengaruhi Imam al-Akhdari dan tradisi keilmuan Maghribi."
   },
-  "Ibnu Hazm": {
-    "ar": "أَبُو مُحَمَّدٍ عَلِيُّ بْنُ أَحْمَدَ ابْنُ حَزْمٍ الْأَنْدَلُسِيُّ",
-    "w": "384–456 H",
-    "ket": "Ulama besar Andalusia pengarang al-Ihkam fi Ushul al-Ahkam dan at-Taqrib li-Hadd al-Manthiq. Beliau termasuk ulama awal yang menjelaskan ilmu mantiq dengan contoh-contoh fikih dan bahasa Arab yang mudah dipahami serta teliti meneliti derajat riwayat."
+  "As-Sirafi": {
+    "ar": "أَبُو سَعِيدٍ الْحَسَنُ بْنُ عَبْدِ اللهِ السِّيرَافِيُّ",
+    "w": "284–368 H",
+    "ket": "Imam ahli nahwu dan bahasa Arab di Baghdad yang masyhur lewat debat terbuka melawan Matta bin Yunus (326 H) tentang hubungan logika Yunani dan tata bahasa Arab, sebagaimana direkam Abu Hayyan at-Tauhidi dalam al-Imta' wal-Mu'anasah."
   },
-  "Ibnu 'Abdil Barr": {
-    "ar": "أَبُو عُمَرَ يُوسُفُ بْنُ عَبْدِ اللهِ ابْنُ عَبْدِ الْبَرِّ",
-    "w": "368–463 H",
-    "ket": "Imam ahli hadits dan fikih Maliki dari Andalusia, pengarang at-Tamhid dan Jami' Bayan al-'Ilm wa Fadhlih. Beliau masyhur dengan ketelitiannya menakhrij riwayat-riwayat populer tentang ilmu dan sahabat."
+  "As-Subki": {
+    "ar": "الإمام تاج الدين عبد الوهاب بن علي السبكي",
+    "w": "727–771 H / 1327–1370 M",
+    "ket": "Ulama besar mazhab Syafi'i pengarang Jam' al-Jawami' dalam ushul fikih dan Thabaqat asy-Syafi'iyyah al-Kubra. Menegaskan pandangan moderat mengenai hukum mempelajari mantiq bagi penuntut ilmu yang telah kokoh iman dan Al-Qur'annya."
+  },
+  "As-Suyuthi": {
+    "ar": "جَلَالُ الدِّينِ عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ السُّيُوطِيُّ",
+    "w": "849–911 H",
+    "ket": "Ulama ensiklopedis bermazhab Syafi'i yang menulis puluhan bidang ilmu. Dalam persoalan hukum mantiq, beliau mengkritik keras mantiq filsafat lewat Shaul al-Manthiq dan meringkas karya Ibnu Taimiyyah menjadi Jahd al-Qarihah."
+  },
+  "Ash-Shabban": {
+    "ar": "أَبُو الْعِرْفَانِ مُحَمَّدُ بْنُ عَلِيٍّ الصَّبَّانُ الشَّافِعِيُّ",
+    "w": "w. 1206 H",
+    "ket": "Ulama ensiklopedis al-Azhar di bidang nahwu, balaghah, mantiq, dan 'arudh. Terkenal lewat Hasyiyah ash-Shabban atas Syarh al-Malawi 'ala as-Sullam (yang memuat nazham Mabadi' 'Asyarah yang sangat masyhur) dan Hasyiyah atas Syarh al-Asymuni."
   },
   "Asy-Syafi'i": {
     "ar": "أَبُو عَبْدِ اللهِ مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ",
     "w": "150–204 H",
     "ket": "Imam pendiri mazhab Syafi'i dan perumus sistematis pertama ilmu ushul fikih lewat kitab ar-Risalah. Kaidah dalalah lafaz, 'amm–khash, dan qiyas syar'i yang beliau bangun erat beririsan dengan penalaran dalam ilmu mantiq."
   },
-  "Abu Hanifah": {
-    "ar": "أَبُو حَنِيفَةَ النُّعْمَانُ بْنُ ثَابِتٍ",
-    "w": "80–150 H",
-    "ket": "Imam besar pendiri mazhab Hanafi yang masyhur dengan ketajaman qiyas, istihsan, dan perincian dalalah lafaz (*'ibarah, isyarah, dalalah, iqtidha'*) yang sering dijadikan teladan ketelitian nalar oleh para ahli ushul dan mantiq."
+  "Asy-Syarif al-Jurjani": {
+    "ar": "عَلِيُّ بْنُ مُحَمَّدٍ الشَّرِيفُ الْجُرْجَانِيُّ",
+    "w": "740–816 H",
+    "ket": "Ulama besar ahli definisi dan mantiq pengarang at-Ta'rifat serta Hasyiyah atas Quthbuddin ar-Razi atas asy-Syamsiyyah (al-Mir). Karya beliau amat sering dirujuk para pensyarah As-Sullam dalam merumuskan batasan istilah yang presisi."
+  },
+  "Asy-Syathibi": {
+    "ar": "الإمام أبو إسحاق إبراهيم بن موسى الشاطبي",
+    "w": "w. 790 H / 1388 M",
+    "ket": "Ulama ushul fikih mazhab Maliki asal Granada, pengarang kitab agung al-Muwafaqat yang merumuskan metode istiqra' ma'nawi (induksi menyeluruh atas dalil-dalil syariat) untuk menetapkan maqashid asy-syari'ah secara qath'i."
+  },
+  "At-Taftazani": {
+    "ar": "سَعْدُ الدِّينِ مَسْعُودُ بْنُ عُمَرَ التَّفْتَازَانِيُّ",
+    "w": "722–793 H",
+    "ket": "Ulama tahqiq lintas ilmu (mantiq, balaghah, ushul fikih, dan akidah), pengarang Tahdzib al-Manthiq wal-Kalam dan Syarh asy-Syamsiyyah. Ketelitian beliau dalam membedah definisi, qadhiyyah, dan syarat syakal menjadi rujukan pokok para pensyarah As-Sullam."
+  },
+  "At-Tirmidzi": {
+    "ar": "الإمام أبو عيسى محمد بن عيسى الترمذي",
+    "w": "209–279 H / 824–892 M",
+    "ket": "Imam ahli hadits penyusun Jami' at-Tirmidzi (Sunan at-Tirmidzi) dan asy-Syama'il al-Muhammadiyyah, yang masyhur karena menjelaskan derajat riwayat serta pendapat para fuqaha di bawah tiap hadits."
+  },
+  "Az-Zarkasyi": {
+    "ar": "الإمام بدر الدين محمد بن بهادر الزركشي",
+    "w": "745–794 H / 1344–1392 M",
+    "ket": "Ulama besar mazhab Syafi'i pengarang al-Bahr al-Muhith dalam ushul fikih dan al-Burhan fi 'Ulum al-Qur'an, yang kerap membandingkan pemakaian istilah dalalah, definisi, dan qiyas antara ahli mantiq dan ahli ushul."
+  },
+  "Fakhruddin ar-Razi": {
+    "ar": "فَخْرُ الدِّينِ مُحَمَّدُ بْنُ عُمَرَ الرَّازِيُّ",
+    "w": "544–606 H",
+    "ket": "Ulama besar ilmu kalam, tafsir, ushul fikih, dan mantiq yang kerap dijuluki al-Imam di kitab-kitab mantiq. Beliau banyak merumuskan mazhab khas dalam mantiq—termasuk pendapat bahwa tashdiq bersifat murakkab (gabungan empat unsur)—yang selalu diperbandingkan dengan mazhab hukama."
+  },
+  "Galen": {
+    "ar": "جَالِينُوسُ",
+    "w": "129–216 M",
+    "ket": "Dokter dan pemikir logika klasik (disebut Jalinus dalam literatur Arab) yang secara tradisional sering dinisbati perumusan syakal keempat silogisme di luar tiga syakal yang dibahas Aristoteles."
+  },
+  "George Boole": {
+    "ar": "جُورْج بُول",
+    "w": "1815–1864 M",
+    "ket": "Ahli matematika dan logika Inggris yang merumuskan aljabar logika modern (The Laws of Thought), menerjemahkan proposisi dan penyimpulan klasik ke dalam simbol-simbol yang presisi."
+  },
+  "Gottlob Frege": {
+    "ar": "غُوتْلُوب فْرِيغِه",
+    "w": "1848–1925 M",
+    "ket": "Ahli logika dan matematika Jerman perintis logika predikat modern (Begriffsschrift), yang memperluas jangkauan analisis proposisi relasional di luar batas silogisme klasik."
+  },
+  "Ibnu 'Abbas": {
+    "ar": "الصحابي الجليل عبد الله بن عباس",
+    "w": "3 SH–68 H / 619–687 M",
+    "ket": "Sepupu Rasulullah ﷺ yang bergelar Tarjuman al-Qur'an dan Hibr al-Ummah. Dikenal amat tajam dalam istinbath hukum, perdebatan ilmiah dengan kaum Khawarij, serta ketelitian memahami konteks ayat."
+  },
+  "Ibnu 'Abdil Barr": {
+    "ar": "أَبُو عُمَرَ يُوسُفُ بْنُ عَبْدِ اللهِ ابْنُ عَبْدِ الْبَرِّ",
+    "w": "368–463 H",
+    "ket": "Imam ahli hadits dan fikih Maliki dari Andalusia, pengarang at-Tamhid dan Jami' Bayan al-'Ilm wa Fadhlih. Beliau masyhur dengan ketelitiannya menakhrij riwayat-riwayat populer tentang ilmu dan sahabat."
+  },
+  "Ibnu Hajar al-Asqalani": {
+    "ar": "الحافظ شهاب الدين أحمد بن علي بن حجر العسقلاني",
+    "w": "773–852 H / 1372–1449 M",
+    "ket": "Amirul Mu'minin fil-Hadits dan penulis Fath al-Bari syarah Shahih al-Bukhari serta Nukhbat al-Fikar. Rujukan utama dalam tahqiq sanad dan matan hadits yang dikutip para pensyarah kitab ilmu alat."
+  },
+  "Ibnu Hajar al-Haitami": {
+    "ar": "الإمام شهاب الدين أحمد بن محمد بن حجر الهيتمي",
+    "w": "909–974 H / 1504–1567 M",
+    "ket": "Ulama besar mazhab Syafi'i mufti Makkah, pengarang Tuhfat al-Muhtaj dan al-Fatawa al-Fiqhiyyah al-Kubra. Membahas pula hukum mempelajari ilmu alat dan etika perdebatan ilmiah di kalangan penuntut ilmu."
+  },
+  "Ibnu Hazm": {
+    "ar": "أَبُو مُحَمَّدٍ عَلِيُّ بْنُ أَحْمَدَ ابْنُ حَزْمٍ الْأَنْدَلُسِيُّ",
+    "w": "384–456 H",
+    "ket": "Ulama besar Andalusia pengarang al-Ihkam fi Ushul al-Ahkam dan at-Taqrib li-Hadd al-Manthiq. Beliau termasuk ulama awal yang menjelaskan ilmu mantiq dengan contoh-contoh fikih dan bahasa Arab yang mudah dipahami serta teliti meneliti derajat riwayat."
+  },
+  "Ibnu Khaldun": {
+    "ar": "العلامة عبد الرحمن بن محمد بن خلدون",
+    "w": "732–808 H / 1332–1406 M",
+    "ket": "Sejarawan, qadhi Maliki, dan pemikir sosial asal Tunisia, pengarang al-Muqaddimah. Menguraikan sejarah perkembangan ilmu mantiq di dunia Islam dari tradisi mutaqaddimin hingga muta'akhkhirin serta batas kegunaan silogisme bagi ilmu nyata."
+  },
+  "Ibnu Majah": {
+    "ar": "الإمام أبو عبد الله محمد بن يزيد بن ماجه القزويني",
+    "w": "209–273 H / 824–887 M",
+    "ket": "Imam ahli hadits asal Qazwin, penyusun Sunan Ibni Majah yang memuat banyak riwayat mengenai keutamaan menuntut ilmu, adab belajar, dan hukum-hukum syariat."
+  },
+  "Ibnu Malik": {
+    "ar": "جَمَالُ الدِّينِ مُحَمَّدُ بْنُ عَبْدِ اللهِ ابْنُ مَالِكٍ الطَّائِيُّ",
+    "w": "600–672 H",
+    "ket": "Imam nahwu Andalusia pengarang Alfiyah Ibnu Malik. Kaidah-kaidah nahwu beliau sering dirujuk saat membedah susunan prosa dan i'rab bait-bait As-Sullam al-Munawraq."
+  },
+  "Ibnu Mas'ud": {
+    "ar": "الصحابي الجليل عبد الله بن مسعود الهذلي",
+    "w": "w. 32 H / 653 M",
+    "ket": "Sahabat senior ahli Al-Qur'an dan fikih yang diutus ke Kufah untuk mengajar. Ucapan dan metode penalaran hukumnya menjadi salah satu fondasi utama madrasah fikih Kufah."
+  },
+  "Ibnu Qudamah": {
+    "ar": "الإمام موفق الدين عبد الله بن أحمد بن قدامة المقدسي",
+    "w": "541–620 H / 1147–1223 M",
+    "ket": "Ulama besar mazhab Hanbali pengarang al-Mughni dan Raudhat an-Nazhir. Seperti al-Ghazali, beliau membuka kitab ushul fikihnya dengan mukadimah ilmu mantiq untuk melatih ketelitian definisi dan istidlal."
+  },
+  "Ibnu Rusyd": {
+    "ar": "القاضي أبو الوليد محمد بن أحمد بن رشد الحفيد",
+    "w": "520–595 H / 1126–1198 M",
+    "ket": "Qadhi agung Cordoba, pakar fikih Maliki pengarang Bidayat al-Mujtahid sekaligus pensyarah utama karya-karya mantiq Aristoteles di dunia Islam. Karyanya Talkhish al-Manthiq membedah qiyas, burhan, dan mughalathah secara mendalam."
+  },
+  "Ibnu Sina": {
+    "ar": "أَبُو عَلِيٍّ الْحُسَيْنُ بْنُ عَبْدِ اللهِ بْنُ سِينَا",
+    "w": "370–428 H",
+    "ket": "Pemikir besar dunia Islam yang dijuluki asy-Syaikh ar-Ra'is. Karya mantiqnya dalam asy-Syifa' dan al-Isyarat wat-Tanbihat merumuskan ulang logika klasik secara sistematis, termasuk pengembangan logika proposisi bersyarat (syarthiyyah) dan analisis tajam atas definisi serta silogisme."
+  },
+  "Ibnu Taimiyyah": {
+    "ar": "تَقِيُّ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْحَلِيمِ ابْنُ تَيْمِيَّةَ",
+    "w": "661–728 H",
+    "ket": "Ulama besar bermazhab Hanbali yang menulis kritik mendalam terhadap batasan logika Yunani dalam ar-Radd 'ala al-Manthiqiyyin dan Naqdh al-Manthiq. Beliau menyoroti bahwa definisi hakiki (hadd tam) sangat sulit dicapai dan bahwa banyak pengetahuan diperoleh langsung lewat fitrah dan pengamatan tanpa harus selalu memakai silogisme formal."
+  },
+  "Ibnu al-Hajib": {
+    "ar": "الإمام جمال الدين عثمان بن عمر بن الحاجب",
+    "w": "570–646 H / 1174–1249 M",
+    "ket": "Ulama besar mazhab Maliki dalam nahwu, sharaf, dan ushul fikih, pengarang al-Kafiyah, asy-Syafiyah, dan Mukhtashar al-Muntaha yang mengawali pembahasan ushul fikih dengan mukadimah kaidah-kaidah mantiq."
+  },
+  "Ibnu ash-Shalah": {
+    "ar": "أَبُو عَمْرٍو عُثْمَانُ بْنُ عَبْدِ الرَّحْمَنِ ابْنُ الصَّلَاحِ الشَّهْرَزُورِيُّ",
+    "w": "577–643 H",
+    "ket": "Imam ahli hadits dan fikih Syafi'i pengarang Muqaddimah Ibni ash-Shalah. Dalam fatwanya yang masyhur, beliau mengharamkan mempelajari ilmu mantiq karena khawatir ia menjadi pintu masuk filsafat yang merusak akidah—pendapat yang direkam Imam al-Akhdari di Bait 16."
+  },
+  "Imam Ahmad": {
+    "ar": "الإمام أحمد بن حنبل الشيباني",
+    "w": "164–241 H / 780–855 M",
+    "ket": "Imam ahli hadits dan pendiri mazhab Hanbali, penyusun kitab al-Musnad. Teguh berpegang pada nas Al-Qur'an, Sunnah, dan atsar sahabat, serta berhati-hati dalam penggunaan qiyas dan perdebatan kalam."
   },
   "Imam Malik": {
     "ar": "مَالِكُ بْنُ أَنَسٍ الْأَصْبَحِيُّ",
@@ -194,29 +329,44 @@
     "w": "194–256 H",
     "ket": "Amirul Mu'minin fil Hadits dan penyusun al-Jami' ash-Shahih (Shahih al-Bukhari). Ketelitian beliau dalam menyaring sanad dan matan menjadi teladan nyata pengujian premis dan sumber keyakinan dalam tradisi keilmuan Islam."
   },
-  "Ibnu Malik": {
-    "ar": "جَمَالُ الدِّينِ مُحَمَّدُ بْنُ عَبْدِ اللهِ ابْنُ مَالِكٍ الطَّائِيُّ",
-    "w": "600–672 H",
-    "ket": "Imam nahwu Andalusia pengarang Alfiyah Ibnu Malik. Kaidah-kaidah nahwu beliau sering dirujuk saat membedah susunan prosa dan i'rab bait-bait As-Sullam al-Munawraq."
-  },
-  "Al-Qazwini": {
-    "ar": "جَلَالُ الدِّينِ مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ الْخَطِيبُ الْقَزْوِينِيُّ",
-    "w": "666–739 H",
-    "ket": "Imam besar ilmu balaghah pengarang Talkhish al-Miftah dan al-Idhah. Pembahasan beliau tentang khabar–insya' serta bara'at al-istihlal menjadi rujukan ketika membedah sisi keindahan bahasa bait-bait As-Sullam."
+  "Matta bin Yunus": {
+    "ar": "أَبُو بِشْرٍ مَتَّى بْنُ يُونُسَ الْقُنَّائِيُّ",
+    "w": "w. 328 H",
+    "ket": "Penerjemah dan pengajar mantiq aliran Baghdad (guru al-Farabi) yang mempertahankan kedudukan logika sebagai timbangan universal akal dalam perdebatan historisnya bersama Abu Sa'id as-Sirafi."
   },
   "Mu'tazilah": {
     "ar": "الْمُعْتَزِلَةُ",
     "w": "abad ke-2 H dst.",
     "ket": "Aliran kalam yang menekankan kemandirian daya cipta manusia atas perbuatannya. Dalam bab hubungan premis dan kesimpulan (Bait 118–119), mereka berpendapat bahwa premis melahirkan kesimpulan secara tawallud (sebab-akibat langsung), berbeda dari Ahlussunnah."
   },
-  "George Boole": {
-    "ar": "جُورْج بُول",
-    "w": "1815–1864 M",
-    "ket": "Ahli matematika dan logika Inggris yang merumuskan aljabar logika modern (The Laws of Thought), menerjemahkan proposisi dan penyimpulan klasik ke dalam simbol-simbol yang presisi."
+  "Plato": {
+    "ar": "أفلاطون الحكيم",
+    "w": "427–347 SM",
+    "ket": "Murid Socrates dan guru Aristoteles, pendiri Akademia di Athena. Dalam literatur mantiq klasik sering disebut saat membahas perbedaan pandangan tentang hakikat konsep umum (kulli) dan metode pembagian definisi."
   },
-  "Gottlob Frege": {
-    "ar": "غُوتْلُوب فْرِيغِه",
-    "w": "1848–1925 M",
-    "ket": "Ahli logika dan matematika Jerman perintis logika predikat modern (Begriffsschrift), yang memperluas jangkauan analisis proposisi relasional di luar batas silogisme klasik."
+  "Porphyry": {
+    "ar": "فُرْفُورْيُوسُ الصُّورِيُّ",
+    "w": "234–305 M",
+    "ket": "Pemikir asal Tirus yang menulis Eisagoge (Pengantar atas Kategori Aristoteles), kitab yang membakukan pembahasan lima kulliyyat (jins, nau', fashl, khashshah, 'aradh 'amm) yang kemudian diadaptasi dalam tradisi mantiq Islam."
+  },
+  "Qaddurah": {
+    "ar": "سَعِيدُ بْنُ إِبْرَاهِيمَ قَدُّورَةُ الْجَزَائِرِيُّ",
+    "w": "979–1066 H",
+    "ket": "Mufti besar Aljazair bermazhab Maliki dan salah satu pensyarah paling awal serta paling otoritatif atas As-Sullam al-Munawraq. Syarah beliau menjadi rujukan utama tradisi mantiq Maghribi dan diberi taqyidat oleh Ahmad al-Lamathi."
+  },
+  "Quthbuddin ar-Razi": {
+    "ar": "قُطْبُ الدِّينِ مُحَمَّدُ بْنُ مُحَمَّدٍ الرَّازِيُّ التَّحْتَانِيُّ",
+    "w": "694–766 H",
+    "ket": "Ahli mantiq terkemuka pengarang Tahrir al-Qawa'id al-Manthiqiyyah (syarah paling terkenal atas ar-Risalah asy-Syamsiyyah). Beliau dikenal dengan ketajaman membedah mazhab hukama melawan mazhab Fakhruddin ar-Razi tentang hakikat tashdiq dan qiyas."
+  },
+  "Sibawaih": {
+    "ar": "الإمام أبو بشر عمرو بن عثمان سيبويه",
+    "w": "148–180 H / 765–796 M",
+    "ket": "Imam para ahli nahwu mazhab Bashrah pengarang al-Kitab, rujukan induk tata bahasa Arab. Sering dikutip ulama mantiq saat membandingkan struktur kalimat Arab (jumlah ismiyyah dan fi'liyyah) dengan struktur qadhiyyah (proposisi)."
+  },
+  "Socrates": {
+    "ar": "سقراط الحكيم",
+    "w": "470–399 SM",
+    "ket": "Pemikir Yunani kuno asal Athena, guru Plato, yang dikenal karena metode tanya-jawab untuk menguji ketepatan definisi dan menyingkap kontradiksi tersembunyi pada klaim lawan bicara. Namanya kerap dijadikan contoh individu (juz'i) dalam buku mantiq."
   }
 }
