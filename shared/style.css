@@ -1232,6 +1232,22 @@ body[data-kitab="fathul-qarib"] .mk table{min-width:0;width:100%}
   body[data-kitab="fathul-qarib"] .pose{grid-template-columns:repeat(3,1fr)}
   body[data-kitab="fathul-qarib"] .mk table{font-size:13px}
   body[data-kitab="fathul-qarib"] .mk td,body[data-kitab="fathul-qarib"] .mk th{padding:8px 3px}
+  body[data-kitab="fathul-qarib"] .kr{grid-template-columns:1fr}
+}
+
+/* desain kotak Catatan Pengajar & Miskonsepsi original Fath al-Qarib (2 kolom kiri-kanan) */
+body[data-kitab="fathul-qarib"] .nb.nb-k:has(>.kr:first-child){background:var(--surface);border:1px solid var(--line);padding:16px 20px}
+body[data-kitab="fathul-qarib"] .kr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;border:0;border-radius:0;overflow:visible;background:transparent}
+body[data-kitab="fathul-qarib"] .kr:first-of-type{margin-top:0}
+body[data-kitab="fathul-qarib"] .kr>.k-x,body[data-kitab="fathul-qarib"] .kr>.k-b{border:0;border-radius:8px;padding:10px 12px}
+body[data-kitab="fathul-qarib"] .kr>.k-x{background:var(--bad-soft)}
+body[data-kitab="fathul-qarib"] .kr>.k-b{background:var(--good-soft)}
+body[data-kitab="fathul-qarib"] .kr p{margin:0;font-size:.95em;line-height:1.55}
+body[data-kitab="fathul-qarib"] .kr .tag{display:inline-block;margin-bottom:3px}
+body[data-kitab="fathul-qarib"] .kr .tag::before{content:none;display:none}
+@media (max-width:600px){
+  body[data-kitab="fathul-qarib"] .kr{grid-template-columns:1fr}
+  body[data-kitab="fathul-qarib"] .nb.nb-k:has(>.kr:first-child){padding:14px 16px}
 }
 
 /* Tema khusus per kitab disuntikkan oleh build.py */
