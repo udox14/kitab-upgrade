@@ -15,18 +15,40 @@
   "foot": "Fath al-Qarib al-Mujib karya Syekh Muhammad bin Qasim al-Ghazzi (w. 918 H), syarah atas Matan al-Ghayah wa at-Taqrib karya al-Qadhi Abu Syuja' (w. 593 H). Teks syarah mengikuti cetakan Dar Ibn Hazm (1425 H) berharakat lengkap. Ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya; riwayat hadis diperiksa dengan jujur. Pembahasan pidana (jinayat, hudud), jihad, dan peradilan bersifat keilmuan—pelaksanaannya adalah wewenang hakim syar'i dan negara, bukan perorangan. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
   "theme": {
     "light": {
+      "--bg": "#F1F4F2",
+      "--surface": "#FFFFFF",
+      "--surface-2": "#E8EEEB",
+      "--ink": "#18211E",
+      "--ink-2": "#4F5D58",
+      "--ink-3": "#7D8A85",
+      "--line": "#D7DFDB",
       "--accent": "#1D5A4C",
       "--accent-soft": "#DCEBE5",
       "--gold": "#8A6420",
       "--gold-soft": "#F3EAD6",
-      "--q": "#165C59"
+      "--bad": "#9C3B32",
+      "--bad-soft": "#F6E3E0",
+      "--good": "#2B6B47",
+      "--good-soft": "#E0EFE5",
+      "--q": "#1D5A4C"
     },
     "dark": {
+      "--bg": "#111614",
+      "--surface": "#171E1B",
+      "--surface-2": "#1E2724",
+      "--ink": "#E2E8E5",
+      "--ink-2": "#A9B6B1",
+      "--ink-3": "#7B8884",
+      "--line": "#2A3531",
       "--accent": "#7EC4AF",
       "--accent-soft": "#1F3631",
       "--gold": "#D6AE68",
       "--gold-soft": "#332A19",
-      "--q": "#7AC4BE"
+      "--bad": "#E59187",
+      "--bad-soft": "#3A2220",
+      "--good": "#86C99F",
+      "--good-soft": "#1D3326",
+      "--q": "#7EC4AF"
     }
   },
   "labels": {

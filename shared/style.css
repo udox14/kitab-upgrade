@@ -1105,7 +1105,13 @@ body[data-kitab="fathul-qarib"] .p-mttr .pair-ar p{font-size:calc(1.62rem * var(
 .sv-kt{fill:var(--surface);font-family:var(--f-ui);font-size:12px;font-weight:700}
 .sv-arr{fill:var(--accent)}
 
-/* infografis HTML khas Fath al-Qarib (ter-scope pada body[data-kitab="fathul-qarib"]) */
+/* infografis HTML & palet SVG bersih original khas Fath al-Qarib (ter-scope pada body[data-kitab="fathul-qarib"]) */
+body[data-kitab="fathul-qarib"] .viz svg .sv-box{fill:var(--surface);stroke:var(--line);stroke-width:1.6}
+body[data-kitab="fathul-qarib"] .viz svg .sv-acc{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.8}
+body[data-kitab="fathul-qarib"] .viz svg .sv-q{fill:color-mix(in srgb,var(--accent) 11%,var(--surface));stroke:var(--accent);stroke-width:1.6}
+body[data-kitab="fathul-qarib"] .viz svg .sv-gold{fill:color-mix(in srgb,var(--gold) 13%,var(--surface));stroke:var(--gold);stroke-width:1.6}
+body[data-kitab="fathul-qarib"] .viz svg .sv-bad{fill:color-mix(in srgb,var(--bad) 14%,var(--surface));stroke:var(--bad);stroke-width:1.6}
+body[data-kitab="fathul-qarib"] .viz svg .sv-ln{fill:none;stroke:var(--ink-3);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 body[data-kitab="fathul-qarib"] .fq-svg .sv-t{font-family:var(--f-ui);font-size:14px;font-weight:400;fill:var(--ink-2)}
 body[data-kitab="fathul-qarib"] .fq-svg .sv-ln{fill:none;stroke:var(--ink-3);stroke-width:2;stroke-linecap:round}
 body[data-kitab="fathul-qarib"] .fq-svg .sv-bad{fill:var(--bad);fill-opacity:.25;stroke:var(--bad);stroke-width:2}
