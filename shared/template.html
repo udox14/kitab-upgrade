@@ -107,6 +107,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const strip=h=>String(h||'').replace(/<sup[^>]*>.*?<\/sup>/g,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
 const SK=(META.storageKey||'kitab')+'-';
+if(META.storageKey)document.body.dataset.kitab=META.storageKey;
 const DJ={sh:'Shahih',hs:'Hasan',df:"Dha'if",mw:"Maudhu'",la:'Tidak ditemukan asalnya',mq:'Mauquf',mqt:"Maqthu'",tq:'Sumber saja'};
 const JN=META.jnLabels||{kaidah:'Kaidah',hukum:'Hukum & Amal',akidah:'Akidah',dalil:'Dalil & Istinbath',kisah:'Sirah & Peristiwa',adab:'Adab & Tazkiyah',bayan:'Uraian',nazham:'Nazham & Syarah'};
 const LB=Object.assign({
@@ -203,12 +204,13 @@ toc.addEventListener('click',e=>{
 // ---------- filter & mode baca ----------
 const ALLU=[];KITAB.forEach(k=>k.u.forEach(u=>ALLU.push(u)));
 const CLB=Object.assign({
-  pr:'Prasyarat',ar:'Teks Arab',tr:'Terjemah',sp:'Susunan Prosa',mf:'Kosakata',rk:'Ringkasan',
+  pr:'Prasyarat',mtn:'Matan',ar:'Teks Arab',tr:'Terjemah',sp:'Susunan Prosa',mf:'Kosakata',rk:'Ringkasan',
   tkr:'Takhrij',ex:'Penjelasan',pp:'Peta Konsep',ah:'Pendalaman',kr:'Tahqiq',nt:'Miskonsepsi',lt:'Latihan',aj:'Panduan Guru'
 },META.chipLabels||{});
 const chipTxt=k=>(META.chipLabels&&META.chipLabels[k])?META.chipLabels[k]:(LB[k]&&LB[k].length<=22?LB[k]:(CLB[k]||LB[k]||k));
 const FDEF=[
   ['pr',chipTxt('pr'),u=>u.pr],
+  ['mtn',chipTxt('mtn'),u=>u.mtn],
   ['ar',chipTxt('ar'),u=>u.mt],
   ['tr',chipTxt('tr'),u=>u.tr],
   ['sp',chipTxt('sp'),u=>u.sp],
@@ -230,9 +232,11 @@ const MODES=(META.modes&&META.modes.length)?META.modes:[['matan','Matan',['ar']]
 $('modes').insertAdjacentHTML('beforeend',MODES.map(m=>`<button data-m="${m[0]}" aria-pressed="false">${m[1]}</button>`).join(''));
 let filt={};try{filt=JSON.parse(store.get(SK+'filter')||'{}')}catch(e){filt={}}
 function syncMttrHead(){
-  const mh=$('mttrHead');if(!mh)return;
   const arOn=filt.ar!==false,trOn=filt.tr!==false;
-  mh.textContent=(arOn&&trOn)?(LB.mttr||'Matan dan Terjemah'):(arOn?(LB.mt||'Matan'):'Terjemah');
+  const mh=$('mttrHead');
+  if(mh)mh.textContent=(arOn&&trOn)?(LB.mttr||'Matan dan Terjemah'):(arOn?(LB.mt||'Matan'):(LB.tr||'Terjemah'));
+  const mnh=$('mtnHead');
+  if(mnh)mnh.textContent=(arOn&&trOn)?(LB.mtntr||'Matan dan Terjemah'):(arOn?(LB.mtn||'Matan'):(LB.mtr||'Terjemah Matan'));
 }
 function applyFilt(){
   let onN=0;
@@ -295,6 +299,18 @@ function openViz(fig){if(!vzDlg)return;const t=fig.querySelector('.vt');$('vzDlg
 function splitParas(html){
   const m=String(html||'').match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);
   return m||[];
+}
+function renderMtnTr(u){
+  if(!u.mtn&&!u.mtr)return '';
+  const nq=u.nq?`<aside class="naskah"><b>${esc(LB.nq||'Perbedaan naskah')}</b>${u.nq}</aside>`:'';
+  if(!u.mtr)return part('p-mtn',LB.mtn||'Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mtn}</div>`+nq,'mtnHead');
+  if(!u.mtn)return part('p-mtn',LB.mtr||'Terjemah Matan',`<div class="prose tr">${u.mtr}</div>`+nq,'mtnHead');
+  const arPs=splitParas(u.mtn),trPs=splitParas(u.mtr);
+  if(arPs.length&&arPs.length===trPs.length){
+    const body=arPs.map((a,idx)=>`<div class="pair"><div class="pair-ar matan ihya" lang="ar" dir="rtl">${a}</div><div class="pair-tr prose tr">${trPs[idx]}</div></div>`).join('');
+    return part('p-mtn',LB.mtntr||'Matan dan Terjemah',`<div class="pairs">${body}</div>`+nq,'mtnHead');
+  }
+  return part('p-mtn',LB.mtntr||'Matan dan Terjemah',`<div class="matan ihya" lang="ar" dir="rtl">${u.mtn}</div><div class="prose tr">${u.mtr}</div>`+nq,'mtnHead');
 }
 function renderMatanTr(u){
   if(!u.mt&&!u.tr)return '';
@@ -541,13 +557,14 @@ function render(i,push){
     const rkH=u.rk?part('p-rk',LB.rk,u.rk):'';
     const tkH=u.tk&&u.tk.length?part('p-tkr',LB.tkr,`<details class="tkd"><summary>${u.tk.length} riwayat diperiksa</summary><ul class="tkl">${u.tk.map(t=>`<li>${djBadge(t.d)}<span class="tk-r">${t.r}<span class="tk-s">${esc(t.s)}</span></span></li>`).join('')}</ul></details>`):'';
     const btH=u.bt?part('p-mttr',LB.bt||'Bait Nazham',`<div class="prose">${u.bt}</div>`):'';
+    const mtnH=renderMtnTr(u);
     const mtH=renderMatanTr(u);
     const ajH=u.aj?part('p-aj',LB.aj,`<div class="prose aj-box">${u.aj}</div>`):'';
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)}</p>`+
       (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar||'')}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
-      prH+btH+(u.bt?spH:'')+mtH+(!u.bt?spH:'')+
+      prH+btH+(u.bt?spH:'')+mtnH+mtH+(!u.bt?spH:'')+
       (META.mfBeforeRk?(mfH+rkH+tkH):(rkH+tkH+mfH))+
       pr('p-ex',LB.ex,u.ex)+
       (u.pp?part('p-pp',LB.pp,`<div class="prose">${u.pp}</div>`):'')+
@@ -608,7 +625,7 @@ UNITS.forEach((x,i)=>{
     IDX.push([i,t]);
   }
   else if(x.t==='k')IDX.push([i,k.id+' '+(k.ar||'')+' '+['intro','kartu','ks','banding'].map(f=>strip(k[f])).join(' ')+' '+(k.heads||[]).map(h=>(h.ar||'')+' '+(h.id||'')).join(' ')]);
-  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['pr','bt','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt','aj'].map(f=>strip(u[f]))].join(' ')]);}
+  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mtn),strip(u.mt),...(u.fn||[]).map(n=>(n.h||'')+' '+(n.id||'')),...(u.tk||[]).map(t=>strip(t.r)+' '+t.s),...['pr','bt','mtr','nq','sp','tr','rk','mf','ex','pp','ah','kr','is','nt','lt','aj'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
 const AR=/[\u0600-\u06ff]/;

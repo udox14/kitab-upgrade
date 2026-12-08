@@ -11,9 +11,9 @@ import alat
 
 SHARED = alat.SHARED
 ROOT = alat.ROOT
-UNIT_FIELDS = {'id', 'title', 'jn', 'pr', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'lt', 'aj', 'fn', 'pg', 'catatan'}
+UNIT_FIELDS = {'id', 'title', 'jn', 'pr', 'bt', 'mtn', 'mtr', 'nq', 'sp', 'mt', 'tr', 'rk', 'mf', 'mfn', 'ex', 'pp', 'ah', 'tk', 'kr', 'is', 'nt', 'lt', 'aj', 'fn', 'pg', 'catatan'}
 BAB_FIELDS = {'kn', 'id', 'ar', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan', 'hd', 'catatan'}
-HTML_FIELDS = {'pr', 'bt', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
+HTML_FIELDS = {'pr', 'bt', 'mtn', 'mtr', 'nq', 'sp', 'mt', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'pohon', 'banding', 'ks', 'ikhtisar', 'latihan'}
 
 
 def jload(p, errors, name):

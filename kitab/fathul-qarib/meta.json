@@ -1,0 +1,80 @@
+{
+  "slug": "fathul-qarib",
+  "disiplin": "fikih-syafii",
+  "defaultJn": "hukum",
+  "maxArChunk": 450,
+  "outFile": "Fathul Qarib.html",
+  "brandAr": "فَتْحُ الْقَرِيبِ الْمُجِيبِ",
+  "brandLat": "Fath al-Qarib al-Mujib",
+  "brandSub": "Syarah Syekh Ibnu Qasim al-Ghazzi atas Matan al-Ghayah wa at-Taqrib karya al-Qadhi Abu Syuja'",
+  "desc": "Fath al-Qarib al-Mujib fi Syarh Alfazh at-Taqrib karya Syekh Muhammad bin Qasim al-Ghazzi (w. 918 H), syarah ringkas paling masyhur atas Matan al-Ghayah wa at-Taqrib karya al-Qadhi Abu Syuja' al-Ashfahani (w. 593 H). Disajikan dalam dua lapis teks Arab–Terjemah selang-seling 1-ke-1 (Matan at-Taqrib beserta perbedaan naskah dan Syarah Fath al-Qarib), kosakata fikih bertashrif, ringkasan inti, takhrij riwayat yang jujur, penjelasan mendalam bergaya pengajaran pesantren dengan seluruh ilustrasi SVG dan infografis fikih, peta hukum dan syarat, dalil serta perbandingan empat mazhab, penerapan masa kini dan studi kasus, miskonsepsi dan pelurusannya, latihan uji pemahaman interaktif, panduan mengajar, serta catatan tahqiq.",
+  "searchPh": "Cari kata Arab, istilah fikih, hukum, kasus, atau tokoh...",
+  "storageKey": "fathul-qarib",
+  "mfBeforeRk": true,
+  "krBottom": true,
+  "foot": "Fath al-Qarib al-Mujib karya Syekh Muhammad bin Qasim al-Ghazzi (w. 918 H), syarah atas Matan al-Ghayah wa at-Taqrib karya al-Qadhi Abu Syuja' (w. 593 H). Teks syarah mengikuti cetakan Dar Ibn Hazm (1425 H) berharakat lengkap. Ayat Al-Qur'an memakai rasm Utsmani beserta terjemahnya; riwayat hadis diperiksa dengan jujur. Pembahasan pidana (jinayat, hudud), jihad, dan peradilan bersifat keilmuan—pelaksanaannya adalah wewenang hakim syar'i dan negara, bukan perorangan. Buku digital ini adalah alat bantu belajar, bukan pengganti talaqqi kepada guru.",
+  "theme": {
+    "light": {
+      "--accent": "#1D5A4C",
+      "--accent-soft": "#DCEBE5",
+      "--gold": "#8A6420",
+      "--gold-soft": "#F3EAD6",
+      "--q": "#165C59"
+    },
+    "dark": {
+      "--accent": "#7EC4AF",
+      "--accent-soft": "#1F3631",
+      "--gold": "#D6AE68",
+      "--gold-soft": "#332A19",
+      "--q": "#7AC4BE"
+    }
+  },
+  "labels": {
+    "mtn": "Matan at-Taqrib",
+    "mtr": "Terjemah Matan at-Taqrib",
+    "mtntr": "Matan at-Taqrib dan Terjemah",
+    "nq": "Perbedaan naskah",
+    "mt": "Syarah Fath al-Qarib",
+    "tr": "Terjemah Syarah Fath al-Qarib",
+    "mttr": "Syarah Fath al-Qarib dan Terjemah",
+    "mf": "Mufradat dan Istilah Fikih",
+    "rk": "Ringkasan Inti",
+    "tkr": "Takhrij Riwayat",
+    "ex": "Penjelasan",
+    "pp": "Peta Hukum, Rukun, Syarat, dan Batasan",
+    "ah": "Dalil, Rujukan Syafi'iyah, dan Perbandingan Mazhab",
+    "is": "Penerapan Masa Kini dan Contoh Kasus",
+    "nt": "Miskonsepsi dan Pelurusannya",
+    "lt": "Pertanyaan Uji Pemahaman",
+    "aj": "Saran Mengajar",
+    "kr": "Catatan Tahqiq dan Rujukan",
+    "babKartu": "Identitas Kitab",
+    "babPohon": "Peta Pasal Kitab",
+    "babBanding": "Catatan Perbandingan Mazhab dan Syarah"
+  },
+  "chipLabels": {
+    "mtn": "Matan",
+    "ar": "Arab",
+    "tr": "Terjemah",
+    "mf": "Mufradat",
+    "rk": "Ringkasan",
+    "tkr": "Takhrij",
+    "ex": "Penjelasan",
+    "pp": "Peta Hukum",
+    "ah": "Dalil & Mazhab",
+    "nt": "Miskonsepsi",
+    "lt": "Uji Pemahaman",
+    "aj": "Saran Mengajar",
+    "kr": "Tahqiq"
+  },
+  "modes": [
+    ["matan", "Arab Saja", ["mtn", "ar"]],
+    ["mt", "Matan & Syarah", ["mtn", "ar", "tr"]],
+    ["ringkas", "Ringkas", ["mtn", "tr", "rk"]],
+    ["lengkap", "Lengkap", null]
+  ],
+  "jnLabels": {
+    "bayan": "Mukadimah",
+    "hukum": "Fikih Syafi'i"
+  }
+}

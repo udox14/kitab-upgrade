@@ -1067,9 +1067,172 @@ body.hafalan .tashrif-t .form.shown,body.hafalan .ish-i .val.shown,body.hafalan 
   .kamus-t{min-width:560px}
 }
 
+/* komponen khas Fath al-Qarib al-Mujib (dua lapis Matan at-Taqrib + Syarah selang-seling, 59 SVG asli, & infografis fikih) */
+.hide-mtn .p-mtn,.hide-ar.hide-tr .p-mtn{display:none}
+.p-mtn .pairs{border-color:color-mix(in srgb,var(--accent) 32%,var(--line))}
+.p-mtn .pair{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.p-mtn .pair-ar.matan{background:color-mix(in srgb,var(--accent-soft) 24%,var(--surface))}
+.pair-ar b.mt{color:var(--accent);font-weight:700}
+body[data-kitab="fathul-qarib"] .p-mttr .pair-tr b{color:var(--accent);font-weight:700}
+body[data-kitab="fathul-qarib"] .p-mttr .pair-ar p{font-size:calc(1.62rem * var(--scale));line-height:2.12}
+
+/* kelas SVG kustom warisan Fath al-Qarib (tanpa benturan dengan kitab lain) */
+.sv-glass{fill:none;stroke:var(--ink-2);stroke-width:2.5;stroke-linejoin:round}
+.sv-tint{fill:var(--gold);opacity:.32}
+.sv-water{fill:var(--accent);opacity:.16}
+.sv-dot circle{fill:var(--gold)}
+.sv-spoon{stroke:var(--ink-3);stroke-width:4;stroke-linecap:round}
+.sv-wood{fill:var(--gold);opacity:.85}
+.sv-oil{fill:var(--gold);opacity:.55}
+.sv-wave{fill:none;stroke:var(--ink-3);stroke-width:2;stroke-linecap:round}
+.sv-face1{fill:var(--accent-soft)}
+.sv-face2{fill:var(--accent);opacity:.32}
+.sv-face3{fill:var(--accent);opacity:.5}
+.sv-edge{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+.sv-dim{stroke:var(--ink-3);stroke-width:1.5;fill:none}
+.sv-big{font-family:var(--f-ui);font-size:20px;font-weight:700;fill:var(--accent)}
+.sv-skin{fill:var(--surface);stroke:var(--ink-3);stroke-width:2}
+.sv-wet{fill:var(--accent);opacity:.32}
+.sv-hair{fill:var(--ink-3);opacity:.55}
+.sv-mark{fill:none;stroke:var(--bad);stroke-width:2;stroke-dasharray:4 3}
+.sv-fig{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.sv-head{fill:var(--accent)}
+.sv-badt{fill:var(--bad);font-weight:700;font-family:var(--f-ui)}
+.sv-badln{fill:none;stroke:var(--bad);stroke-width:7;stroke-linecap:round}
+.sv-sun{fill:var(--gold)}
+.sv-hz{stroke:var(--ink-3);stroke-width:1.5}
+.sv-kaba{fill:var(--ink);opacity:.92}
+.sv-kt{fill:var(--surface);font-family:var(--f-ui);font-size:12px;font-weight:700}
+.sv-arr{fill:var(--accent)}
+
+/* infografis HTML khas Fath al-Qarib (ter-scope pada body[data-kitab="fathul-qarib"]) */
+body[data-kitab="fathul-qarib"] .fq-svg .sv-t{font-family:var(--f-ui);font-size:14px;font-weight:400;fill:var(--ink-2)}
+body[data-kitab="fathul-qarib"] .fq-svg .sv-ln{fill:none;stroke:var(--ink-3);stroke-width:2;stroke-linecap:round}
+body[data-kitab="fathul-qarib"] .fq-svg .sv-bad{fill:var(--bad);fill-opacity:.25;stroke:var(--bad);stroke-width:2}
+body[data-kitab="fathul-qarib"] .mx{display:grid;grid-template-columns:minmax(64px,.55fr) 1fr 1fr;gap:6px;font-family:var(--f-ui)}
+body[data-kitab="fathul-qarib"] .mx-h{font-size:12px;font-weight:700;text-align:center;color:var(--ink-2);padding:4px 6px;align-self:end}
+body[data-kitab="fathul-qarib"] .mx-v{font-size:12px;font-weight:700;color:var(--ink-2);display:flex;align-items:center;padding:4px}
+body[data-kitab="fathul-qarib"] .mx-c{border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;line-height:1.4}
+body[data-kitab="fathul-qarib"] .mx-c b{font-size:13.5px}
+body[data-kitab="fathul-qarib"] .mx-c span{font-size:12.5px;color:var(--ink-2)}
+body[data-kitab="fathul-qarib"] .mx-c .add{border-top:1px dashed currentColor;padding-top:5px;margin-top:3px;font-style:italic;opacity:.9}
+body[data-kitab="fathul-qarib"] .c-good{background:var(--good-soft)}
+body[data-kitab="fathul-qarib"] .c-good b{color:var(--good)}
+body[data-kitab="fathul-qarib"] .c-mid{background:var(--gold-soft)}
+body[data-kitab="fathul-qarib"] .c-mid b{color:var(--gold)}
+body[data-kitab="fathul-qarib"] .c-bad{background:var(--bad-soft)}
+body[data-kitab="fathul-qarib"] .c-bad b{color:var(--bad)}
+body[data-kitab="fathul-qarib"] .c-none{background:repeating-linear-gradient(45deg,var(--surface-2) 0 6px,transparent 6px 12px);border:1px dashed var(--line)}
+body[data-kitab="fathul-qarib"] .c-none b{color:var(--ink-3)}
+body[data-kitab="fathul-qarib"] .pill{display:inline-block;font-family:var(--f-ui);font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap;line-height:1.5}
+body[data-kitab="fathul-qarib"] .p-good{background:var(--good-soft);color:var(--good)}
+body[data-kitab="fathul-qarib"] .p-mid{background:var(--gold-soft);color:var(--gold)}
+body[data-kitab="fathul-qarib"] .p-bad{background:var(--bad-soft);color:var(--bad)}
+body[data-kitab="fathul-qarib"] .p-gold{border:1px solid var(--gold);color:var(--gold);padding:1px 8px}
+body[data-kitab="fathul-qarib"] .prose .chk{list-style:none;padding:0;counter-reset:c;margin:0 0 1.1em}
+body[data-kitab="fathul-qarib"] .prose .chk li{counter-increment:c;position:relative;padding:9px 12px 9px 42px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:6px 0;line-height:1.6}
+body[data-kitab="fathul-qarib"] .prose .chk li::before{content:counter(c);position:absolute;left:12px;top:11px;width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--surface);font:700 11px/20px var(--f-ui);text-align:center}
+body[data-kitab="fathul-qarib"] .scale-grid{display:grid;gap:8px;font-family:var(--f-ui);font-size:13.5px}
+body[data-kitab="fathul-qarib"] .sg-head{color:var(--ink-2);line-height:1.55;margin-bottom:2px}
+body[data-kitab="fathul-qarib"] .sg-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 12px;border-radius:8px;background:var(--surface-2)}
+body[data-kitab="fathul-qarib"] .viz-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+body[data-kitab="fathul-qarib"] .viz-2>div{min-width:0}
+body[data-kitab="fathul-qarib"] .viz-2 b{font-family:var(--f-ui);font-size:14px}
+body[data-kitab="fathul-qarib"] .viz-2 p{margin:4px 0 0;font-size:.92em;line-height:1.55}
+body[data-kitab="fathul-qarib"] .t-bad{color:var(--gold)}
+body[data-kitab="fathul-qarib"] .t-good{color:var(--good)}
+body[data-kitab="fathul-qarib"] .vz-card{padding:12px 14px;border-radius:10px;background:var(--surface-2)}
+body[data-kitab="fathul-qarib"] .vz-card b{font-weight:700}
+body[data-kitab="fathul-qarib"] .vz-card p:first-of-type>b:first-child{display:block;margin-top:2px}
+body[data-kitab="fathul-qarib"] .vz-kicker{display:block;font:700 11px/1.4 var(--f-ui);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+body[data-kitab="fathul-qarib"] .bars{font-family:var(--f-ui);font-size:13px;display:grid;gap:9px}
+body[data-kitab="fathul-qarib"] .bar-row{display:grid;grid-template-columns:104px 1fr 52px;align-items:center;gap:10px}
+body[data-kitab="fathul-qarib"] .bars .bt{position:relative;height:14px;background:var(--surface-2);border-radius:999px;overflow:hidden}
+body[data-kitab="fathul-qarib"] .bars .bt .fill{position:absolute;left:0;top:0;bottom:0;border-radius:999px}
+body[data-kitab="fathul-qarib"] .f-bad{background:var(--bad)}
+body[data-kitab="fathul-qarib"] .f-mid{background:var(--gold)}
+body[data-kitab="fathul-qarib"] .f-good{background:var(--good)}
+body[data-kitab="fathul-qarib"] .bars .bt .band{position:absolute;top:0;bottom:0;left:36.7%;width:5%;z-index:1;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px);opacity:.35}
+body[data-kitab="fathul-qarib"] .bv{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2);font-weight:600}
+body[data-kitab="fathul-qarib"] .bar-key{font-size:12px;color:var(--ink-3);display:flex;align-items:center;gap:8px;margin-top:2px}
+body[data-kitab="fathul-qarib"] .band-key{display:inline-block;width:18px;height:10px;flex:none;border-radius:2px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px);opacity:.45}
+body[data-kitab="fathul-qarib"] .prose .ladder{list-style:none;padding:0 0 0 14px;margin:0;counter-reset:l;display:block;gap:0}
+body[data-kitab="fathul-qarib"] .prose .ladder li{counter-increment:l;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin:0;padding:8px 4px 16px 28px;position:relative;border:0;border-left:2px solid var(--line);border-radius:0;background:transparent}
+body[data-kitab="fathul-qarib"] .prose .ladder li::before{content:counter(l);position:absolute;left:-14px;top:6px;width:26px;height:26px;box-sizing:border-box;border-radius:50%;background:var(--surface);border:2px solid var(--accent);color:var(--accent);font:700 12px/22px var(--f-ui);text-align:center}
+body[data-kitab="fathul-qarib"] .prose .ladder li.lend{border-left-color:transparent;padding-bottom:4px}
+body[data-kitab="fathul-qarib"] .prose .ladder li.lend::before{content:"✓";background:var(--accent);color:var(--surface)}
+body[data-kitab="fathul-qarib"] .lq b{display:block;font-family:var(--f-ui);font-size:14px;line-height:1.45}
+body[data-kitab="fathul-qarib"] .lq small{display:block;font-family:var(--f-ui);font-size:12px;color:var(--ink-3);margin-top:3px;line-height:1.45}
+body[data-kitab="fathul-qarib"] .ly{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);text-align:right}
+body[data-kitab="fathul-qarib"] .ladder .ly .pill,body[data-kitab="fathul-qarib"] .tbl .pill{white-space:normal}
+body[data-kitab="fathul-qarib"] .kasus:has(.kq){border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;padding:0;background:var(--surface)}
+body[data-kitab="fathul-qarib"] .kasus .kq,body[data-kitab="fathul-qarib"] .kasus .ka{margin:0;padding:11px 15px;line-height:1.6}
+body[data-kitab="fathul-qarib"] .kasus .kq{background:var(--surface-2)}
+body[data-kitab="fathul-qarib"] .kasus .tag{display:block;color:var(--accent)}
+body[data-kitab="fathul-qarib"] .kasus .ka .tag{color:var(--good)}
+body[data-kitab="fathul-qarib"] .src{display:grid;gap:12px;margin:0;padding:0;border:0}
+body[data-kitab="fathul-qarib"] .src-g{border-radius:10px;padding:12px;background:var(--surface-2)}
+body[data-kitab="fathul-qarib"] .src-g>b{display:block;font:700 11px/1.4 var(--f-ui);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+body[data-kitab="fathul-qarib"] .src-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+body[data-kitab="fathul-qarib"] .src-it{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;font-family:var(--f-ui);font-size:12.5px;line-height:1.35;color:var(--ink-2)}
+body[data-kitab="fathul-qarib"] .src-it svg{width:40px;height:40px;display:block;margin:0 auto 6px;color:var(--accent);cursor:default}
+body[data-kitab="fathul-qarib"] .src-it strong{display:block;color:var(--ink);font-size:13.5px}
+body[data-kitab="fathul-qarib"] .src-it .ai{display:block;font-size:1.25em;color:var(--ink-2)}
+body[data-kitab="fathul-qarib"] .tree{font-family:var(--f-ui);font-size:13px;display:grid;gap:6px}
+body[data-kitab="fathul-qarib"] .tree .tn{border-left:3px solid var(--accent);background:var(--surface-2);border-radius:0 8px 8px 0;padding:7px 12px;line-height:1.45}
+body[data-kitab="fathul-qarib"] .tree .tn b{color:var(--ink)}
+body[data-kitab="fathul-qarib"] .tree .l2{margin-left:22px;border-left-color:var(--gold)}
+body[data-kitab="fathul-qarib"] .tree .l3{margin-left:44px;border-left-color:var(--ink-3)}
+body[data-kitab="fathul-qarib"] .tl{font-family:var(--f-ui);font-size:12.5px}
+body[data-kitab="fathul-qarib"] .tl-bar{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+body[data-kitab="fathul-qarib"] .tl-bar>span{display:flex;align-items:center;justify-content:center;padding:0 6px;font-weight:700;font-size:12px;text-align:center;line-height:1.2}
+body[data-kitab="fathul-qarib"] .tl-marks{display:flex;justify-content:space-between;color:var(--ink-3);margin-top:6px;font-size:11.5px}
+body[data-kitab="fathul-qarib"] .tl-g{background:var(--good-soft);color:var(--good)}
+body[data-kitab="fathul-qarib"] .tl-m{background:var(--gold-soft);color:var(--gold)}
+body[data-kitab="fathul-qarib"] .tl-b{background:var(--bad-soft);color:var(--bad)}
+body[data-kitab="fathul-qarib"] .tl-n{background:var(--surface-2);color:var(--ink-3)}
+body[data-kitab="fathul-qarib"] .anat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+body[data-kitab="fathul-qarib"] .anat>div{background:var(--surface-2);border-radius:10px;padding:10px;text-align:center;font-family:var(--f-ui);font-size:12.5px;line-height:1.4;color:var(--ink-2);min-width:0}
+body[data-kitab="fathul-qarib"] .anat svg{width:100%;height:auto;max-width:180px;display:block;margin:0 auto 6px}
+body[data-kitab="fathul-qarib"] .anat b{display:block;color:var(--ink);font-size:13px}
+body[data-kitab="fathul-qarib"] .viz .steps{list-style:none;padding:0;margin:0;counter-reset:st;display:grid;gap:6px}
+body[data-kitab="fathul-qarib"] .viz .steps li{counter-increment:st;display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;background:var(--surface);border:1px solid var(--line);font-family:var(--f-ui);font-size:13.5px;line-height:1.4;margin:0}
+body[data-kitab="fathul-qarib"] .viz .steps li::before{content:counter(st);width:24px;height:24px;border-radius:50%;background:var(--surface-2);color:var(--ink-2);font:700 11.5px/24px var(--f-ui);text-align:center}
+body[data-kitab="fathul-qarib"] .viz .steps li.f{border-color:var(--accent)}
+body[data-kitab="fathul-qarib"] .viz .steps li.f::before{background:var(--accent);color:var(--surface)}
+body[data-kitab="fathul-qarib"] .viz .steps small{display:block;color:var(--ink-3);font-size:12px}
+body[data-kitab="fathul-qarib"] .viz .steps li>div{min-width:0}
+body[data-kitab="fathul-qarib"] .ck{font-family:var(--f-ui);text-align:center!important;font-weight:700}
+body[data-kitab="fathul-qarib"] .ck-y{color:var(--bad)}
+body[data-kitab="fathul-qarib"] .ck-n{color:var(--good)}
+body[data-kitab="fathul-qarib"] .ck-p{color:var(--gold)}
+body[data-kitab="fathul-qarib"] .pose{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+body[data-kitab="fathul-qarib"] .pose>div{text-align:center;font-family:var(--f-ui);font-size:12px;line-height:1.35;color:var(--ink-2)}
+body[data-kitab="fathul-qarib"] .pose svg{width:100%;max-width:90px;height:auto;display:block;margin:0 auto 4px}
+body[data-kitab="fathul-qarib"] .pose b{display:block;color:var(--ink);font-size:12.5px}
+body[data-kitab="fathul-qarib"] .mk td,body[data-kitab="fathul-qarib"] .mk th{text-align:center;padding-left:6px;padding-right:6px}
+body[data-kitab="fathul-qarib"] .mk td:first-child,body[data-kitab="fathul-qarib"] .mk th:first-child{text-align:left}
+body[data-kitab="fathul-qarib"] .mk .y{color:var(--good);font-weight:800;font-size:1.1em}
+body[data-kitab="fathul-qarib"] .mk .n{color:var(--ink-3)}
+body[data-kitab="fathul-qarib"] .mk table{min-width:0;width:100%}
+@media (max-width:600px){
+  body[data-kitab="fathul-qarib"] .viz-2{grid-template-columns:1fr}
+  body[data-kitab="fathul-qarib"] .mx{grid-template-columns:52px 1fr 1fr;gap:5px}
+  body[data-kitab="fathul-qarib"] .mx-c{padding:8px 9px}
+  body[data-kitab="fathul-qarib"] .mx-c b{font-size:12.5px}
+  body[data-kitab="fathul-qarib"] .mx-c span{font-size:11.5px}
+  body[data-kitab="fathul-qarib"] .mx-h,body[data-kitab="fathul-qarib"] .mx-v{font-size:11px}
+  body[data-kitab="fathul-qarib"] .bar-row{grid-template-columns:86px 1fr 44px;gap:8px;font-size:12px}
+  body[data-kitab="fathul-qarib"] .prose .ladder li{grid-template-columns:1fr;gap:6px;padding-left:24px}
+  body[data-kitab="fathul-qarib"] .ly{text-align:left}
+  body[data-kitab="fathul-qarib"] .anat{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  body[data-kitab="fathul-qarib"] .anat>div{padding:6px;font-size:11px}
+  body[data-kitab="fathul-qarib"] .viz .steps li{grid-template-columns:24px 1fr}
+  body[data-kitab="fathul-qarib"] .viz .steps li>.pill{grid-column:2;justify-self:start}
+  body[data-kitab="fathul-qarib"] .pose{grid-template-columns:repeat(3,1fr)}
+  body[data-kitab="fathul-qarib"] .mk table{font-size:13px}
+  body[data-kitab="fathul-qarib"] .mk td,body[data-kitab="fathul-qarib"] .mk th{padding:8px 3px}
+}
+
 /* Tema khusus per kitab disuntikkan oleh build.py */
 {{THEME_CSS}}
-
-
-
-

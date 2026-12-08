@@ -16,7 +16,7 @@ import alat
 SHARED = alat.SHARED
 CSS = (SHARED / 'style.css').read_text(encoding='utf-8')
 VALID_SV = set(re.findall(r'\.(sv-[a-zA-Z0-9_-]+)', CSS))
-TEXT_FILL_OK = {'sv-t', 'sv-s', 'sv-n', 'sv-ar', 'sv-acc-t', 'sv-bad-t', 'sv-q-t', 'sv-gold-t'}
+TEXT_FILL_OK = {'sv-t', 'sv-s', 'sv-n', 'sv-ar', 'sv-acc-t', 'sv-bad-t', 'sv-q-t', 'sv-gold-t', 'sv-big', 'sv-badt', 'sv-kt'}
 DIAC = re.compile(r'[\u064B-\u065F\u0670\u0640]')
 
 # Ambang mutu setara al-Milal (tanpa tier, disesuaikan panjang matan L)
@@ -59,7 +59,7 @@ EJAAN = [
     (re.compile(r'\btobat\b', re.I), 'taubat'),
     (re.compile(r'\bAl-?Quran\b|\bAlquran\b|\bal-Quran\b'), "Al-Qur'an"),
 ]
-READER_FIELDS = ('title', 'pr', 'bt', 'sp', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
+READER_FIELDS = ('title', 'pr', 'bt', 'mtr', 'nq', 'sp', 'tr', 'rk', 'mf', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'intro', 'kartu', 'banding', 'ks', 'ikhtisar', 'latihan')
 
 
 # ------------------------------------------------------------------ SVG checks (exact port from milal)
@@ -123,7 +123,7 @@ def check_svg(raw, where):
     vx, vy, vw, vh = vb
     shapes, texts = [], []
 
-    def walk(el, dx=0.0, dy=0.0):
+    def walk(el, dx=0.0, dy=0.0, inh_style=False, inh_fill=False):
         m_tr = re.search(r'translate\(\s*([-\d.]+)\s*[,\s]\s*([-\d.]+)\s*\)', el.attrib.get('transform', ''))
         if m_tr:
             dx += float(m_tr.group(1))
@@ -131,12 +131,14 @@ def check_svg(raw, where):
         tag = el.tag.split('}')[-1]
         cs = el.attrib.get('class', '').split()
         for c in cs:
-            if c not in VALID_SV:
+            if c not in VALID_SV and c != 'fq-svg':
                 out.append("[UNKNOWN SVG CLS] %s: <%s class='%s'>" % (where, tag, c))
+        cur_style = inh_style or bool(cs) or bool({'fill', 'stroke', 'style'} & set(el.attrib))
+        cur_fill = inh_fill or bool(set(cs) & TEXT_FILL_OK) or bool({'fill', 'style'} & set(el.attrib))
         if tag in ('rect', 'circle', 'ellipse', 'path', 'polygon', 'line', 'polyline'):
             if 'sv-ar' in cs:
                 out.append('[SHAPE SV-AR] %s' % where)
-            if not cs and not ({'fill', 'stroke', 'style'} & set(el.attrib)):
+            if not cur_style:
                 out.append('[SHAPE NO STYLE] %s <%s>' % (where, tag))
         if tag == 'rect':
             rw, rh = float(el.attrib.get('width', 0)), float(el.attrib.get('height', 0))
@@ -151,13 +153,13 @@ def check_svg(raw, where):
             if rx >= 16 and ry >= 10:
                 shapes.append(('ellipse', math.pi * rx * ry, (float(el.attrib.get('cx', 0)) + dx, float(el.attrib.get('cy', 0)) + dy, rx, ry)))
         elif tag == 'text':
-            if not (set(cs) & TEXT_FILL_OK) and not ({'fill', 'style'} & set(el.attrib)):
+            if not cur_fill:
                 out.append('[TEXT NO FILL] %s' % where)
             s = ''.join(el.itertext()).strip()
             if s:
                 texts.append((s, el.attrib.get('class', ''), el, float(el.attrib.get('x', 0)) + dx, float(el.attrib.get('y', 0)) + dy, el.attrib.get('text-anchor', 'start')))
         for ch in el:
-            walk(ch, dx, dy)
+            walk(ch, dx, dy, cur_style if tag in ('svg', 'g') else inh_style, cur_fill if tag in ('svg', 'g') else inh_fill)
 
     walk(root)
     boxes = []
@@ -370,6 +372,31 @@ class Checker:
                         bad('PAIR SH', 'paragraf %d: sub-judul matan harus berpasangan dengan <p class="sh"> di tr' % i)
                         break
 
+        # Matan lapis pertama (mtn + mtr) 1-ke-1 selang-seling (mis. Fath al-Qarib: Matan at-Taqrib)
+        eff_mtn = S.get('mtn') or u.get('mtn', '')
+        eff_mtr = S.get('mtr') or u.get('mtr', '')
+        if eff_mtn:
+            if S.get('mtn') and u.get('mtn'):
+                ow_m = len(alat.words(u['mtn']))
+                nw_m = len(alat.words(S['mtn']))
+                if ow_m > 0 and abs(nw_m - ow_m) > max(3, int(0.025 * ow_m)):
+                    bad('MTN TEKS', 'jumlah kata matan pokok berubah (%d -> %d)' % (ow_m, nw_m))
+            mtn_ps = re.findall(r'<p\b[^>]*>.*?</p>', eff_mtn, re.S)
+            for i, p in enumerate(mtn_ps, 1):
+                al = alat.ar_len(p)
+                if al > self.max_ar_chunk:
+                    bad('MTN CHUNK LONG', 'paragraf matan pokok #%d terlalu panjang (%d > %d huruf Arab)' % (i, al, self.max_ar_chunk))
+            if not eff_mtr:
+                bad('MTR MISSING', 'matan pokok (mtn) wajib disertai terjemah (mtr)')
+            else:
+                ml = alat.ar_len(eff_mtn)
+                mtl = alat.text_len(eff_mtr)
+                if ml > 0 and mtl < TR_RATIO * ml:
+                    bad('MTR SHORT', 'terjemah matan pokok %d < %.2f x %d' % (mtl, TR_RATIO, ml))
+                mtr_ps = re.findall(r'<p\b[^>]*>.*?</p>', eff_mtr, re.S)
+                if len(mtn_ps) != len(mtr_ps):
+                    bad('MTN PAIR COUNT', 'jumlah <p> mtr (%d) != mtn (%d) — wajib 1-ke-1 selang-seling' % (len(mtr_ps), len(mtn_ps)))
+
         # Ringkasan
         rk = S.get('rk', '')
         if rk:
@@ -470,7 +497,7 @@ class Checker:
             bad('TK LOW', '%d takhrij < %d' % (len(tk), TK_NEED(u.get('hd', 0))))
 
         # Ayat, tokoh, SVG
-        for f in ('pr', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'rk', 'sp'):
+        for f in ('pr', 'nq', 'ex', 'pp', 'ah', 'kr', 'is', 'nt', 'lt', 'aj', 'rk', 'sp'):
             h = S.get(f)
             if not isinstance(h, str):
                 continue
