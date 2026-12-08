@@ -24,7 +24,7 @@
 | 11 | *Ilmu Ushul Fikih* (1 Jilid Utuh) | `ilmu-ushul-fikih` | Ushul Fikih | 2 file (33 hal raksasa / 147 poin → 1 jilid utuh, 30 bab, 154 bahasan) | `#8A4E16` | **SELESAI 100% (1 jilid utuh, Bab 0–29: 154/154 bahasan + 30 `bab.json`, 328 tokoh, 562 ayat, 395 takhrij, 458 studi kasus `.qa`, 1.238 kosakata `mf`, 185 SVG dari 17 ragam bentuk `0/185` bermasalah di Chromium, `TOTAL ISSUES: 0`, `dist/Ilmu Ushul Fikih.html`: 6,51 MB)** |
 | 12 | *Syarah Jauharah Tauhid* | `syarah-jauharah-tauhid` | Akidah (Syarah) | 2 file awal (236 hal → digabung 1 jilid utuh: 26 bab, 184 bahasan) | `#5B3A8E` | **SELESAI 100% (1 jilid utuh, Bab 0–25: 184/184 bahasan, 471 tokoh, 239 SVG dari 19 ragam bentuk, `TOTAL ISSUES: 0`, `dist/Syarah Jauharah Tauhid.html`: 8,77 MB)** |
 | 13 | *Syarah Ibnu Aqil* Jilid 1–4 | `syarah-ibnu-aqil` | Nahwu (Syarah Alfiyah) | 4 file (662 hal → 81 bab, 402 bahasan) | `#1B5E54` | **Sampel SELESAI: kerangka 4 jilid + `buku.json` + `tokoh.json` (25 tokoh) + Bab 0–1 tuntas (8/96 bahasan Jilid 1, 14 SVG, `TOTAL ISSUES: 0`)** |
-| 14 | *Fath al-Qarib al-Mujib* | `fathul-qarib` | Fikih Syafi'i (Matan *at-Taqrib* + Syarah Ibnu Qasim) | 1 file (17 kitab, 156 bahasan, 59 SVG warisan) | `#1D5A4C` | **Gelombang 5 SELESAI (3 Rubu' Ibadat, Muamalat & Munakahat Bab 0–8 tuntas 121/121 + sampel `15-003` = 122/156 bahasan, 149 tokoh, 160 SVG `0/160` bermasalah di Chromium, `TOTAL ISSUES: 0`, `dist/Fathul Qarib.html`: 6,74 MB)** |
+| 14 | *Fath al-Qarib al-Mujib* | `fathul-qarib` | Fikih Syafi'i (Matan *at-Taqrib* + Syarah Ibnu Qasim) | 1 file (17 kitab, 156 bahasan, 59 SVG warisan) | `#1D5A4C` | **Gelombang 6 SELESAI (Bab 0–11 tuntas 138/138 + sampel `15-003` = 139/156 bahasan, 155 tokoh, 180 SVG `0/180` bermasalah di Chromium, `TOTAL ISSUES: 0`, `dist/Fathul Qarib.html`: 7,49 MB)** |
 
 ## Progres *Syarah Jauharah Tauhid* — 1 Jilid Utuh (Bab 0–25, 184/184 bahasan — SELESAI)
 - [x] `buku.json` (Pengantar Kitab + SVG `tangga`) & `tokoh.json` (**471 tokoh** lintas seluruh kitab) — `TOTAL ISSUES: 0`
@@ -551,4 +551,9 @@
 - [x] **Gelombang 5 — Bab 8 (Kitab Nikah / Rubu' Munakahat) SELESAI 100% (`TOTAL ISSUES: 0`)**:
   - **Bab 8** (*Kitab Nikah*, 22/22 bahasan: `08-001`..`08-022` + `bab.json` + 23 SVG unik termasuk seluruh 5 SVG warisan & seluruh `.viz` asli) — `TOTAL ISSUES: 0`
   - `tokoh.json` diperkaya menjadi **149 tokoh** (+23 tokoh baru). Audit Chromium `cek_svg_render.py` → **`0 / 23` SVG Bab 8 bermasalah** (total **`0 / 160`**); `cek_mutu.py fathul-qarib --semua` → **`TOTAL ISSUES: 0`**; build `dist/Fathul Qarib.html` (**6,74 MB**).
+- [x] **Gelombang 6 — Bab 9 (Jinayat), Bab 10 (Hudud), & Bab 11 (Jihad) SELESAI 100% (`TOTAL ISSUES: 0`)**:
+  - **Bab 9** (*Kitab Jinayat*, 4/4 bahasan: `09-001`..`09-004` + `bab.json` + 5 SVG unik termasuk seluruh 2 SVG warisan & seluruh `.viz` asli) — `TOTAL ISSUES: 0`
+  - **Bab 10** (*Kitab Hudud*, 9/9 bahasan: `10-001`..`10-009` + `bab.json` + 10 SVG unik termasuk 1 SVG warisan & seluruh `.viz` asli) — `TOTAL ISSUES: 0`
+  - **Bab 11** (*Kitab Jihad*, 4/4 bahasan: `11-001`..`11-004` + `bab.json` + 5 SVG unik + seluruh `.viz` asli) — `TOTAL ISSUES: 0`
+  - `tokoh.json` diperkaya menjadi **155 tokoh** (+6 tokoh baru). Audit Chromium `cek_svg_render.py` → **`0 / 20` SVG Bab 9–11 bermasalah** (total **`0 / 180`**); `cek_mutu.py fathul-qarib --semua` → **`TOTAL ISSUES: 0`**; build `dist/Fathul Qarib.html` (**7,49 MB**).
 
